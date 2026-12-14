@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#151a1b">
+  <title>The Sill Yard · The Hollow March</title>
+  <link rel="stylesheet" href="fight.css">
+  <link rel="stylesheet" href="gear.css">
+  <link rel="stylesheet" href="growth.css">
+</head>
+<body>
+<header><a href="../">THE HOLLOW MARCH</a><a id="journal" href="journal/">Field journal</a><a href="../models/">Model archive <svg aria-hidden="true" width="12" height="12" viewBox="0 0 12 12"><path d="M2 10L10 2M3 2H10V9" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></a></header>
+<main>
+  <nav id="routes" aria-label="Choose a duel or dungeon">
+    <button type="button" data-route="">Free duel</button>
+  </nav>
+  <section id="trail" hidden>
+    <div><span class="kicker" id="land"></span><h2 id="room"></h2></div>
+    <p id="story"></p>
+    <div><ol id="steps" aria-label="Floors"></ol><small id="record-route"></small></div>
+  </section>
+  <div class="heading">
+    <div class="title"><span class="kicker">HEARTHMERE / COMBAT STUDY</span><h1>The Sill Yard</h1></div>
+    <div class="preparation">
+      <div class="match-side">
+        <label for="player">Play as</label>
+        <select id="player"><option value="bell-warden">Bell Warden</option></select>
+        <div id="player-variants" hidden>
+          <select id="player-region" aria-label="Player region"></select>
+          <select id="player-tier" aria-label="Player tier"></select>
+        </div>
+      </div>
+      <div class="match-side">
+        <label for="opponent">Opponent</label>
+        <select id="opponent">
+          <option value="knucklelatch">Knucklelatch</option>
+          <option value="vesper-cant">Vesper Cant</option>
+        </select>
+        <div id="variants" hidden>
+          <label id="region-label" for="region">Region</label><select id="region"></select>
+          <label id="tier-label" for="tier">Tier</label><select id="tier"></select>
+          <small id="tier-help" hidden>Each tier gives the boss 10 growth ranks.</small>
+        </div>
+      </div>
+      <div class="setup">
+        <button type="button" id="growth">Stats · Growth</button>
+        <div id="wardrobe"></div>
+        <button type="button" id="sound" hidden aria-label="Attack warning sound" aria-pressed="false">Sound off</button>
+      </div>
+    </div>
+  </div>
+  <section id="yard" aria-label="Playable fight">
+    <div id="stage" tabindex="0" aria-label="Combat arena. Use WASD or arrows to move, space to strike, shift to evade, Q for heavy melee, E for ranged, R for magic where available, hold F to guard, P to pause."></div>
+    <div class="hud">
+      <div><label id="player-name" for="warden">Bell Warden</label>
+        <progress id="warden" max="100" value="100"></progress>
+        <progress id="stamina" aria-label="Stamina" max="100" value="100"></progress>
+        <progress id="focus" aria-label="Magic focus" max="100" value="100"></progress>
+        <small id="defense"></small><small id="warden-v">100 / 100</small>
+      </div>
+      <div><label id="foe-name" for="crab">Knucklelatch</label><progress id="crab" max="115" value="115"></progress><small id="phase"></small><small id="crab-v">115 / 115</small></div>
+    </div>
+    <div id="banner">
+      <span class="kicker">FREE DUEL</span><h2 id="title">Hold the yard</h2>
+      <p id="brief">Watch the hinge claw. Step aside when the ground turns amber, then close in during recovery.</p>
+      <button id="start" disabled>Loading fighters…</button>
+    </div>
+    <button id="pause" hidden>Pause</button><div id="cue" role="status" aria-live="polite"></div>
+  </section>
+  <div class="touch" aria-label="Fight controls">
+    <div class="pad"><button data-dir="up" aria-label="Move forward">↑</button><button data-dir="left" aria-label="Move left">←</button><button data-dir="down" aria-label="Move back">↓</button><button data-dir="right" aria-label="Move right">→</button></div>
+    <div class="arts">
+      <button data-act="attack"><kbd>Space</kbd> Strike<small>20 stamina</small></button>
+      <button data-act="melee" id="melee" data-school="melee" title="34 stamina · Break poise or counter after a timed guard"><kbd>Q</kbd> Crush<small></small></button>
+      <button data-act="ranged" data-school="ranged" title="16 stamina · Fire a dart along your line of sight"><kbd>E</kbd> Dart<small></small></button>
+      <button data-act="magic" data-school="magic" title="36 focus · Mark the ground beneath your foe"><kbd>R</kbd> Sigil<small></small></button>
+      <button data-dir="guard" id="guard"><kbd>F</kbd> Guard<small>hold</small></button>
+      <button data-act="dodge"><kbd>Shift</kbd> Evade<small>move + roll</small></button>
+    </div>
+  </div>
+  <div class="controls">
+    <p><kbd>WASD</kbd> / <kbd>Arrows</kbd> Move &nbsp; <kbd>P</kbd> Pause &nbsp; Guard just before impact for a free Crush.</p>
+    <button id="reset" disabled>Restart fight</button>
+  </div>
+  <footer>
+    <a href="../characters/origins/bell_warden/">Bell Warden profile</a>
+    <a href="../bestiary/forms/knucklelatch/">Knucklelatch field notes</a>
+    <a href="../characters/cast/vesper_cant/">Vesper Cant profile</a>
+    <a id="profile" hidden></a>
+  </footer>
+</main>
+<script type="module" src="fight.js"></script>
+</body>
+</html>
