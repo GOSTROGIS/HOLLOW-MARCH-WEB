@@ -3,7 +3,7 @@ import actionReviews from '../model-catalog/action-reviews.json' with {type:'jso
 import clips from './march-clips.json' with {type:'json'};
 import catalog from '../model-catalog/catalog.json' with {type:'json'};
 import reviews from '../march-roster/model-reviews.json' with {type:'json'};
-import roster from '../../packages/content/src/march-roster.json' with {type:'json'};
+import roster from './march-roster.json' with {type:'json'};
 
 // Impact frame, reach, facing in Blender (degrees clockwise from -Y), body
 // height in the yard, warning, and optional half-width of a locked lane.

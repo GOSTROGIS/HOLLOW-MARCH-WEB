@@ -1,7 +1,7 @@
 import { legacyProfiles } from './legacy-opponents.mjs';
 // Shared by the yard simulation and the two character sheets. No save or UI state.
-import march from '../../packages/content/src/march-roster.json' with {type:'json'};
-import order from '../../packages/content/src/saint-procession.json' with {type:'json'};
+import march from './march-roster.json' with {type:'json'};
+import order from './saint-procession.json' with {type:'json'};
 
 export const attributes = Object.freeze(['vigor', 'endurance', 'strength', 'dexterity', 'resolve', 'focus']);
 export const baseRank = 10;

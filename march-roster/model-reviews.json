@@ -1,0 +1,2862 @@
+{
+  "bestiary/cinder_snout": {
+    "sha256": "a643f6f405af5a35d888ff5a3fd112d7b3b007466d3c308f56fa84d3fc64a07d",
+    "portraitSha256": "754e0cd1ecd0484ec57f56681296404f759ffd26e38a86cee89991ecc7d0b05b",
+    "silhouette": "Repainted the bristled shoulders to wrap toward the diagonal charge. The tusks retain their fluted enamel. Both rooting dips and the short bound remain intact.",
+    "rear": "Bent the grain of the rear painting across the flanks under the guard hairs. The ember streak now runs over the ridge. Fur detail remains softer from the side.",
+    "views": {
+      "study": "dfd791ee629e71a47cd95c50dac5300992afd381754ff5e7e9003f7802a27de2",
+      "side": "61bbc175d31b78922768f730548df634f251473684ed955495b6807663295fda",
+      "rear": "53ad0e693f5db7d3b26d523b6b3fc0346dcd0ea0bfa67845a4ff0049bd33da40",
+      "combat": "f6d1e441468054ba96b0032502f35c8bdf0e8a2e9665f19979027c04319e2f15"
+    },
+    "sheetSha256": "8ea5ace16a2fdf8bd3a42553a4165eda015deffa83e2c0d98bb197ce797c486e"
+  },
+  "cast/bodil_knell": {
+    "sha256": "23824439f899d35daf766ed2a92feddd58bf1aa1e09d5ab535eaffe482a6084e",
+    "portraitSha256": "af839098defb02c024a696236ef6948e5fd999dc843658377ad42c283dd9caff",
+    "silhouette": "The inverted face has sculpted lids and a closed lip. Crossed arches rise from the cuffs, with a clapper in the opening. Each open hand is connected to its wrist beneath a scalloped cuff.",
+    "rear": "The side now shows the depth between two arches and a bracket supporting the small bell. Weathered panels flare beyond the ankles. Stitched crosses and double hems break up the back.",
+    "views": {
+      "study": "758600edfda95631ac86afcf09b5186edacfc74fdc7a81dc5deab8af443d20eb",
+      "side": "38dfa54b57cdf1b7a273f5b9db1f8c8e3d736dd87fd0373b3c0f9708876e4bb1",
+      "rear": "613da2486a5fa9f47225cf014ea94cfb48b455d924e6090390c55df4f492f3b1",
+      "combat": "e1b99cde2c12f27d02f3a3df5b539395fa893661a9e008d389278a72bb2b88ff"
+    },
+    "sheetSha256": "2c1ff09940a331c8e59aa3d61b3553b6a474924ca3732025418687114b8ff814"
+  },
+  "cast/alma_tern": {
+    "sha256": "c83e3be0d11f90e46354fc4c979f5fd99647379aabc7341b83ef3878a5045f4e",
+    "portraitSha256": "e557b1f077501d4f957992297b1b0becd51b9a49d9f6ef662fc5a104690c39f9",
+    "silhouette": "The center part keeps both eyes visible above a lifted chin. The free thumb rests over the belt. Fine strokes pick out the rolled sleeves and the working hand wraps around the peel.",
+    "rear": "The coiled bun fills the back of the head. The turn shows the tucked seams running down to each elbow, the wrist ties and the grip with the thumb behind the shaft.",
+    "views": {
+      "study": "9f688819d74ab2edfdf20612a6770d8e0a2332b644f04b09908b867c141ed63e",
+      "side": "ad87e066f911c8c539ba15620c43d98558d0c8fd459e79241c9d1be2991f7691",
+      "rear": "ff7500a7af48eae9b8d52db02068fdfd25c5302fa3721b34b8128ef6d32bd5b5",
+      "combat": "1d0bd2e3ea00ee36b824ed2962cec068f85b32848ebd07d5f5dc8f8f072ce673"
+    },
+    "sheetSha256": "db0de9b7b3ced1c3b56071627f2e2aeca7c7cd399e1eea5ed4d44ef5d5bfa451"
+  },
+  "cast/joss_ell": {
+    "sha256": "908696d2dcb765c23aa87e4dda50a113795b24fb8fa97c3aa241c8936e8d492c",
+    "portraitSha256": "9e962f61436a73783b319ce86f15c4332c671ad0c35ca143a2bc1837d48f0d44",
+    "silhouette": "The exposed brow and eye sockets sit above overlapping folds of blue cloth. The upper hand rests across the frame while the free fingers hang under the satchel.",
+    "rear": "The scarf crosses over the shoulders above the flared coat. The trailing boot carries a closed upper. Individual curls taper around the ears above the collar.",
+    "views": {
+      "study": "2cb18247fac5510cf3c8ae63ca604cc2b30af50eb94d49729263927329434048",
+      "side": "564833a4bc140dc61531ec9f2dd2e1828f89cbea4de49e8d0f7a5dcfc49217f7",
+      "rear": "9eeac649a6bd5167f7b658ff1f4308afeb2086e940c78bc7221df1cf1fe2d625",
+      "combat": "02a737404b80a98a9d978fca987b9284da92fa0677027ff990fd7457bd44d1ab"
+    },
+    "sheetSha256": "836f28a6698ae6cdd910c9e3057e45e4e182fc4f081632c24e43243e7cc05934"
+  },
+  "cast/mavis_latch": {
+    "sha256": "d70ff78aac4ec52d9fab12c93acfde5d93a219858c4a4a01d4c0acec8e9a0dde",
+    "portraitSha256": "1ac9bf1fe59fb6cfa3854cbabe705efe2ecf5703796a7b8a3db2d86809145f41",
+    "silhouette": "Strands split above the brows to reveal the upward gaze. The guest looks out between the shutters without a rivet on the cheek. Tendons show above the curled fingers and the key ring hangs clear of the apron.",
+    "rear": "The crown twists into a tied bun above the wrapped collar. Overlapping wool folds hide the arm opening and individual leather ties wrap the boots. From the side the shutter grips project past the forward pleats.",
+    "views": {
+      "study": "03d92affe4845302b09118a5b2f8a962ba5e683825df9cdb3e76e7015bd43cb0",
+      "side": "43a3bb3f4486014b0a47a1383262c1bb078a90057db5d338f0c402cfb3ccd5b0",
+      "rear": "3b3cb309d09339c1d7cf12ee9d5c243d28e83ee1391c54e56be2c09243e3f551",
+      "combat": "8575086cefef424d97779337ca07fd8f939b94e435654bc0af8c8a866a028462"
+    },
+    "sheetSha256": "8ea01e9fc1fee8588a6870c14b4b6f9001017fd61d512b75a8d279ed9d8079d3"
+  },
+  "bestiary/hearth_draft": {
+    "sha256": "0ebe2789ef75f8ca49986a72a997e8b1e259074a79a03b2a14c55abc1f5cb64e",
+    "portraitSha256": "23851e11b3f0c8288be8ff4ab38c290bc57b987035bff36c2871745f042e097f",
+    "silhouette": "Ash coils trail the angular hood as the head leads the gust. Reverse paint now curves over the side of the shoulder, with the face and suspended grate still in their original colors.",
+    "rear": "Reprojected the folds from the rear painting around the hood and tapering smoke body. The broad horizontal streaks have cleared. Wisps preserve gaps around the warm grate.",
+    "views": {
+      "study": "8f7fafab1228019a98e211d4afc88034c15971c2a8a2b00f6f456f3d6fbbb117",
+      "side": "333c9e2ef2950ad612b25baf4ed218ce5668f070252f762ed5b4586f68e51a45",
+      "rear": "c48d2259786852d156d8a58524a0c6702e9f7dd10af6f4dcadc12e434d26e936",
+      "combat": "07949cad89692950a04bc018da9877d0ccce2411597d42c1bc252a3918e52a45"
+    },
+    "sheetSha256": "87bccb821f6e7b9a31f5426742609c9450f79aff19c885a3089c342d1744b8ff"
+  },
+  "bestiary/tallow_flutter": {
+    "sha256": "241d240baba5545c1401add23a42744759889c8b42476fa6b2049dce3636b3e9",
+    "portraitSha256": "11c4b8bdcc6d8758edbdd2cc81cf3705560ea1e0ef9b03e1a027d53af6ff8441",
+    "silhouette": "Restored the four lacquer eyespots on the scalloped leaves. The hindwings trail the leading pair, and eight wax beads gather and fall on separate arcs. The wax is part of the gallery clip.",
+    "rear": "The reverse painting wraps the membranes. The rear angle shows the falling beads flatten into pools. The central mantle retains some projection stretching.",
+    "views": {
+      "study": "2e2be74b3cd0360a16504328a75bd0eb3f4e4630e359094346c1b769a03e09af",
+      "side": "056833768af80ed123725a9f0add1d6658ef41ebef993b8dc4e1bdb745154fc3",
+      "rear": "c03ca0aa81b08619e1272d59aee8629cc3b46c4d04958f573bd9089ef9edbe42",
+      "combat": "f3ec923cbba6f4ea61aee458ba6646134105138912ee8be49f6e43a0891f2d18"
+    },
+    "sheetSha256": "2798697bd156da528e60ebaf02db4729f6dfebd1c6444d0ab5d5ad0bfc8ce0e9"
+  },
+  "cast/mira_croft": {
+    "sha256": "a1f7c62ccb7b5dcd7fb0e767afee592a3d5d85d642d2bcaf289d4cffca3b8ac8",
+    "portraitSha256": "be64db04894c28afb30f96997de315141ff32bac5c83af504c6e93032ae7b15d",
+    "silhouette": "Preserved her smile, kerchief and seed-box harness. Seventeen kernels leave the open palm in sequence. The inside of the throwing sleeve stays connected through the release.",
+    "rear": "Folded shawl and crossed straps follow her shoulders. The lower drape moves as a skinned panel with some stretching at the hem.",
+    "views": {
+      "study": "c8a18c49b2780e6fc7cb40655e691e4a8984e1f1905198704b22e1db25eb4bb7",
+      "side": "39ea360b8d059905e2b678c8eeededfe050c1fe14d7c7c8b8edc6b37a4b6a150",
+      "rear": "2280acbc051780835a9becc4b8b61ba95d0904b8037da0ce57ccdc6e9c503585",
+      "combat": "9be28da094ced59968b8beabe587fd5cbf5c30a2c1d4627f668c0deb58a24826"
+    },
+    "sheetSha256": "d7ca47a2230f7beed4858419dbe60d37fddf48b0170e60cb41679f0851c8338e"
+  },
+  "cast/fenn_kiver": {
+    "sha256": "e0ccfacf2f5e649fcc5ef16f3bb19d98f2a236c750377c5ca741c83568e56f8b",
+    "portraitSha256": "c62e31d2f055d3d01f37a708fd074c4963ab9f8a3afbdee61717120395669962",
+    "silhouette": "Raised the chin above the pleated stock. The nose and upper lip meet beneath a combed moustache. Light reaches both cheeks beneath the cap.",
+    "rear": "The scarf wraps the throat with a second lining, closing the opening at the shoulder. The small side locks turn in over the jaw.",
+    "views": {
+      "study": "d7557bf72a0a38f035f58a420da758328f4b6ee07bdee56bca372f864e605968",
+      "side": "f08384efe995cc3230a1a48f7b3e95878db2191a8310959259f7f624f328b6aa",
+      "rear": "009f6492e17ad9f65f197988347fcb129b2c32b72a344f40af1e90a364544396",
+      "combat": "93e1f0f676d676dedac5b0bf67b0b1ef00db47c70626055a4ff4a46d4c737fdb"
+    },
+    "sheetSha256": "100a591d0f9d15ddf10062b85583264eb025837c52ff0016df383663c2280b0e"
+  },
+  "bestiary/cairn_rack": {
+    "sha256": "8d246748c9832776e88f20dea81c003c86118ae70bf67a6f040043d5de20bd70",
+    "portraitSha256": "6088e0e9d7d10469c9a7ecd29e57e753cf1eabe3d130cce78573f1b808a6be44",
+    "silhouette": "Cupped ears emerge between a higher pair of beams. The pale brow leads to a long dark nose. The lower edge of each orbit now follows the cheek.",
+    "rear": "In profile a layered ruff runs down the throat. The antlers frame a separate stack above the shoulders. Both stacks stay clear of the ears during the sweep.",
+    "views": {
+      "study": "5f011e0657f8da2263527e6c018371acfcbe44601552f7d271a8814ff69ea75e",
+      "side": "25f447c1284fdd103884de50c43c956a55363821074ddfc4364b9a2db8f5fedf",
+      "rear": "7fa6d02ae16b5f97b2e0c2d35fd83d326d0e4bfea64cd36e26fc2a5f9e92a369",
+      "combat": "c2befb624decdd8901bb3ca02fc098f6114b887b443acaa33430fba23da90217"
+    },
+    "sheetSha256": "097d3a98ca7976b92ef446a8b343ad15fb69e940e43ce9f0c3e7f316e051155e"
+  },
+  "bestiary/bread_mite_swarm": {
+    "sha256": "5d25f25fb1f5b4c909998b45916d12fe63f7e8f79f3719fe4f91037315e79ae2",
+    "portraitSha256": "56a7467d7b9c5d34637eb86e2711d3378d613c9a64dfc88a3aa54a1e53ca4f4a",
+    "silhouette": "Eleven juveniles surround an ochre queen with paired feelers and a fan of feeding brushes. Articulated feet support the brood through Move.",
+    "rear": "The mottled shell hangs above folded legs. Gaps between the juveniles keep the smallest bodies visible from behind.",
+    "views": {
+      "study": "69a44a17c86a7d0fd37a09a5c9fbcc38ef940cf540cad286599f3228b1c6b557",
+      "side": "a8d10fcdb6e2fd30eb87396b35af4af27bf56f2d350e3b29b3270c84a7409022",
+      "rear": "bcc72f3af550faad44bb1c66e034424713c9e5a40be71c383356ec9ec1ad0459",
+      "combat": "d1b96fe36d020a41ca383b7bd844044a17bdb64dab13b4082983588c5f95a55c"
+    },
+    "sheetSha256": "91af28ffb1cf5298efce6320d13dbef8e084ec9f6fc8e0aabb5d6deb6b4eb53d"
+  },
+  "bestiary/shutter_gnawer": {
+    "sha256": "50c24a5d883c5134c5be0b9ec808b30e82b7b5cf85c01bd9129a0573c8707983",
+    "portraitSha256": "94389a3b3d928c9db7695674a520c02efce4afeed1fa35a78616d63f9a81cb2a",
+    "silhouette": "Kept the layered shutter boards and striped coat. Rebuilt the cheek, paired eyes, whiskers and four splayed paws. The hind legs crouch before the lunge and the head snaps down on the return.",
+    "rear": "Reweighted the tail curl and set its tip above the floor. Individual claws now show beneath the coat. Some compressed fur shading remains at the far shoulder and flank.",
+    "views": {
+      "study": "4741427933e655352bdeed1722a397b2468cea76bf6dcfe9276daf4bae50fae1",
+      "side": "af22dd2ce0b0301033896de6d2d6223bf5e381ec4ad9f3a0a2e91560d0f64de8",
+      "rear": "f3d766026478f484aa8be45e13e6539f1f6b495c59d8fbe6ab05d668b51276ac",
+      "combat": "16de330e675e4375b0400022d0d4586693672eaaea658bca80d39a7258378cb2"
+    },
+    "sheetSha256": "7a60398bbbd3a164d7f9247d518f9aa93f8b46c58f6388922b1402a45e2522de"
+  },
+  "cast/una_dorr": {
+    "sha256": "3619e5710f884a5e8d5e6b27e36dbba60689669548170fea01223987b5df2c29",
+    "portraitSha256": "adc8e63a208f5524ad515ced9acddbc767f1c7c898ea4f577cbe4a8d207c80df",
+    "silhouette": "Reconstructed the smile, swept curls and gathered flour cap. The crescent peel and curled fingers follow the wrist. Removed the old shaft from the left boot. Her painted apron now wraps past the handle, with some stretch along its side.",
+    "rear": "The wool shoulder piece folds over the apron bow and gathered skirt. The knot and ribbons project from the painted reverse. The lower skirt is still comparatively stiff during movement.",
+    "views": {
+      "study": "54cd5824a90ffc6e2111aaefbcde48e9fc45c07ecdcda6a480f3574f74ebdcd5",
+      "side": "53e14711da5f2043420e9071ac4c9d6b0bfc4005aa92d2fcba8624ae8bc82419",
+      "rear": "a7144d0d4318f4a65efec5cb7734d2d68257e77a8c7cb3f29d962632a62e890a",
+      "combat": "7927e09975070b59dcc1afcbdc6979c141d8f87cc44affd8dd5f68163f1c1f2c"
+    },
+    "sheetSha256": "2189bfd65049dd68c00cbae3d1db4aecea05561f0a2763c9d4cd7bc127ba816e"
+  },
+  "cast/halric_penn": {
+    "sha256": "4342aba5b926d419dd1482d72f16079cd9476a405c6a3c5bc4fb686304571249",
+    "portraitSha256": "d440b130fb276bd20784c71d409a82e7cc303b9f23447c5ff8c1b0c52b1f7e80",
+    "silhouette": "Overlapping greying locks frame the raised spectacles. Individual fingers curl against the rim. The other thumb holds the letter against the fingers. A stitched toe and rounded sole support the strapped gaiter.",
+    "rear": "The side view shows the projecting lenses, extended elbow and cuff. A buckled strap crosses the cape from behind. Sealed envelopes sit outside the case and clear the heel.",
+    "views": {
+      "study": "071d5436c17e180a560f3c15768141ed7812cdba32144222f5b34cf36ab9c74f",
+      "side": "d6a43d3e5e20fa4e422add76cfd70d98aa12ccd2bf65b7db56de6096aa35963d",
+      "rear": "5f7c81e34a8b04b478b6b15901c3f6a8f7d73f58cf3756eb23b01e777dec184c",
+      "combat": "bb264d5c8891afa05174dda1c0eba91ef0d15e18c364e6118c54287e60ea6c16"
+    },
+    "sheetSha256": "f26b092a4a665bed8050fe46d79becfff9957e9c019524ebd3fdbc0092ebfe34"
+  },
+  "bestiary/rooftile_lurker": {
+    "sha256": "266492de36c9c5b80b1a80926bb3516ef2dac220d1658367ea05747c7edfdfbf",
+    "portraitSha256": "86167f65bc578422de0bdb3389bdfabc161c5196cd77ff7ef19d5aa7a015f052",
+    "silhouette": "Rebuilt the low lizard stance with independent paws, amber eyes and a forked tongue. Two of the overlapping clay tiles lift before the slide. Corrected the reversed head pivot.",
+    "rear": "The hooked tail now carries fitted dorsal spurs. The divided tile eaves clear the hind feet during the leap. Some horizontal paint bands remain near the tail base.",
+    "views": {
+      "study": "b46156267d09e33e499423df5793cc340eb9028d0e3f6d2e74663b1afabf7777",
+      "side": "dc9d398bec736b18f78d2cf6a639008dd62a83bbf71f835204a661cb424de0b4",
+      "rear": "9de8fb9808e148322e22fe018145958ed4b2878a5ca973614ddc75eb8a3a037f",
+      "combat": "44a9e7bf4830c70d1f97e448e3690505287685ec5763dff748d7ae5a1b318308"
+    },
+    "sheetSha256": "1c5abd674bf425d7d07a7aae757be2ee876892c742debc5805894319998081cf"
+  },
+  "bestiary/chimney_kite": {
+    "sha256": "106213115c2a9139d647d231312b90a2266441c71edd9bc5f468e09fbe0eb17f",
+    "portraitSha256": "71dd8f25d68cdc2ff03723a6f7315548d5086f83fb726ef7dc17e31404bcb9b6",
+    "silhouette": "Replaced the fused wing and tail with layered soot-black pinions and two pale streamers. The head turns from its backward glance, the fork closes and the bird pitches into its dive.",
+    "rear": "The overlapping mantle covers the upper back between the wrists. The smoky tips separate on recovery. A little stretched texture remains under the tail and on the nape. The feet are posed for a high perch with the tail hanging below.",
+    "views": {
+      "study": "c62e2bb8b499b107bf2fb6ace9dec32bf1966423ee3b59a7f6913ec3281ba636",
+      "side": "edc442e15f3112404ea8a6ee51e457f6c0d05d73310ea285966edc07dd9f87e3",
+      "rear": "6f7c4eeccf9a5b4f00c1f9c81b3e0fe8f6247ef98e10fd525f26b5ef93b53148",
+      "combat": "1a68bf9052bd6a90fd1774d70620a167ec063f4a164db879b9ea2918f549d9fc"
+    },
+    "sheetSha256": "d79e3a68df08f2a60fde3e212cb6b493c86560125e46ff65b3cb5926f2918aab"
+  },
+  "bestiary/pump_leech": {
+    "sha256": "183bd47f257febb4f93a344dbf3ad66d21db0f1ab1a81e3e4be1ecee0fd05f7d",
+    "portraitSha256": "2dd56e22d7c67f474cd515c10f945220fc53c717f2d4396d0bf5ad6a965260d9",
+    "silhouette": "Split brass clamp, recessed mouth with two rows of teeth and pouring vents. A pressure wave travels up the arch before the mouth extends on frame 33.",
+    "rear": "The rear sucker narrows to a pleated star behind the continuous middle loop. Water strands and beads follow the body without separate collision.",
+    "views": {
+      "study": "09c27d41ab4e125e54ecc28e2ad88ae6ce202becb6f0fbc4a958636224bd4ab1",
+      "side": "e670f8f6665a006b5d6741651edf1a5df9d78b54f979aa90f70adbc79ca4f20c",
+      "rear": "c82c9df31cdd22cfe8235425ee017f9047c3ff3ce8c1094438f30ae78c1212ad",
+      "combat": "51ea653a4dd69cb4feedf697279f9d5d854af0e8c70caf6a04fbc83e8be70ae4"
+    },
+    "sheetSha256": "96c02e304ae006acec45d07f676d4cb01e91aab1f46d87035d8ef22162297188"
+  },
+  "cast/bess_arn": {
+    "sha256": "139c5d85b2b478bbc150c4f140ef8d9ed599ca66ae5c9bf1744591d5dc486efc",
+    "portraitSha256": "6470aa74d870016789a9a8680a9a73f5a70b32a8820bc71a1c7a4a06ff3b65d6",
+    "silhouette": "Loose curls follow the temples down to the new collar. The nose and mouth stay clear of the pump key in profile.",
+    "rear": "The low bun overlaps a fan of swept locks. A folded lining closes the gap below the ear.",
+    "views": {
+      "study": "0e98658ca3a645f438704b22929e474a80dfd95aee77c60044eeca986c4574e8",
+      "side": "18a434105d5cd9119454242e3bd2ff6b047cf573bbe4dc65f98c383ef3c4600f",
+      "rear": "30e07507eff8baefde5e41da0ce31fb893f4b1dbafb7db0df91de8ba171f3a7b",
+      "combat": "678d8cf9244c3a074e4b4edff07cbf333cf6ee04ce8de0197e736ab401002b58"
+    },
+    "sheetSha256": "84d8c9f58ee4f4d35e5c7f3b3555af6b23deff057f174789f020f1bb54414369"
+  },
+  "cast/cato_cress": {
+    "sha256": "b445aa2ce19243a3c4785a54320f0fdc75892f525e00c27f5853b34b1bbfd17d",
+    "portraitSha256": "e20121312df114555d1f54bbae12a68ab923e57dab108d115c43e97c8f59a3a7",
+    "silhouette": "The rag buyer now has a fitted portrait, rolled scraps in an open wicker basket and a suspended brass pan. I checked the weight transfer and chain swing against six motion previews.",
+    "rear": "The patched back yoke and moving coat tails cover the old projection. I checked the overlapping hem and the basket from behind. The lower front paint is still soft.",
+    "views": {
+      "study": "202c8a520ad9f6f30499b4d760af1057fcded61f5b23ec05581294778accf3b6",
+      "side": "955c09dfbde29231f43d0649c4da7c4aaee469ffc0569d98476f8c5bffa6c469",
+      "rear": "c42faa6025c85cd8c797845c7760728ecc0ff5ead789e9d5357634bd472aabb1",
+      "combat": "60b27ea78926cc858529612cdafdd5271c6ac39635a2e843166769981ef8bfcd"
+    },
+    "sheetSha256": "9627923f15a325f0f4ea2984c46700d50ac71da6040668c9fe809c8336e5798b"
+  },
+  "cast/harl_tench": {
+    "sha256": "448b473f87675a955139bd5c21cd10ddf509c7ca890a462b19c6f05066ee2bed",
+    "portraitSha256": "aaadd69df7f2987007ab35c52afddbf7ed584bdd1ab772066b7d314877baf343",
+    "silhouette": "Clouded eyes look up past four rounded fins. The throat emerges through a gathered collar between fastened brass catches. Overlapping fingertips dangle beside the tattered sleeves.",
+    "rear": "The willow creel projects behind the shoulder blades. Crossed netting and clay sinkers break up the open basket. The side view shows the long sweep of the neck and the rounded, stitched soles.",
+    "views": {
+      "study": "9a9237869f91152624542da53ebc982f3b672cc6991cc6cfe6cb679b3aab6cb8",
+      "side": "5cc5b47eef9a7e1d81a12f1f248b6764c8ef666a815eea7ce0880d253cfe1b44",
+      "rear": "4c7db56d28a0a1d438a5fb8a34967ffd1f4a1219d6bd0fd1217c0d02f16a1133",
+      "combat": "1f33354b98ec723951b405c76850da51b6a0010f5b07141dcccc545b92e27105"
+    },
+    "sheetSha256": "d013fbd4491cba81d2bfb0184b79243806766ac5acf609d65d4d57adc4ff7557"
+  },
+  "bestiary/tinder_prowler": {
+    "sha256": "22c522d9e4020598bd7a47b23ccf0cd7bad8dbdac74627c193851da33fef79a2",
+    "portraitSha256": "dec15b3ee5b2c8671fea0e794d38c65fe4bc11ebfddf9afcc54653a89f32c4c9",
+    "silhouette": "Checked the jaw, swept ruff and four fitted paws from both sides. The Prowler pivots through one complete circle and releases seventeen separate showers of sparks.",
+    "rear": "Rear haunch and four tail joints follow the reverse painting. The locks taper into the tail and the coat stays close to the back on the turn.",
+    "views": {
+      "study": "40d4dcee6add20b4b44c793e731bf2f18094290e44bfb1efaf67e72ebc0fc2d6",
+      "side": "fa278e898b0e239867e25493adaf750dd2199c9ff78438ae56c2a75b6ddb24c9",
+      "rear": "be102056bcb6aa36a04916bfa3b2cb7ddf10d56ed47d1cec407b7786e8ab82b5",
+      "combat": "67650ebf0eb60749b572286abd38d0b61973c98cb6922883cf79fa8119e39ac6"
+    },
+    "sheetSha256": "94c09a9cbc0ed3605db7c696efe951b3067a3bbdc30c47071540fa9ca097ed7f"
+  },
+  "bestiary/sootpot_brute": {
+    "sha256": "b1905bdebf6117252a633f22602aabe4432bb2913367567b94b299f407b1bf3e",
+    "portraitSha256": "9415e3de27c7495abb345a31ed182ed80706b9f5029890f7a4b8a9a6799cede7",
+    "silhouette": "Clinker overlaps the cuffs in two offset rows above the knuckles. The bright seams at the base leave the larger light of the firebox distinct.",
+    "rear": "A broken edge of scale runs across each shoulder. Uneven fragments wrap around the struts with a gap at each elbow.",
+    "views": {
+      "study": "05f9e4d10a96403b9f426d15a86d3e8d1a56021522e2a4667b13004840a8981c",
+      "side": "6d13c4ccfd04fb2010ccb1bbd498d5f49ae7fe9b4e658bd7504349fdbb0e9835",
+      "rear": "14667e8d24a291c905413a65bd1cb6dff521b946a752e48555b6bf143eade7d3",
+      "combat": "e7c273113be6aa4a65ae1a648a859592ada82f895735ef4ad9ffb7888c2991dc"
+    },
+    "sheetSha256": "eb183869f2cc5bbdcca6c3805f53cc931975c2fb07d482e6f91bdee37cf125b3"
+  },
+  "cast/noam_flint": {
+    "sha256": "7315a641933ba0538089df127463fcb9e5ac228f2113546744f45823ed4ef683",
+    "portraitSha256": "4de5691a4ed3742baeda62f998f2eac66ddba64c2a85d2bf136ab2e1df089cc5",
+    "silhouette": "Fitted portrait with white brows under a felt cap. Checked both grips, weighted knees and staff swing with the loaded hod in profile.",
+    "rear": "The back carries a woven basket built from 24 stakes and 34 rows, filled with 46 pieces of coal. Cloth and coal move in groups with the load.",
+    "views": {
+      "study": "83c6400f76bdf995bd5f39dc446defe15e1fb8216e7f97f1e001ab2eb1128329",
+      "side": "ff84c6154aa2c4c5452276f30644cc8c1efe74966e3e0c5f7b950bdb04318126",
+      "rear": "a84c320c6ea3499e1f7a1fffc088ab45c27acfc4c3ad7ff680769c0dd029b2b8",
+      "combat": "de304b1573c3f66d5d2857ed34f9ccb1c7376530c210c28a1a23fba981b7df58"
+    },
+    "sheetSha256": "3c9b93fd3c969283870997a3833cea6f65e54cff7972fd374f31febbb519a788"
+  },
+  "cast/leda_pike": {
+    "sha256": "f8f1d70b311586141f291ba8238468c5348f5beefdf45f88e841bdaff1c7c24f",
+    "portraitSha256": "931ed8e96692b48a22010b0b6e5c9c2b6779a542e5433421442d025bb8787250",
+    "silhouette": "I checked the measured face and shaped fringe in front and profile. The chickadee lifts from the glove, flaps both wings and reaches the end of the lane on frame 28.",
+    "rear": "The bun, open brass cage and buckled case stand away from the layered rear cloak. At courtyard distance the toes of the chickadee can disappear.",
+    "views": {
+      "study": "dfef8a43a60f6966990a12021597290b434445024e77ae074fe7b3f8b7659eef",
+      "side": "579b6d0229f638599067a62e4d78c22e0f7055ec68e8cd8d1776e88631a4cafa",
+      "rear": "5499ca07235d0ba06d3151da772faedc4f5e43839a108e423d992301f25fe04b",
+      "combat": "9cda022d1ca4c8091a6a1a66ee3893a07ac9c11c9c9f47d506d4e33cb2cfbc88"
+    },
+    "sheetSha256": "2b93a3d78aecbbe5aac5653663d6876467ab2728bfe1e752d4774eded02990fb"
+  },
+  "cast/ebin_yoke": {
+    "sha256": "8d5dab4fccc71febaf7d5fbce4390ef7d319a6cc9cfd266c372c415f80a6783a",
+    "portraitSha256": "88bb1350de8d7ca08f6e33b90f76a1495aeba3b9feab22ae8dc7268f0f06a77b",
+    "silhouette": "The porter leans over a crossbar with independent strap loops. I checked the new bowed portrait and both grips from the front and side, including frame 24 of the swing.",
+    "rear": "Open scalloped shoulder cradle with a rocking pivot above the belted rear panels. Seven moving drape sections cover the knees and the outer leather loops trail the pole.",
+    "views": {
+      "study": "a2003f20d7d95a5a28188579c21165073c0df1a61e4f67884d02b20c058ee8e6",
+      "side": "afdbc4b0bde8d2b93f36f3e0ef95b464e2d3b937749987d41af76d4ed1cd59ec",
+      "rear": "c9ceb1cc0e8fe9ee39083de8eff11334ab4a578c01c7743dacd2e0521fc64fdc",
+      "combat": "883d49d2984685cbf4e011ef49766d1e9edd26727082a1579fbf1e8861a5b76a"
+    },
+    "sheetSha256": "86b8840a58cef6a0eddcc9798a1395028dcfa673bef3aa1b30f5df5cc13cf518"
+  },
+  "cast/nett_ower": {
+    "sha256": "68696c83131046d2288b452a1de14f50f4aa6a5e7febe3ba2dc3714c879d1d4a",
+    "portraitSha256": "4eebae676948c9844d36484a0014e249d0b013fe87dd6cfa284c038763660e1c",
+    "silhouette": "Amber light catches the upper lantern cage and side panes.",
+    "rear": "Twin shells shelter the torn layers of the cloak.",
+    "views": {
+      "study": "f6733c23f60ffd952b91fdbbba4eb8d4e9cee069489aa2b2919802f1291169d9",
+      "side": "67d2cb9d4c46cba2ef5b725a995840bd4a7f968e9e3dbaf3aa58cc6610c1bf10",
+      "rear": "8d1dd3ed72ea73244fa07036fae811cfd8f1112ec8532e518c562e57318392ed",
+      "combat": "2db230671624fcd034aaedb76100a60b5fb64e4611f946c7628059363f22b872"
+    },
+    "sheetSha256": "e4c4db81e81a5c023a9f565cba98de4d4501abcf753f396f0e058a105126cb62"
+  },
+  "cast/illa_rung": {
+    "sha256": "48c4fd79746f236829f3f66e2921998cee8a512649dce7e6f8341031fc16fc43",
+    "portraitSha256": "58eda830ca826441c232ba7b253920a6f09624823a0d69034eb2dff2fb6ba21f",
+    "silhouette": "A smaller measured upturned face above open rails, seven rows of paired fingers and a wrist clasp. I checked the traveling finger motion before the low lunge, and raised the rear hem to clear the boots.",
+    "rear": "Pinned bun and loose curls, folded cowl, layered torn cloth and separate pouch. Gaps stay open between the moving fingers in the back view. The outer skirt still moves in broad sections.",
+    "views": {
+      "study": "ef13413ef16a56759e28f9bfc0fb62fafb2ad49eb751d0c4c765845ced74b4fc",
+      "side": "aa1be97ff7ba26d84262037fe2ceb64a446e1e8afbb912762f37d90a859128c8",
+      "rear": "c3b3fc1f3a04e706007b5e18e3a0fbb94acd5ddbfd87ec68ac923b96abee481e",
+      "combat": "248d85d9029c28859c69ab7cc973317fcb2d8d24b9cb241cc8916a9537197a1a"
+    },
+    "sheetSha256": "c4e6982e9a360061b779cb640a8a9ee55512b2c1ba3508b5e8799707aeb9657f"
+  },
+  "cast/carris_vane": {
+    "sha256": "cc9571a232cad24deb8cb01608e1222c56bb09f25cbe080516090f9464cf93e3",
+    "portraitSha256": "8878214769227098c5ecb485eeb5de8cef672f62ad47c7c5fa6993a15e8ceba8",
+    "silhouette": "Sideways hood portrait with the occluded cheek reconstructed from the near side. I checked the membranes at full spread, gust release and the moving weights against the back of the skirt.",
+    "rear": "The membranes meet the needle hips under a lined mantle. The hanging storm glass and pennants move independently. The hood has a stitched central seam in reverse.",
+    "views": {
+      "study": "8a11f6e9ca60c41c54e55c065c33a84892e7ffce971fb4dbf18f3e47c28ba824",
+      "side": "489a0e9f9276cd74f479fc33bd4d38f0d4d6660ceb0d593e14b3284a2c6a3544",
+      "rear": "bb7448814dfccafba99e525756f5a990d9b567a19e014a8e70927a1fe7f04f17",
+      "combat": "aa98696ce5939bbf69ebb0a7b75adec606b4c36fd93bc4c10890601bd06c6e6c"
+    },
+    "sheetSha256": "a9681c9e86776dbfa18d1da3e07572b9d9a893bbbe29f91a4744a72df6720a63"
+  },
+  "cast/dorra_clack": {
+    "sha256": "63b648b3dd6e0b5eec5c40140eac906dbda871cfbd37a6d6286719b78e0e7599",
+    "portraitSha256": "3b7ef3d5f4c2ff75c4778a7a74bb49cbba6eea0f45fd2ff41e674f9a77bdb276",
+    "silhouette": "The middle digit reaches ahead of each bent index finger.",
+    "rear": "The rear pair brace the edge of the patchwork coverlet.",
+    "views": {
+      "study": "70416ad1e7770d41859ed042e493a4418b2af2c396f8b0cd6bfa30ba31785fb5",
+      "side": "e1a70275c8df3fa6da4d4538d8e2995f539ecb206a5908e8f515e3fda4619e5e",
+      "rear": "3f84dc4740778db6958eb3e82728306b12a116f5b80e81c9116266787ada8b06",
+      "combat": "0151557b35d14f51b923b0196497454b255160651dbf4fc6a873853bbe20b5f9"
+    },
+    "sheetSha256": "80b8175831a93991b5ce359f31879d18fa3ecd263001ac83481dfc13baf8098f"
+  },
+  "cast/owey_rasp": {
+    "sha256": "338395eb314a2fa620166bb0bf4b212cd6de85212c448255220f9fc8c0c233ed",
+    "portraitSha256": "61720565ce4fb7d775c81ebc651082124f8a8ec707730c2e7e396e6a161d4d11",
+    "silhouette": "The closed portrait lips are clear of the four recessed throats. I checked their cascade on frames 9, 12, 15 and 18, with the lantern fixed to the hand through the bellow.",
+    "rear": "The maroon mantle wraps the shoulders and breaks into hanging panels behind the legs. The cap, chopped hair and two ribbons stay legible in profile.",
+    "views": {
+      "study": "835c4ce44ee6158b9d1e5132b97e78fa4176984646a744d10cc542a2ad87ec59",
+      "side": "d64ef72e588ba9aa26834145122ef839a4198788a287fcbedac306c50a5932a6",
+      "rear": "aa41ee3b5a71131e437b948b9328eae6e577167f0ef1a821b111137b945a029a",
+      "combat": "50111a540005d18c2ec13ff3318193f2c0a03779692e0ea4e7c2149bbb9496ca"
+    },
+    "sheetSha256": "da0c1db6b37d2818b8b5eb5b8abb7163d2bedc83df8c323dd7d837e0360135f0"
+  },
+  "cast/mila_thrum": {
+    "sha256": "9c5594a87bec306c0dd036d87af0f9988f08a408b77b0a4f5313980dfedbd3b0",
+    "portraitSha256": "6868559308319c703faa25e490c02ba992378d02b2753d51529b07cebb8e94ca",
+    "silhouette": "Uneven drapes cross beneath the exposed spindle.",
+    "rear": "A rolled hem breaks the straight fall of the skirt.",
+    "views": {
+      "study": "8828a963406d3d035a84749496febb0fa567313616931c2c1eb74ead2ea073a4",
+      "side": "89d485014f11f752ce0a876123771d63fafcd2b987e8e51cd03bee5cbb4564dc",
+      "rear": "6cb3a43b6b740875349d94e4e73520e395cd83dd1b78b8b414ff50cca0a42bfc",
+      "combat": "31679dfac25749d7bba27c1559c8dde09b52d349c9df24c4e31782038dd6d94c"
+    },
+    "sheetSha256": "71b24431aea7351597dfc0fcdb07319e554c74c4599a9fa70c1e722cfa770f7f"
+  },
+  "cast/darr_woad": {
+    "sha256": "ce9a2eedcf94cd9389c8cd61ccb5df85f0ddc34d77ae88e0afc05c6a10d4209a",
+    "portraitSha256": "14f5c87ad76f9edd840a8719dcb968aed6f5c08a9cc1e569b2eb169d0ef1428e",
+    "silhouette": "Upturned blind portrait and sloping shoulders. Profile shows the depth of the two sealed forearms and the moving coin ridges beneath the skin.",
+    "rear": "The sling crosses a folded hood. Its tails fall separately over the ragged back panels. Wrapped ankles and purse lacing hold up through the turn.",
+    "views": {
+      "study": "595d7688cab1f459f70998d5615539aaf79a39a82187e9e4d2c0e63624953080",
+      "side": "bedcd64eb36657905f2a24d1a5cfe361cf86679cc0e76afe0bcc306d98ffbf7d",
+      "rear": "bc65f39e8581fc2f9a819482f607d16ee86b41526f97c6658f5e54e731b3926e",
+      "combat": "3aaa089bdbe1bb9501aed30277e7dc2c98a7b842c87a9e327017ace0c2c9d2ad"
+    },
+    "sheetSha256": "3ff3485341724e757db1678c0d3355d6cef6a2ce9968fffa450d49df4eda9980"
+  },
+  "cast/orven_tack": {
+    "sha256": "c09bf007dbdd58ba0b8d44edd2de4896b54be58c19063b798028c535c1aa9577",
+    "portraitSha256": "6f00f67a842a5178cf490f834ffbd37a8aa732dcfadfa17f8ce4e02719b66a94",
+    "silhouette": "The right and left crests lean apart at unequal angles.",
+    "rear": "Loose strips catch the light along the curved spars above both membranes.",
+    "views": {
+      "study": "b131dafb22887dbb5782bfbe29c3c6ef497fb242c9a8826e79dfccaee3b5c270",
+      "side": "006eff8d13825a37e0d5d50e66dcfaca4933af7cb3fab2c46bda8cec28c5f699",
+      "rear": "70b672a362ad82e4870e7de99e188bef2bbb2d169d28ba369f8f591bca2112c9",
+      "combat": "8be74fa62fd864c169cdb0615b4fbc27db6ecd95e2ba149f36a114605363e54a"
+    },
+    "sheetSha256": "46739d458673a0f4169c35ad32819e391a1b46ec99d985c1ec9eb8c32d5d6b75"
+  },
+  "cast/jeth_bow": {
+    "sha256": "7e24d8a7d7698dfec36769f540497ce1b94771a4c01ee1dc10b7f1ccc2a29bbf",
+    "portraitSha256": "141b218d5c1c0f3ae7ef4a09c698a943ba3cd9aa20b260fca87dfee6ab03a87b",
+    "silhouette": "The cracked kettle curves out from the torso. The spout vents clear of the cheek and the ladle follows the grip. Some paint stretches across the side beneath the sleeve.",
+    "rear": "Crossing harness straps above the folded sash. Separate curls and raised collar mask the nape, while the ladle hangs clear of the heel.",
+    "views": {
+      "study": "b8449163e1f702630de740cdb4b32b7819a69b973ab9dfa511335ae1f30cd20a",
+      "side": "a3c6a5135d416bb05088f1aad67cbe5c8e7519da6290d8c6f5c98ec762842863",
+      "rear": "d0132b6de256ed4e4bbf681d0bd8d6a2aec3722a9b67aac89f68ad3c7eddb62e",
+      "combat": "57cc438764aab5555195e7cfdefa74b541502afce7a4d9a647310af21fc0dd2e"
+    },
+    "sheetSha256": "b41ad354b21a0da40986a6c1037eeb1af2541ffe98aef23cdcc29ddab5c6e263"
+  },
+  "cast/sera_tillow": {
+    "sha256": "a9a2066447193aa7aebe1be3e64270a45609e18a4e804c595e35b699f264c6a8",
+    "portraitSha256": "a8f4b46565440bb352e3b9a707069e3ee8cc70c3e5c47741ca319ebf0707f7dc",
+    "silhouette": "The crook fits the lifted fingers beside a clear upturned cheek. Six boots hang from the humped pack. All sixteen root fingers plant at the stamp.",
+    "rear": "Bell and clapper move beneath the hooked staff. The twined pack ropes separate from the hanging boots and two loose bundles on the rear. The side angle catches a strong cheek highlight.",
+    "views": {
+      "study": "2e5ab29d17db6ed6e46fe750cbb1c6fb92b3a8f8c881482fa9d71a38329297e1",
+      "side": "443ec41ee29503a41fadf02cdf43ae4a863eb159357d2e8fbe7a44d4b7a51787",
+      "rear": "e9f5b69e7bda435a42166ea5bf3fef9dcfa88e94c0846ba63644be735a760449",
+      "combat": "f120bf8bca599ad5459e2759dde9a32e49ae17764d9880b0a715114ffe435852"
+    },
+    "sheetSha256": "b80630fd17f8e7e1a7d82170f4ce96a0f84407e0b9aeb56adc6d439ef6e59ae9"
+  },
+  "cast/uma_sallow": {
+    "sha256": "0043e386717ccbdd02fd28014670bdc2f66f784bcc021f1d5d2492200d9b6ad7",
+    "portraitSha256": "68d4672607031a5f937588f6b6e6133a86db896d92ab0302d9927ab93e433757",
+    "silhouette": "Four distinct profiles distort the surface of the sheet. Each nose, throat and chin follows the direction of its own head.",
+    "rear": "The face shapes remain fully enclosed by the cloth in profile. Long folds continue from the raised arms down the back of the shroud.",
+    "views": {
+      "study": "29f24d99993500f879c9d413dcb2bfe220c337032639abdb7b67e9369ee02a55",
+      "side": "2c2cf6faff7cfbdb42af2667f4708cc9fc8dfdb294ad1a4feb385d9020e27d27",
+      "rear": "92585802caa21537715ec06e13c283ac3a4d1ad4610e08b648ca8cdef5cc9bf6",
+      "combat": "1c495cae2c18e5116ab009ed49c52ef7a19182c5a04e559552b6b76d17b462ae"
+    },
+    "sheetSha256": "786bb1a6550423d2a01f3a8fc404815b649cfcfc604b3ae6a7f6d0f2d41c09f6"
+  },
+  "cast/irin_baleen": {
+    "sha256": "26d4f17226b1b4ea5150d756bd02c4f39a608ef536b10cf6db0943a9028dca7f",
+    "portraitSha256": "061e4eb5f852634171804b23a29c5d87657ef64c50c6ca977589f618c00bbb37",
+    "silhouette": "A chinless upturned portrait, pinned bun and ivory combs open into a real trough. Both pail handles rotate about the grips. The central spill projects forward at 37.",
+    "rear": "Separate straps frame the weighted shawl. The pails swing clear of the stitched skirt. Several droplets hang from both barrels in the rest pose.",
+    "views": {
+      "study": "4dc20153ee5f9265351dc66a361ea60557f66ab8809e4e0b6355fe5327e94358",
+      "side": "998c929915216a5430a1d22d3d8fc5ed6a35a8ebd4c6a15b25efeb4929d8badf",
+      "rear": "d71a6b402a8c164738dad8a6d3d73741dae1128780ee3b2dfe52ec4ce15314ce",
+      "combat": "788f09eed2a2374f95df3672465257cb6cc0ca589356adfa09708e9e9cb5e0e5"
+    },
+    "sheetSha256": "4d58fcacd69fcfd76de432827a5f411f88ce05765ddfbe23f523f2fd0611dde1"
+  },
+  "cast/davo_keel": {
+    "sha256": "b0e1b8a72a1c46249208634d825ef60c52a3bdeb6d8240d0e6f64fa13d9def9f",
+    "portraitSha256": "d1d488f760ad2b4d72002a1edef6c59098f94afa9151e302dc5ffb02ae2cded7",
+    "silhouette": "The shell hinges part to expose his eyes and gills before the salt fans out. Profile shows a dark seam between the shells. The hand stays on the crook.",
+    "rear": "Shutter ribs continue across the reverse. The split cowl hangs over crossed straps and a fluted mantle, each tier moving through the spray.",
+    "views": {
+      "study": "2bd2d0daa232631595d61b1e117932454055db4f7ef4e8279e521f83ce099f0e",
+      "side": "600f6140fa2ee0a5eccdab7f626a452431331606d59462b520ff61a302f488fd",
+      "rear": "c5f1304715dd8e9c17216dce7d4a3da57ec07bfa1c69faf85489578804fee34d",
+      "combat": "020c91f8580120a6061e6fa9eb21b8e91f263d1839743a1daca423528704cb6a"
+    },
+    "sheetSha256": "146a2894e0a173e87b7ff9887a443250af7c05d37567723560559b3f4e5c960d"
+  },
+  "cast/hesta_moor": {
+    "sha256": "8455f51e392ed441c7b608573fc53f75ca8fdaea9a84285c2ccc36461356c802",
+    "portraitSha256": "7dd9d816422643dfe6d312b226195796cbafb89d72ad2a8a3dd17023e8e338ce",
+    "silhouette": "The elder has an unbroken surface below her nose and closed lids. Across the shared shoulder the younger sister looks up with milky eyes and parted lips. The single arm hangs past the old apron.",
+    "rear": "The side shows a continuous line from jaw to throat and a folded neckline. A sash crosses the joined back above overlapping panels, with laces visible between hem and boot sole.",
+    "views": {
+      "study": "57ce1b965d93791bdd75ad51ff78f8bbaaa695440105717319271f2e906c2a51",
+      "side": "838e7bc7612e4c2962f27cfa56b3aaf8b1a23247bc96247181b8f7582037ae65",
+      "rear": "f2de79e858d196c5ea0d49f4468b4a56b5096884a18d3b93e89a4d03674adc86",
+      "combat": "7c4049fd458a94cb16320dc9a29b96fecb45d992ec85a10d2b1523fa9368f0d9"
+    },
+    "sheetSha256": "290d77f86eae3a4ff0cd582dda8d79c0537f8bd516399e67db5d98315b626b2b"
+  },
+  "cast/fara_winn": {
+    "sha256": "556802f7d1c3f04e37b1a7883d1dd8e091fdc1e970e1359f86d0d8e9bab0a112",
+    "portraitSha256": "08c634228e4569ab645143d61a6c1aee5b70ba71d59178b7cc2567a139de734a",
+    "silhouette": "Two gold-tipped filaments rise from the sculpted sockets and pass above clasped hands. The face was rebuilt by eye from the reference profile. The veined shroud widens to 2.82 m.",
+    "rear": "Overlapping train panels cross at the shoulders and part toward the hem. Fine edges of the mantle fold back around the silhouette.",
+    "views": {
+      "study": "82b584098ccaedbcec3a49be9b63d3731fe551f84cc02cd9c89d0e8ae07126ec",
+      "side": "46f522c6bd23b779cb2e0e930ee1dd20ce6c3e24596258f8a96091f763fd3f6e",
+      "rear": "e0ea6fcfe5e8e87318478247d64cf1f338005a95d8a4e5ce7d094136a07e3e1c",
+      "combat": "fbfb7a3b723b6fd75e99195e2422444ebd25f23b24c6ee8d82637b8edad985e1"
+    },
+    "sheetSha256": "894b22283bf693510739b6344f41a9003c772387104614572c9fde6eabca794e"
+  },
+  "cast/cella_under": {
+    "sha256": "e5d482f12290ad3dc5c39e9b8d207fd4f06ff0a0744cb49d4828d0a4961eef6e",
+    "portraitSha256": "c776e6986dd2516635bccbaeac8b6c1dda8cc50327b20b805e0c8c8e419c005b",
+    "silhouette": "Inverted portrait hangs beneath the arch with both front palm fans clear and a line of raised ridges over the back. Cloth lifts through the stamp.",
+    "rear": "Hanging hair frames the nape below the ribbed arch. Separate rear ankles and toes clear the gathered panels in the arena angle.",
+    "views": {
+      "study": "e7762882f86fd0d1919d207af1927c7af8beaf36a1959d4ecbd1ee6469b40173",
+      "side": "f9809c5538531967ca1fb72b72198447b48d831d330ead0bd42f18daae92e0a7",
+      "rear": "e2f01d1141e210c9c37522247386abb9de62a011ff45c4b1e297d6fb9e4ff0c3",
+      "combat": "6de9b17a34172604ca84c3bf7c6848468d366570e17dc4c443402c594a573299"
+    },
+    "sheetSha256": "4631fc66eadfaa4301970e028ffd539f6df003fb2f2dcd7c61cf26e731b972f7"
+  },
+  "bestiary/mound_knocker": {
+    "sha256": "83eb933917f881625272c46d567c372ae4b0abef7d457c2dd5f6b3aa19fc12fa",
+    "portraitSha256": "8ffb33f95493c2b890f19db0f64f8a849188090cb947fe2aee6a957b0a2061a5",
+    "silhouette": "Four digits grip each chamfered stone. The short claws curl in above the striking surfaces.",
+    "rear": "A tapered heel and shorter tufts over the toes follow the long back foot through the split kicks.",
+    "views": {
+      "study": "bff8706eb412fefb32c26d777a10dfcb37802fd7b613e216e19d37d76b75a48f",
+      "side": "c92893403dc5348a47de4d9498dfc963980f335d20fb3b08b4bf4941e8916945",
+      "rear": "057735996539e5e6b2965c8090246d9baf6dbae431e26bba7aca9e084cbeed48",
+      "combat": "c6a4102c6a0b4fb16ac99519c37a047c93304e1760dfd2f8978f5fb3f171de67"
+    },
+    "sheetSha256": "74670f69a236d1770495c727eff5895f4373178a5385fde09238f7534726f63e"
+  },
+  "cast/perrin_lark": {
+    "sha256": "6c6c62b9b56a9662358d2769f5946b98d7d3a4728d11ed2dd109fbfd9265def4",
+    "portraitSha256": "da6374cddefe7c23b64adce44b7bc37d17f09bfc508d01fcc0f5bca1bb63f6cb",
+    "silhouette": "A weathered, lined face, heavy brows and lifted tablet. Mallet and tablet visibly meet at frame 30 and the chipped stone travels forward.",
+    "rear": "Lacing climbs the leather vest above a blue cord. The apron panels turn under the belt. Long folds soften towards the hem.",
+    "views": {
+      "study": "7686379534de0e3057f6da8e80b18dbb90a449e08368df05fc34818051c086cc",
+      "side": "046f4ae7088a577cf59b46e5a48a1e5b8d03348749f9b63e23c7b78a6a509c97",
+      "rear": "a60eced570811fd4736b62c7221a188beb0a1b7b3e9d0da31ba0c9261d2c4a74",
+      "combat": "cba677030b5b747e83466c8c68f0620188cbd9c16a13f393885b291a2a4ef3a3"
+    },
+    "sheetSha256": "a577c81988092fb474877fd54024aa3748868389ddc453d842718701ac268ee0"
+  },
+  "bestiary/rutted_ripper": {
+    "sha256": "cb3144e7cd724f28ab18a1420eaf376c73e365e8d09bbdd9dd6cc113380f8d0e",
+    "portraitSha256": "7bc489e3f3ed503149d85cbede2c615da11f153be1671678cb548d4aa29d0c79",
+    "silhouette": "Rebuilt the wedge of the muzzle, hinged the jaw and seated the iron ribs under the split hide. The ears pin back and the front paws reach past the shoulders on the lunge.",
+    "rear": "Projected the rear study over the far flank. Both rib rows remain visible at the rear turn. The pigment on the bridge of the nose reads softer than the teeth.",
+    "views": {
+      "study": "64ca71d8f360c549afa6eae8b6d399b97854812fd2bb6ee5ed7c6f85111854c5",
+      "side": "706fc4438a631c1196782d9384557aba227d363fe9cece75e00a6632a7146192",
+      "rear": "fca4149a43dc80fe4288772dd5792e9843440aca264999f72345f7239f89c907",
+      "combat": "dd3d74231d5c969bb91f092bea0fb72e0d0b2f7937155a4335fac43666fdc369"
+    },
+    "sheetSha256": "67a2ba5a738dd7a6a6ec58748172fba94ab4d0ea20f2b747c6b16f2969074943"
+  },
+  "cast/eris_holt": {
+    "sha256": "420954369148fb41ebf51d20c2675995676375a09721508c2761879bb45e499d",
+    "portraitSha256": "059abd6f4f26cd0f85ad5723a1b4f0aaddb8437e9f8e6f70494308719175863b",
+    "silhouette": "Swept hair clears the brow and scarf. The long point of the surveying staff plants before the second one comes down. The poncho hangs clear of the staff.",
+    "rear": "The satchel crosses the folds on the right hip. Fine moss threads break up the hem. The cloth at the side is softer than the shoulder.",
+    "views": {
+      "study": "12b9ce6f31bd64f84764e447aab858d4e5c48303e29f2a238dd873ce5da7a96d",
+      "side": "64a0aaab286e9a0e498dba1f609e33cebb86253b41e3cb416509300dd71ecd17",
+      "rear": "6339b2485f507c24a9a8156594bab9fece6cd070b501ce5b1419590012fe5aa4",
+      "combat": "fa0c60e7e1a2bcd99a69777b7ff75bade91fc856009d4d38353bbde1b1182f87"
+    },
+    "sheetSha256": "346bf48dd1e337ae0bd4e5be58759d7d94959dfc2bc9b369ff187e9a2fe1bfcb"
+  },
+  "cast/siv_harrow": {
+    "sha256": "c3a07f13d41b334e358cbef3a41bc56cab171130027a719c36a5a7938dbe187f",
+    "portraitSha256": "a049aa9a0e3cab65c7947b82f862ea172f6d4558fc3ba57f7ca3d4138f47956e",
+    "silhouette": "A lock crosses the brow and turns past the ear. The eyes sit under softened brows and the chin draws closer to the kerchief.",
+    "rear": "The loose curls tuck under the larger sweep at the back of the head. The braid still falls clear of the shoulder.",
+    "views": {
+      "study": "ab76394325acb61097ad17809363ed5d0fb11833a383b108eb6c9aacee058dea",
+      "side": "f53d936dad1539108fb13ebaa07d67aa7622dd0b11e052e695576dacf19632ca",
+      "rear": "6aa658c81447b4641c843be5605934461482bcca035536b897963234c8011e31",
+      "combat": "63b2610a144fc633e60d46cd9f0532247ec682bf5d71a7461641621d5508489d"
+    },
+    "sheetSha256": "d3a8de6f0e19fef66b84605986b1e27d9f3825533c0a9a09054b270bc9d2794c"
+  },
+  "bestiary/barrow_breaker": {
+    "sha256": "5afdc66e5349a5920adb2c6c13c218604a3b195c88ee556d48578cd6e4f1ce7e",
+    "portraitSha256": "f584d20bd8adca9a785f0d2034aae260b04c3501178f10b46ed460d06de1dc90",
+    "silhouette": "The pale facial stripe leads to the nose pad. Low shoulders roll forward to dig and throw gravel between the extended claws.",
+    "rear": "The turf follows the spine and breaks into clusters of grass and mushrooms above a tapering tail. Both heel pads show below the haunches.",
+    "views": {
+      "study": "c40d68fcdc4f9654cdb6cd63a3e9a8a96245d6a9e2babb29b7a530f1bae38a32",
+      "side": "94b42771791e56b324ed607ecd2ef5239e2cb60fbba8d5fb7a9288a3be49f583",
+      "rear": "fc4737a8a0e1ddfa0c417c7aed5f6b114b93327a1092f72d42817a99bddf05df",
+      "combat": "ae31aa72a97f681f761aea6bb6b4ed3d6a3eccdfce7771850a2bcaaee80e7b6d"
+    },
+    "sheetSha256": "c0e5d75ad82afa3b5c0ba15c0513af15195f1c19fd581cdddab1add43f3058d9"
+  },
+  "cast/iben_rusk": {
+    "sha256": "e3665a78530a59fd5774e55254eda708a75d40b4438bcaaeb426142696fd08fb",
+    "portraitSha256": "f930478375844cde056955e84022ccc4cfa89328e44a16078913a35a61086938",
+    "silhouette": "The soft brim shadows a lined face. The basket stays at the hip as the free hand casts beans. The nose of the watering horn has a perforated rose.",
+    "rear": "The tassel trails over the back of the hat. Several layered hems break around the seed heads. Some of the lower cloth has softer detail.",
+    "views": {
+      "study": "457b6557245c11df8d47086fe9fa2a8660d849d54a77f5117a8d1cde525726fd",
+      "side": "584f28c43aa87630e3ce61097132e0f85eab3947fecf66ac56bd27d35a39d696",
+      "rear": "f30e63730397b356199078c54f7cb9b5c2993dcf2fe3a6226cc00d9d5c91f4db",
+      "combat": "40c1c03357694a60ea6b3c2adb9017985d649c227e645906f8cabb0a1901dbc2"
+    },
+    "sheetSha256": "9e44bfa6d0e4cb86a37dc7755482efe61ad63c98f31814b7efe02fd611446fee"
+  },
+  "cast/noll_brace": {
+    "sha256": "482d951a7a587e9aa25238719d8bc696fa74287d1e4a8cd04f90c344b245853d",
+    "portraitSha256": "108ad7a143062c4274c73384c9909ac62ea8ef1ba93f40d6e7fbed0f07412f0b",
+    "silhouette": "The moustache separates at the lip above a tapered beard.",
+    "rear": "Short locks fall across the nape as he turns over his shoulder.",
+    "views": {
+      "study": "7ad15598048a127c10c88753818236f37686dc5c1266bbf4bfe1596ee8c34da3",
+      "side": "547d0a5a3e166a4ac618a201feeeb9657a74b0984062468d611d5152f56367af",
+      "rear": "eb01630a30dc51b0ca80207c22fe147070cdc5b41bf4c32a705e135242bcb784",
+      "combat": "ae8443fec76342a62ef3714b2b30880198707cf21e9ee80641f71b548749fa25"
+    },
+    "sheetSha256": "6942debf47c11f4668f06bc36165bf572248b68be9b45a11a1ac85a17239d793"
+  },
+  "bestiary/fence_runner": {
+    "sha256": "1ed19e84f0c6a3f63712a6dce8b0aa847e558dcd5bb5cac2f626c3e454a21778",
+    "portraitSha256": "3a535d4c1928e72769753a3b9dc54a77332e37938ae51ae81ca84424e6d57263",
+    "silhouette": "Amber slit eyes and black lids flank a long fox muzzle. Five hooked barbs turn with the crest and cast ahead when the fox lowers its head.",
+    "rear": "Wrapped the paint around the far rump and split the brush into two animated sections. The tail paint remains softer than the ears.",
+    "views": {
+      "study": "518dc950d05a2e220ff651b4214fa61cbec81b4eeffc269acc83b3db13283bab",
+      "side": "cf3b349dfe035f1bb3c18f269dfbea7e36620c4047595bf602cd1ec90ab75157",
+      "rear": "e124c9d68217ec0506cd4de3ec7a4caf3ad230bdaf627692b5e852a56b4125b3",
+      "combat": "da6997076996469fccf77f36f446077d8e3a0f3ea863ced4a3cdb7dac177d73d"
+    },
+    "sheetSha256": "9e9ca968a71bf569834bc69f7e58ddb4648713793e831d8ab6dc4cc7b9fe8924"
+  },
+  "bestiary/shale_pincer": {
+    "sha256": "12112d47d575f8e4c99cc44fed35ebb63557eb6f234e3dfba2568bf9d3cb8850",
+    "portraitSha256": "a77c7d8b02862e8942925d03064e8382089e8e4f0fc946056c5080033a060810",
+    "silhouette": "Thin layered claws open around a cluster of amber eyes. The hooked tail turns over the body before the pincer strikes.",
+    "rear": "The pale gravel follows the arc from the base to the point. Separate feet clear the abdomen on the turn.",
+    "views": {
+      "study": "265a951539d48b6ae87b397e2e61efa51d79c0c59f4a156b577e28be0e732612",
+      "side": "6c61a8c50f05d6ad6cd436539eae17f57a7592780b4c7d46c6c846b4f31b1ac7",
+      "rear": "b0ea993de0a5524a99d08e73e6fe871c8997a4fd25dac7d0a0ba57cbad018261",
+      "combat": "135b24a3ed678379edd82cce3acefd0699f4e95142aff16cd7bc374ffc4a5cdb"
+    },
+    "sheetSha256": "ff098dd2b2ccaaba75bb223052bbec0d752505de273a8ef83fe4fcca1e6766f0"
+  },
+  "cast/rhea_oat": {
+    "sha256": "e4a26639d1b16252b05bc5947640937be7ffe920dc6e951764ff3c71293a497d",
+    "portraitSha256": "89e0c3aedb4a3520b79f325e5e1bbca74030840481d82dfeef83628b2e1cf86b",
+    "silhouette": "Raised chin, paired copper braids and both iron combs in constant grip. The fleece hangs from the belt beneath the cape.",
+    "rear": "A second braid clears the folded hood. Long streaks follow the broken lower edge of the green fleece, above the heavier skirt.",
+    "views": {
+      "study": "43b34402071555212727e5ad4517b6d42c9912f0b0bd8ced71f1deac1077be60",
+      "side": "1d3f08da96e2347aa00527f714530279f1d2803a681ed4085165a89c3c3cdbbf",
+      "rear": "d41efb7cf9a657570e27a91f0958eef6856f36d7150a386606eca4d06f1ea8d2",
+      "combat": "7a54612242749b661e953dea6d68bb51b32dd27593ce0e3e733ef15823bacc20"
+    },
+    "sheetSha256": "43a170f8853b08e9b2b9c7851536795a94bff44ed060fecf2f0523740eb27a44"
+  },
+  "bestiary/wreath_sifter": {
+    "sha256": "8ceb90ba39c44f41375da79dc7c9eb7331e131acf32d73c2b7b235d57e227704",
+    "portraitSha256": "733cbcfdf394b32e8d93d66b563325f3d0d802bb09f823901dd5083701588134",
+    "silhouette": "A hooked black beak and golden eyes above a string wreath, red berries and a pale crop. The ribbon shakes ahead of the dive.",
+    "rear": "The repaired nape carries overlapping dark feathers. Tail and wing primaries separate at the back, and the feet meet the floor again on frame 48.",
+    "views": {
+      "study": "82a9323db4fe245a28606516f2b20ccc28514f082adae07d816cf2c86b7a9435",
+      "side": "28f8024296c11fc377b975bf826097dc424507cf6021b435fdf7c6522342b977",
+      "rear": "4826a456ba55d7d728bd8dfee7e61499595b81d98438a8fde2b754ad54f21cd0",
+      "combat": "f89a829a51a2924547e7400e162f89486e8bea01e249b37ff813dbb950ad2455"
+    },
+    "sheetSha256": "9544a49df22a0cefecb7c5288b11d043d37edbe23e851967e289ddcc56c3c18b"
+  },
+  "cast/amos_bracken": {
+    "sha256": "2cae017027249a38dbd9dd66a619ff3d94ac899fef9c757a6e47772f35e2c31f",
+    "portraitSha256": "a5d5d654720250326ba91fcba082c371b82458617b6a4d736fc67b2fdbbca986",
+    "silhouette": "Loose hair sweeps across one brow and breaks at the edge of the beard.",
+    "rear": "The collar meets the nape behind the ear under uneven curls.",
+    "views": {
+      "study": "af58d45126ecff19a8173a34a6fc556ea6145be5e88cffaf3f57c79de03454af",
+      "side": "c11bba2f875d52256040673ed4188be672d4731f877f29c4543a2ced3ab77d86",
+      "rear": "8c301d64cad52a6aed96f4fb4922e2fba302a16235f34b1f2e183a251c620e3d",
+      "combat": "2d150a9dfb7629d7db2a4dd781708183e94230531abd38497c463490b79da07c"
+    },
+    "sheetSha256": "fa7b50205e63dacf15ef89c8131fa5a91e8bb722bff7f7e3d04aa39d7741d73c"
+  },
+  "cast/tilla_dane": {
+    "sha256": "0c8338db8f572edb06d0e97706412e05d90efba8240800a0422d7e1e7d745802",
+    "portraitSha256": "03becb71a30b2404cd6b0f5fe90c6dcbe4dd30f7d015faccbc0d96807cb26e12",
+    "silhouette": "Rebuilt the red knot and braids around her painted features. The purple roots clear the basket, with a separate grip, cast and bounce.",
+    "rear": "Tied bows and trailing cloth break up the back of the apron. The woven trim rolls over both shoulders.",
+    "views": {
+      "study": "38cf5fc53969bf09dc0232c2bb2abfec239c0b35c8e9bf207e9ab3fdd79396ce",
+      "side": "a41fbc5a02152d029761d3b6591b060f75ecd0700980aa2d10416c823a1e18e8",
+      "rear": "6d6b6a899037114befc4b5686c557b09f7b6164da8c59ffd73f0189d243dd157",
+      "combat": "354e351d61ca03d059375878469a53eceaca7c9deb4fa5ff92d04ee3425132f4"
+    },
+    "sheetSha256": "597388710317c41cdbd635fbe3e430350cd2656152dba8fa18f5fcceda957b1b"
+  },
+  "bestiary/standing_stone_walker": {
+    "sha256": "ce69025869c0984ae40dd82d3b901e4e6d1e54f55b3a3a4e31457acacfd25f64",
+    "portraitSha256": "59395a0b315015ba9487f7ce3da740db3faacff7a3552bdf0021d150b444f4f4",
+    "silhouette": "The pointed shard tilts above an open throat. Black roots cross rough lichen and draw the waist in. Each hand hangs clear of the hips.",
+    "rear": "Long roots descend from angular shoulder stones and the spine breaks up around them. A side view reveals the stones inside each calf and the tangle descending from the ankle.",
+    "views": {
+      "study": "d81740a19d81c2498dbb0cd8d5a29712eb23d2f143aca80bb914a9b8731ab68b",
+      "side": "27414b77c7a2657c9a5815ff268b75262a08d3b30ad641b5bb8d70c88232d58f",
+      "rear": "f430b8faff0a3e4592f500c4c9b7e35f4ce3cc3a3cd9bbd1b03d3dc4fec909f7",
+      "combat": "7d1637e7df8fa2ea0bc29d551ae0fa7f2b5011e61d9dd8ca0c33da6b394649d9"
+    },
+    "sheetSha256": "a9f6a87c7da6621809e3f80fb92c9fcf68e032fca8551f9cd081b62fe1051b49"
+  },
+  "bestiary/ditchfold_creeper": {
+    "sha256": "5203384b79f79421f300421e136fac2a05e7a45ea14057c49ced7556c131b382",
+    "portraitSha256": "4ca5a79833fadde8bbd3a68065968e7f3ce9d911b981ec37e738741bbc5ebe8b",
+    "silhouette": "Mats of torn straw catch on alternate plates. The points of the feelers remain clear above the hooked jaws.",
+    "rear": "Bundles of wet peat break the ridges at different heights. The longer dry strands open out with the turn of the shell.",
+    "views": {
+      "study": "531d153fc075784b4eafa2e50d103acac6d004268a3edf181d85298306a7cd9a",
+      "side": "4902e8dd3adea16f9e2278ee5d1ca09e02d07c0c560b567ef9ddc98f35ed085e",
+      "rear": "e461349581b74756f318087cf43bb42ea9ac27fc6b997c163b075dafa7374414",
+      "combat": "97b033e843f732b1630ae721b78311a2e0a369f715ac1c4b642758953f64ebb6"
+    },
+    "sheetSha256": "1f6976c084ca35d80413bc04b786ee7cedaff411a88adf0abeca2c1686c5df4c"
+  },
+  "bestiary/coffin_clicker": {
+    "sha256": "d9c0af3c90d9eacad78946392c88bc3af88ec4165af20206c3e775d9423cd63d",
+    "portraitSha256": "70c7f87155711659172156d136da88b997c9a3e50e48994fb929e46405077b27",
+    "silhouette": "The shell closes before the weight rolls onto its raised studs. Split mouthparts and dark bristles remain visible from the side.",
+    "rear": "A raised seam divides the two copper halves. Studs climb over the back above separate rows of folded legs.",
+    "views": {
+      "study": "2fe9ee948b67750c966d39cdc956a87d3fed89c4e56d137f12ecd97f7ad22ec3",
+      "side": "f52498c01f20d8a99540154bb795d9aa31eba4937909084b8a2f89aedc89b0e4",
+      "rear": "973372692619aa7284a0ff58bf21f891d605a51a4f529826eaff66c7f874dfdb",
+      "combat": "e3f246112065dfcefa884c3445058a827216bbaf2a685827616bf774747f60a3"
+    },
+    "sheetSha256": "28a7df87a1ece89e601e6d7bd0676a476be1104865a227bb0cc188fce7d93a0f"
+  },
+  "cast/jana_vetch": {
+    "sha256": "81fb0884a8bbd42e4e2ecf83e4c165e028a4f0049f29a2307d9b06e16fe794ba",
+    "portraitSha256": "06d528748af796c06b65351069fb21c87e0caee653d4416195b6ad13cdd202f3",
+    "silhouette": "A curled fringe frames a weathered face. The whistle meets her lips and the other hand keeps the leads gathered through the call.",
+    "rear": "The looped leads and long curls stand clear of the fleece. The hem breaks into two rows of uneven points.",
+    "views": {
+      "study": "7e5a24ef50624df14f8fd2424097231b0dd65f570d975a5a7d39d3ef4c26f469",
+      "side": "ba4a49d4fe54677c4ee20d124ad32a93546647767653fde4a8480796f9571596",
+      "rear": "2159e4d1d0c59fc37ad48cd05c30e12ec9b26e2af8060bf5483ec2d6e7a80d1e",
+      "combat": "24eff984675807c268ae9c37df4ecf27f51dde2024ed3903b5175c4897ea4a8a"
+    },
+    "sheetSha256": "22740208ebf12a84be4c17dd39181ac593e234662cf23eec89b9d37b53b67364"
+  },
+  "cast/kell_oren": {
+    "sha256": "fe0cd9b8f357f29a026678250940eac40844568e3438e1bc3f66f6821811136a",
+    "portraitSha256": "b05757790b2f43839bdfff66c5909547c37ae6356a9bb6280194a48628b7bb86",
+    "silhouette": "Broken straw ends escape the cords at each ankle.",
+    "rear": "Tapered boots clear both gaiters above the heel.",
+    "views": {
+      "study": "ddaf699d8ff86499ae36ddcc95158b94df857937a609e456874fb89864917c98",
+      "side": "d3bb038cc7f9b89a99398e0d6cff78d452eee959be535b62055ad28b155499ba",
+      "rear": "7204f88d8f7d2411b40fc31d5ca690191131a8dac6c9980e48275f5c364f0167",
+      "combat": "9b32b6c6936b9fe9021b2345f18264e277a196e89a4f7697d627846d03221c4b"
+    },
+    "sheetSha256": "15d1beaa599a1d152b80d8dbe065a25ac167aaec6a5040d17ef096a6283441c8"
+  },
+  "bestiary/mire_bucket_crab": {
+    "sha256": "a3a6f1a30429c1cc189eb3852558435c0be8acf44cc837d9964d7283bac316d3",
+    "portraitSha256": "047593234dc1e9bcbd69e37bb6e5e5b22a9a2bccd2f86f7482ac6afeab159f39",
+    "silhouette": "Two polished eyes project below the scalloped rim. Rings follow the taper of each stalk.",
+    "rear": "The sloping lid meets the rear hoop. The handle rotates on the line between the two rivets.",
+    "views": {
+      "study": "042a55770ed7ef60610ee8e32b59d9f93c6ca8453bbee85adbca4632279e11a8",
+      "side": "bf0d9cf2fdddd390ad6b3c858b72ff6dd78b0f14b6b11cb11d98a4312b888fb5",
+      "rear": "5c75a5e68ebede44b0d65ad248ba327a11dfe615d842a95b648c0dccfb00788c",
+      "combat": "6a40d282bfd8765bac67b930e1a7b20a7c2ccc21fa3f343de807f27e2290cc07"
+    },
+    "sheetSha256": "7b3f512dd05d92a9c87e6817471cdd78b27e326b49f01e5e1182fee413dc494d"
+  },
+  "bestiary/reedjaw_skulker": {
+    "sha256": "6fbb223082adc6e976e66f1025d8a3e82243345c5f5966bf3cf02eb26e08e63f",
+    "portraitSha256": "dbf49f0a4a7f78ac687a389df18f330c020b6f23f218aac286d08a150d5b6588",
+    "silhouette": "The tangled sedge fans away from the rush knot when the jaws open.",
+    "rear": "Long rushes run across the dorsal ridges and hang outside the hind legs.",
+    "views": {
+      "study": "ffda3fab5f35bbf4c02399740c82fe8977fcc3fba2455ef7c2c619f1130d08c9",
+      "side": "0af782d67fb02d2254b5d2d69ca1e807c67daea60c6c353d4cf2c4179fa83c06",
+      "rear": "121ee2ca816cbeb14b2d18c8ed5b27915f139a5c693321e141910df99300fb45",
+      "combat": "14ffad1ddc1a205832916419ee93b6bdcfd8f6a515e0c41122c7b0ef8275cfc5"
+    },
+    "sheetSha256": "b2f82aebad27804c0fc6be1f773711732c9c18f27eb50de2a3944b9e53dd0585"
+  },
+  "bestiary/bog_lantern_fly": {
+    "sha256": "a8832c0f5aaba4d441bd7e100912a3b6df0a606339ae673d61a44c13a1bf9fda",
+    "portraitSha256": "6bde94ac43552ea50348f1e1cd004f8b356d21ff07c184604b1985621ce05209",
+    "silhouette": "Separate front and rear wings with visible veins, curled antennae and a hooked row of feet. Check the emitting cells contracting through the smoked outer shell.",
+    "rear": "Angled braces wrap the lantern beneath the wing roots. The tail and forewings remain distinct from the hinged rear pair. Fine hairs can disappear at small sizes.",
+    "views": {
+      "study": "97f9c8623862a1f835dced2f045f8a0939d0bfd47286752c10e6a3e112136a00",
+      "side": "7a8953b1b48578107bc7421b3c0b44475e8c02ef70c2cd5ad511585776a5bd77",
+      "rear": "e90ceb221264dae4dcdb838b4641ef6daa790a93df85ebd17f84ef754a1a89f0",
+      "combat": "34e730879c2cc1652cccbf81156c11a0e294f6243ba7f7b002fbd8feaae6ef85"
+    },
+    "sheetSha256": "0cfc3e933a27da60c678f949fb0afad4437eb4fbf6b145df9798ae1239761dca"
+  },
+  "cast/orsa_glint": {
+    "sha256": "bc6ba63cd6647a165a9c4346d1e49e78913ba056b947eb719cd47bfd9ad1fa24",
+    "portraitSha256": "fa41205a59af447fb0a731cd0dde857e441931616bb8db07c93fdf831089c822",
+    "silhouette": "A woven reed hood frames a modeled brow, cheek and jaw. The shuttle and woven strip stay in their respective hands. Free fringe extends below the knees.",
+    "rear": "Layered tied reeds follow the curve of the shoulders. A checked panel and distinct long fibers fall over the torn skirt. Some strands cross during the bow.",
+    "views": {
+      "study": "c73cf5596573a14c02f71e153c95eaf451d0ebffe2e0037ab9d1408fcdcd08aa",
+      "side": "f918e95d9ff5ff05beb03c852d115423075d239353bebfd5ed26070d7a074c16",
+      "rear": "9d37779a348453465e98add61e2a940e086b83cebf4ea72c1adc4b858df9e421",
+      "combat": "d0ce7a6d0428ea3c58f29336e119766bcc71bf5cbd2b0dc4776ecfa5e0af6f08"
+    },
+    "sheetSha256": "8ec49bf2001974e1e4bea2194b0a8d33b3d64cda18e9ae435500561e5c48a320"
+  },
+  "cast/etta_gorse": {
+    "sha256": "c05c3307ec5fe63657f5d261148b0976cb85337007c14280e558d1ea9a98d73b",
+    "portraitSha256": "72dae4ab4d3448445f8830e6b909fa61a244f6f543543ff7fb2ca1f9974ef8a4",
+    "silhouette": "Loose curls at the temple meet the gold hoops below the scarf.",
+    "rear": "Short strands escape from the bun under the matte kerchief.",
+    "views": {
+      "study": "07d07e3a7de3b75b360df2967b3ea672e60f1801436027cdba84662f45bebcc3",
+      "side": "8d33259109cc0ff618289a1ba09a54d9b352ba936f5bcbc14694dbee7e053a8f",
+      "rear": "5e43c3898c78e38069d066056f6e04457ebaf9079ea1c6cd093e94b87ba0807b",
+      "combat": "4d8c382274b0f14929ad796b71279743af7130aa4a7946e6942d5312b86b487b"
+    },
+    "sheetSha256": "aa879d0569fb0993f9c3498a53465cbf73a7ee83d32f483528f3aff6507f4873"
+  },
+  "cast/lev_mote": {
+    "sha256": "31d54a4b377946f73e936d4217c83a275141a2f4631a15b0903feb0ac050e21a",
+    "portraitSha256": "5434136571c71018403ff20015e01acdf6febf744806b9445c044c4f38575729",
+    "silhouette": "Bent shoulders, long forearms and individually curled fingertips. The bearded chin and nose project under wet curls. The rising palm clears the face on the return.",
+    "rear": "The rope sling carries a leaking bailer over a patched back. Check the gap under the rope and the drops below the base. Some fabric folds soften over the shoulder.",
+    "views": {
+      "study": "d380052b9843e4d16ad1c5b855f45367368877239198e5392e0755a0365a916f",
+      "side": "6a12bb386065dd8cf00ffe741b28a17977afdb591f1f53cf3bdcdddd5252c543",
+      "rear": "a75aed9321b6e12a19a40017daf402bb033e761f321388cbaf0dc46e9e4a9f8c",
+      "combat": "9fdbd2292cacbada37960302a1cdc8eead3a55694cfb2c3f81e2a329729d67d6"
+    },
+    "sheetSha256": "36c5138e58955b9a5f7e9706905b331aad35429ef81c47d89f6c1c78d549cd72"
+  },
+  "cast/deni_hush": {
+    "sha256": "708a1db0c0c888249f97369fc5a4f595f3dcc4ded5868762406444eca01b404e",
+    "portraitSha256": "e92118a21974718493f612c9821cfc13c05bdbd35fe4c061f5e588454f51ed65",
+    "silhouette": "Loose curls frame a projecting brow, chin and nose. Glazed bottles in the rack rise above the wrist. Check the opening jar and segmented leech at 36.",
+    "rear": "The strap enters a brass ring between the shoulders, above the layered skirt. The cropped curls retain their volume. Folds soften under the arms.",
+    "views": {
+      "study": "2b5e6266dda2777a4eb351e383878425110df0ed51ece699fc8a134a2019321b",
+      "side": "fc86b85362893c4519d661cd8a8fcac8e4850a1322cdd5296192fa83aa2261b5",
+      "rear": "a2d1ca04ea129a7c59d809e04b90d998bd8ddf40ef754e72f085deae3d280b92",
+      "combat": "fcafcf6710b538f9504c40aa16c258c24ebefd4e3ad9d24a27df08fca631c63e"
+    },
+    "sheetSha256": "3b7f605fb08c904394d2ab2ef8c1d8b2811e7b553f96bcb619f01b8c79c043bc"
+  },
+  "cast/vera_hull": {
+    "sha256": "c249c57013d65a8e516139204691842ce8558606bc31fb56f61efce2747c3fd0",
+    "portraitSha256": "1c7986dbe5e5bd3fc8f286ae940ebeaa7bda38633bd3dc5730e5133aa362d034",
+    "silhouette": "Chin and nose stand proud of the wound hair. The hand closes on the hanging teal net under the spool. Follow the departing mesh through the sweep at 33.",
+    "rear": "The rigid spool and crossing leather straps sit on the shoulder blades. Bound hair, reel spokes and knotted mesh are separate silhouettes. Several folds soften below the belt.",
+    "views": {
+      "study": "9e89f6673919b713ee569635987411e1fd8409be3375b674d034bc72b536af58",
+      "side": "3eb64b91e89fe2088e681b31700e96b7eb02cfc5b66068338c6f10aa545d4105",
+      "rear": "b814a6e3b3876519daeff0aec74f6fe6029b3e50bff045f423bad5963d979750",
+      "combat": "234aab907322ddf8802d595e6580d6f725ae48603f032884df6b8159c4cc27b1"
+    },
+    "sheetSha256": "7d7686192ddc9c58e569bf89cceaf3ceb07ef09a967af1fee5fd713d2fec196c"
+  },
+  "cast/las_marr": {
+    "sha256": "5168cd1cb8e07052005333f2dea96478742b554abf92d0554350c6ccc7923702",
+    "portraitSha256": "47785c4f0eda8da2d4deb32b05445a94c5cffed30a7ccceb76f62c5deaf82d4a",
+    "silhouette": "Curled grey beard, brow and soft cap frame a deeply projected profile. Include both bell taps in the motion review. The second stroke alone releases the rings.",
+    "rear": "A rolled blanket, canteen and cord hang around the center pack. A lit lamp clears the bent elbow. The leggings retain their woven pads with softer material on the inside.",
+    "views": {
+      "study": "51729ac85806a746853bc056a56f0818351f69640021bd8d021dcea9ab1c43a1",
+      "side": "17996a2d264523ad3cd43e83a0ffd8ef2e04ea744daaa270cb7ee8cdb918fad1",
+      "rear": "697415797d2ff82fe0a4d15d2020489697eb5b4796382e62af76885974a128e6",
+      "combat": "603d97f14b9e795023165a1b7d37d6984387e07a6709737901459980fb0a9689"
+    },
+    "sheetSha256": "025301434e6b5f39a360fe425efaa7bcd9b783673e8bf8b602d5f13299ed725c"
+  },
+  "bestiary/rush_loom_spider": {
+    "sha256": "9b02fad01040c0fb236c59049c07cc19902f7d2a17e09d10f50dc2ea9378b6a3",
+    "portraitSha256": "0990f825da6c498318a3ab51e2b03507722634edc5a176dd1a06b2162be499df",
+    "silhouette": "Eight cane legs with ridges, hitches and narrow planted points. Beneath the fan a cluster of glassy eyes sits above separate hooked palps. The sail narrows before the three reeds fly.",
+    "rear": "Woven bands alternate around the radiating spokes. Frayed fibers continue past the rim above a full plated abdomen and tapered spinnerets. Some fine fibers vanish at low resolutions.",
+    "views": {
+      "study": "491ad338c4b5fce8b018cdaba47ee3bc7f141afb15e671240ce4f3b29d84df0f",
+      "side": "2f3f483abe4dca8f0f4b324d6e3dd36e894268c47250cbd163ceb8db7d313dff",
+      "rear": "f037e5d4c39da614eec732d4f3938b175395352192e7edcbfb3fafbd1a9369cb",
+      "combat": "4a11a44a3a826af689852ad5640b1863b9ca86bfe0952d8246341b611dc61c76"
+    },
+    "sheetSha256": "a17471264f186a9648213369fd8b975f3431ed38d6206946636383faf387fdcb"
+  },
+  "bestiary/mudbell_toad": {
+    "sha256": "80966d938bad421f7c153efa2c8a98cbe4d378b291b505ea91b97918d32bfb55",
+    "portraitSha256": "9bd59765cb36855d9f66d748e27bb12c1c965de8fe06546e6bbcf10219dfe401",
+    "silhouette": "The throat carries individual bells between splayed forefeet. Both projecting eyes have radial orange irises. The lowest clapper meets the water on frame 34.",
+    "rear": "Raised nodules and bells continue between the folded hind legs. The rear keeps a strong central ridge above the haunches. Some broad skin patches are soft.",
+    "views": {
+      "study": "99a9b675b11d5ea569d06189c7be3ff22356dcf485e6f689367d1e298237d8d7",
+      "side": "a7e198fade691139dc83efe806e280fd571ea474151e22881fb2a18cdce1480b",
+      "rear": "3bfe98a8007ded08fa271bf0c0968a7d33f5c364f2843b07f481d9ff567cfe27",
+      "combat": "956b61f9d3989257b53c500d3a3edb44c348543332dfc1775931bbb284560403"
+    },
+    "sheetSha256": "c859675fcb72463dc5306fcc7f1b1699b967b914d0b3d17ee9669afefea52858"
+  },
+  "bestiary/eelgrass_strangler": {
+    "sha256": "91dc4d919621b9bab3ddc365c564c3a56a618d387ad05b230e5e626baecb9324",
+    "portraitSha256": "5aaeb5f686e2dc4043ab5de21774f6669db93946ba270744f90657f4ead7835e",
+    "silhouette": "A long jaw projects from the pale head. The whip-like lariat and mane have separate silhouettes. At 23 the loop tightens, then the neck reaches forward without losing its base.",
+    "rear": "The coil overlaps itself below the upright spine. Long grass sheets turn over the neck and spill along the sides. Strand tips sometimes meet the body.",
+    "views": {
+      "study": "345e7fae822ba46809a3e1ff3b29410e3c254dbbf92b145d3444f5ffec98b822",
+      "side": "54bdb0ee319428863cdf2e9e97ef7feb0eb86ba1e3efd3b0053925c371ba12b7",
+      "rear": "50b64d5d6b799a1466aeadff55c95f9fd67c2d8c8c0255e6ccf73fc0fd0bb68f",
+      "combat": "18469c8ead44569055f5bca54fb589b255f4a453c3891856a224f55070696ecc"
+    },
+    "sheetSha256": "dd9d0a30b7f9849b459515bf9414fa3a24464e6294f080484bf072adda80602b"
+  },
+  "cast/pol_dew": {
+    "sha256": "80159179b111854002e9d37b6a512dd7d859aad1971428ad5fcca80461e0dff0",
+    "portraitSha256": "45dda8e4eb717193adbae1cb2a62919366531d10ad9fe519b09547d5224768f5",
+    "silhouette": "The felt hat shades a projecting nose and a bearded jaw. The lantern grip remains closed as the lamp tips outward. The other hand holds the long shaft with its heel planted at rest.",
+    "rear": "A curved rain cape carries a row of copper studs. Long coat folds project behind the legs. Some deep sleeve openings read dark at the sides.",
+    "views": {
+      "study": "0272b056080537071c41083ee286bbbda9b20165e6d948bb18a90ae4ef0a8d2f",
+      "side": "0e38b20b1d0c1a33758d630a028ef22b7034edcfd6f7e9ac9e56810a884e45a0",
+      "rear": "02cafbf1f9e340a311ea14b283c044e95c86cfeb79f0e99c00d769ee0fe9d1a1",
+      "combat": "f69853b05d103e635347bdce4a105669e2e5f06a0181c2ca880a0ce52cb690e1"
+    },
+    "sheetSha256": "c2a7ccf3132e1632d9f172a9711d96a7911f65ab41a5ab043beb264ff3663114"
+  },
+  "cast/iona_ness": {
+    "sha256": "f6e2e9deffad5c027f159a197f713e4c2afc694645460a29b560dae9f94cdb85",
+    "portraitSha256": "917061d8e72037b2d3e5ded819ca42883e4e8b34162c9b1c585b28f9c5ad5aa8",
+    "silhouette": "Rounded cheeks framed by loose curls. Both grips follow the spade through the low sweep with eight clods scattering at frame 35.",
+    "rear": "Hair coils into a bun behind the ears. The rust cape falls in offset torn layers with soft folds under the arms.",
+    "views": {
+      "study": "fc2229ff5fe317799ded5b0241b6459b672fee8d3d14ca1a8dbdc4c0c0f62f96",
+      "side": "4feef6d2b837d3f1b9381abe840733a5eb106ee0931b3ee273d3708597854036",
+      "rear": "51d2e8da4478008304e5926f8727725032b75a9ebf005f8651ca20e3bc2eafff",
+      "combat": "3f19d9aa69a9f686f744eeec1297628b67d72d8d5f50c7ab34ce3e7cbe2962bf"
+    },
+    "sheetSha256": "9378f9cb940d73e2b4a65f7cdac53b6de90c7c759a63f7fe8e2e6b72c29ae7ea"
+  },
+  "cast/jori_wale": {
+    "sha256": "2b882a6595f339f796e9ab9239087f654e7062599237999e26293cc915f9a25e",
+    "portraitSha256": "ae11dcaafc3d9c1626f08565ab283e972001fad10c0992e1ccac1c813948f153",
+    "silhouette": "Dark irises sit below folded lids. The shaded sockets and longer arched brows hold the raised gaze above the open fan.",
+    "rear": "Short hair follows the back of the skull down to the collar. In profile the hoops separate from the jaw and the fan clears the nose.",
+    "views": {
+      "study": "3c8667de78e998eff9c06c170f4af1f72172e3f9952804dcc3ca01d1cd3083f2",
+      "side": "333ef7535a7043875e758111ab2db05f5ac575321103a292b9adda0285fc6add",
+      "rear": "d1e8e184585c0c111f49a955e49f06413a8557e673159329a68dd40378e50f12",
+      "combat": "76d90f92413d9aee43029f08643d12013ace3f106f5d41557157dcbfce9dac20"
+    },
+    "sheetSha256": "0a32e809ae3b04d277ee85a9ec0f8f118caba6606c28d9c4651513fdc9f4187f"
+  },
+  "cast/maud_weir": {
+    "sha256": "99d08d1411b62655d9a936130cde6e0478a104589feea921de7d032e7b22a966",
+    "portraitSha256": "a9e154684da285563e4a0a55cf6b366b578787b85a257b4b3fafb3f2161fbf25",
+    "silhouette": "Both hands curl over the straps below the scarf. The yellow boot lifts with the knee at frame 27 and lands at 36 before the wake spreads.",
+    "rear": "The stitched canvas spans two vertical posts with a spool suspended at the hip. The layered hem overlaps in profile.",
+    "views": {
+      "study": "cc7f510c7b2e7c4529205850c6288999d4f9c0cb4625cad213c2f6bc12d79732",
+      "side": "2b535d1cd39d7d10a6739006b2093e7082d5cfdf165e4ed5c0bdeec62412e565",
+      "rear": "447391bfe20216977677525c14193ca2a149872a9015f96126e295292d658b01",
+      "combat": "5c28398089bc95859c5197d67ec6e7ccca52a721f26ec8df21ea88a914b783e3"
+    },
+    "sheetSha256": "9f943bc1293a25caeae0ab4415a42449d04b4e83421998835bb908dbe9656baf"
+  },
+  "bestiary/sedge_hook_heron": {
+    "sha256": "be05985a4e4770b8d0a6570d2bb736154adf1193d7101bef0adfc82c297e3187",
+    "portraitSha256": "4b3bd59f8770637c6fa772bcc452ef9630ffe486c9be73411cc86788566361dd",
+    "silhouette": "The reed crest trails the narrow skull. The black hook dips at frame 22 and extends to 1.824 m at 36 with the supporting foot planted.",
+    "rear": "Split long feathers overlap across the rump. The head-on view foreshortens the hook, which is clearest in profile.",
+    "views": {
+      "study": "e63679be0d1277fec2060d3922167b62077fc724be5df68d7ff000b2a46ef76b",
+      "side": "211015555f12fa7e2882eef2c5ff57ac3d3d9da79d2751dbca3a6a4c0c4fe326",
+      "rear": "6d4866b785b1bd9bcefc2aafb2cc00a7244abc8a12cd0ca0f6fe6ef663db7d1b",
+      "combat": "25fc102cff6a38e125f71d536d4e00b3e678c82c5b8b4c821986085a134b1204"
+    },
+    "sheetSha256": "1fe253b20b949a02a79f67552bbd635f277492583edda26d83de3e9441f337f1"
+  },
+  "bestiary/blackwater_slink": {
+    "sha256": "bdc1125c2120969ff2d7915339b4479a46bb6ad11a2298ddbcbdeda335e13049",
+    "portraitSha256": "8654d555f4eca28275f48b0601c67422064e4c81f4e80660a564320a19edd868",
+    "silhouette": "Cream guard hairs run from below the chin down into the wet bib.",
+    "rear": "Short dark locks break up the reflected bands around the shoulders.",
+    "views": {
+      "study": "ffe1ee299e449fcfa7d2a5d69dc57b86c4dcd7b8cdeaaa41482d5d9b34e65179",
+      "side": "95eddc7f419fd791092208d8d87209fa2469628a6fd85fd990a819ec779ecb11",
+      "rear": "5d8fb46b30a3ceb3fbf3597c6b52299c6e3247bcf88dc0e5b827bf908eed114e",
+      "combat": "3c8a13a39adf83a9bd45722227f036241dcf3f33c410e73588d92508205ffe79"
+    },
+    "sheetSha256": "c82eb7105bf35edfdb9da4849a25839dd9c21815b988d049ef8eec612cff42d3"
+  },
+  "bestiary/peatback_groundling": {
+    "sha256": "013285c9fe1011ed2818c43d6906fa92d3b2df287da63866af24320b6f2de4f4",
+    "portraitSha256": "0d188d67680b02c6ca03a048e2915e71ee7f623c9709266560af0ac62f07a46f",
+    "silhouette": "The low head withdraws under overlapping turf blocks. The shell drops between the front feet at frame 40 as the weight shifts across diagonal pairs.",
+    "rear": "The small tapering tail clears the rear arch. The rough blocks are offset at the seams, with blue flowers above and darker soil below.",
+    "views": {
+      "study": "69a73117450d3503838853fa365a8b6029c33ac05c67210cd4b27cd34d78d68b",
+      "side": "21d6e9282e27485728af84a387acc0026a2ef878308c26ce78273a17afac40fd",
+      "rear": "4eeb32659bc99d41adbd742d317d4237212bcdfbc6b787c04064a15168ffcf3d",
+      "combat": "c7e1be560e0b015e6f12c65d5a4a4f45dd2cdf55aecedc8f609825b116bafd89"
+    },
+    "sheetSha256": "11b98a5c3f6fbe23543555b5400afdf02264be391af77c8ac6887305c3620902"
+  },
+  "bestiary/drownlight_drifter": {
+    "sha256": "6fb710514bc533d4d0f070c57a117f78de8b7d0b5f44e3337f98a89781653377",
+    "portraitSha256": "e87e52189f9207e05871cb00c6a9c6b98d9617b8690592ce5a015d689b34c262",
+    "silhouette": "A translucent scalloped bell hangs over twelve curling streamers. The three lamps have their own linked chains, caged wicks and suspended rings. Watch the lowest lamp fade before the drop.",
+    "rear": "The rear painting shows through the thin dome. Broken ribs and beads of water separate the outer rim from the twisted inner frills. Fine tendrils overlap during the turn.",
+    "views": {
+      "study": "124631340b326f232d88acb8a3dcd6e4d229e94a0fa2a1a610a054e9a5030102",
+      "side": "f4b19765cd6f88ccd562e36ede3ca8344ffe456e44c113c30ae1771dafe35477",
+      "rear": "7ee8ff0487a89ac3504581ee975bc24d5899a482956e21730a0ed3a5510f3d0d",
+      "combat": "1afe082f681c901ceddae15f2dcef676565c74d291d2d5f9d44974063923e3de"
+    },
+    "sheetSha256": "a47bb82f83061144e4aa467b0bf26825c444e41b7d3d8958f8dd4439ca2b92ed"
+  },
+  "cast/eska_rill": {
+    "sha256": "6a0fe84a7338dcb16925f7242ee34e5fd30dd9cd3cab3bc9b4010dbdbc871f2e",
+    "portraitSha256": "0b16c53eeee4784e2ad1f70fab16569b3ce397836f0683e3d00eb90cfc7c2a5d",
+    "silhouette": "The green visor tips down and the gloved finger stays on its latch. Thirteen drops fan out from the bowl, with the leading glaze centered at frame 35.",
+    "rear": "Crossed back straps, a coiled bun and a fan of brushes break up the split hem. The raised glass casts a strong shadow across the eyes.",
+    "views": {
+      "study": "30fb98352a35072b75d70121bdb617be767cfbb423935bc672ec0c4c283cd723",
+      "side": "354ff2f5467db0533426ede5a52d7c8047eb3b5b4db1bc0cd1cda2b38ef43727",
+      "rear": "e79b4830096bc476a81eef7b13155ee51c02b26a5b3639e2036ea24a52351370",
+      "combat": "3d69f2e66e57c34a31f13621ad7283b8d97400d8780ae5fc9eb16058b79236b8"
+    },
+    "sheetSha256": "c5ae2aa34099421cefb8ffc511304416041784343aac257674f7758ea294a3e5"
+  },
+  "cast/cor_rindle": {
+    "sha256": "5b49eaf44d05b9a35668c8f53a94417235a2bf5619946e109742ab14eb763e10",
+    "portraitSha256": "57cf48b9d18a71f8f60abfbbe840656711caf68001ffe9ad9915f89ed47e5c1f",
+    "silhouette": "The hem curls over separate toes with nail plates and soft pads.",
+    "rear": "A continuous heel replaces the floating ring below the turned hem.",
+    "views": {
+      "study": "9ef41cdabefdf641f4b7a38664a05690dfb3bb8760631f1fb178ec11e4f4e866",
+      "side": "5893f64a58672af0b29759954efeb1f39e7d402a77be01d2f76174a14150d9b0",
+      "rear": "d3104add4d6177d5d2d75355941e3c9ca6d0157e30ed0700363deabd8104958c",
+      "combat": "f34254313fb982b35e0ef06f082251d899b440966a75452fd1327ca41c3f49b1"
+    },
+    "sheetSha256": "34834b0822a726cf152ae61419d9761127f10c27ac4d0a90a5d9532684aacb6b"
+  },
+  "cast/tova_lye": {
+    "sha256": "0378896591cc9e7e68d72fd33e1839eeac4a83d3d031bc0589754c26c17d3bd6",
+    "portraitSha256": "9ddb499ceb5031fcfbff8fdd9de785c5d1df0fae3c4ef380d0994446d8b7ad12",
+    "silhouette": "The mould rests on two articulated hands with carved white cakes visible from above. The two-handed lunge reaches forward at 26.",
+    "rear": "A tied bun and layered cowl sit over the back panel. Apron and pocket overlap around the sides.",
+    "views": {
+      "study": "8fd65f2e7edc165ee869792fe3f957bdff35df3f6242fed64fd06ab5129edda1",
+      "side": "b4062e1a8f50b8a3f5e2f5702c3b823bdaa3b77c5ae1bb755bbbfe6afb28c33f",
+      "rear": "324e638ee26912cf3defc8bf6c13acd25396d26a7554adcbbedc06b355bb2ff6",
+      "combat": "55b5fe6f01cb510ecb56daadc6d3b67e368ddd48516e54356cc4c41cfbbf07ef"
+    },
+    "sheetSha256": "1d61638782439d9d9beb404b2a4370f73e05ebe14457075f881de0414c9baf9c"
+  },
+  "bestiary/scoria_mauler": {
+    "sha256": "8c4352e02b2ab62d2d00598976a15606d6ac51e42fa1b04e5e45217cac4c57ad",
+    "portraitSha256": "169bad13d2097406a58094180a7aff0230c57ca38d0b780a21eb277bd740b388",
+    "silhouette": "The copper tusks frame a creased snout with inset nostrils under narrowed amber eyes. Steam from one side precedes the upward scoop at 34.",
+    "rear": "Dark basalt plates overlap above the hips, separated by glowing fissures. Bristles rise beyond the mantle and a short tail swings beneath it.",
+    "views": {
+      "study": "44ef5d77a64e1628cd230a6d260b408a6507ba30dced45f30cb9a590dc4296e8",
+      "side": "424bc936c7463052d9c7ce30a95c6b4f812a8f7b339994d88f981fc4dce3737c",
+      "rear": "17b85a488b9cc866ff99ef57e22db122ecb81cc11fd6b74d71388e804d5bd971",
+      "combat": "7fb4887b43f3c697ea58a9f806707262f15fe3bfa77d8d0b1eef94f8f4e1b64e"
+    },
+    "sheetSha256": "b7734930ca71cf13924193127730baad1736c29b326204840f7a96d6d8440503"
+  },
+  "bestiary/flue_siphon": {
+    "sha256": "a45cca12e551666b483308cbb0bbd84c5a31fbc94d3b9a08bd6350f569ac31a5",
+    "portraitSha256": "64817f98e5b13deafbf5065a548a4c9e45a785d4cf98d82edd2cfe49124d2030",
+    "silhouette": "The ribbed pipe ears flare before the wings open. Both feet land on frame 40, hold through 48 and return on 62 after a short hop.",
+    "rear": "The mane tapers between folded wing membranes. A few locks cross at the roots as the shoulder folds.",
+    "views": {
+      "study": "48e25a4632779390747e572eb04e2ce3b115717b9359a02e69309346920e246b",
+      "side": "f21748a7d09ce29c63f437e7826f77e74f3447698fe565b6f26c8b3d22758058",
+      "rear": "a7c24da64c4f2cd609b02f77a6f592f996ce0c58739c796fb6693c52a7e05407",
+      "combat": "20970afa8228099a3bbff9b9f576d2fc87c0cb201b69df6e6d2e0fc7a5955d79"
+    },
+    "sheetSha256": "b469bc1f94970910fbcb183e5dc5f9272d1d6914ffa299c02fd361d6b458ada6"
+  },
+  "bestiary/slag_tapper": {
+    "sha256": "161d80c278818e08bcda385b5eb49a8e314e76343ba9aa3678a16c63bfb67244",
+    "portraitSha256": "56f85ad22ed1ee630ecd88819ab27d34137731128bd4fab5b00c736ca7879032",
+    "silhouette": "The mallets articulate separately and hit left, right and center on frames 18, 35 and 55. The last blow lands with both bevels level against the ground.",
+    "rear": "Fluted split valves cover overlapping ventral plates. Side vents sit below the lip. The two feelers align in exact profile.",
+    "views": {
+      "study": "6efe3f3200f06017de012211d8e6ef92c8cbe91960e94400479e35d1a8d9bb57",
+      "side": "3cac9961d04961dc4644b3821b43406dcf52e314528ebc13c6cf646219ae872b",
+      "rear": "8ad01d0f5bd1f30dcfaa10a66c53bd7cbfd51189fa0c33fe907dc4b19fce1da8",
+      "combat": "f36d26494a0a027f9910bf90d23fa3940cfb7398f9386fcfb182cd289691a9cf"
+    },
+    "sheetSha256": "a1b65cce1b2d5d168b45387cceb2b4bc540f4442daefbc84d781cf0d39e1807e"
+  },
+  "cast/inder_clay": {
+    "sha256": "015c2780d0ce937a7fb9c4c51534b013b38060e1da294899b55f43e268b9668c",
+    "portraitSha256": "f9e53cf882ad72d8b1ef6721b25410c7098b3b878d5c9e32fe61a553a662ca4e",
+    "silhouette": "A salt-and-pepper beard frames the face above the leather cape. The palm carries the wire-bound pot through the sweep at 28.",
+    "rear": "Long uneven leather folds radiate from the shoulders. Wire loops wrap around the pot down to the fingers underneath.",
+    "views": {
+      "study": "8b8bdfe5a37f4d769a776f936e131d2517e124cae4b5f13a8378da0c1c78ae0b",
+      "side": "d355bbd9023a3611fcd40437b547b8207beaaa3ab1977506e602f1a965175a79",
+      "rear": "047c59b0804a74171f8feb13f3e64fd8c2c0c3096a20d266d3e627f4cb1e10b0",
+      "combat": "6e9acf57a3889f32f3cd918c307cb71a5c02d13a5082d27006d7bdd7a7c40212"
+    },
+    "sheetSha256": "7f4830345a4a89f1b3e29307a2255bc77466bfb4a528dfa2db043623d02fc28a"
+  },
+  "cast/anis_bask": {
+    "sha256": "89690c6a6e45644286c2d734ecc10a099d79dad29ccf0b279da6eee91038b4f0",
+    "portraitSha256": "c67ca384923b667c3e429a5f9f7c45bc01cc8f8dc04c2f1507cb4e99b56d76a7",
+    "silhouette": "A small brush and ochre glove frame the cobalt motif. The blue bird opens its wings and flies forward at 39.",
+    "rear": "A cross-body strap carries the tile panel. The individual locks are most legible in profile.",
+    "views": {
+      "study": "a88a5e660383410d8b91fb113e4f6b8e8eba3e7308c755c94062d6e23571a174",
+      "side": "69c51fc6b8894dd76d5677fb14cbd53f4e9b9380cb18eb1c7a6b197ee71a7bbe",
+      "rear": "9b08cc58e36e0a76e93ff268d232221a5fea33879ccb725212c4dbf824d0a2df",
+      "combat": "c55aa5f7511cb1612bc10c36c6d3602a93b490331ef69864a0a41a5f9b548721"
+    },
+    "sheetSha256": "333b86749e0c8d87424e3c18a536c842782b62452592cc5947a9250bf705b411"
+  },
+  "cast/odo_spur": {
+    "sha256": "5098ca9e3d8e186fbf7871308b31c70aa4e7e96665cef8efd28d1d87b3120f81",
+    "portraitSha256": "5455b99e446307314f3bc75fd969cb6696d2d1a0b2d28a0b1965e1c290226c9f",
+    "silhouette": "The low cap and curls shade the face. Both hands stay on the cloth as the arms twist in opposition and the central oil drop reaches the target at 37.",
+    "rear": "The strap follows the shoulder and the horn hangs from its fixed pivot. Side fabric looks softer below the arm.",
+    "views": {
+      "study": "2bc8ed2e05acfdbe33c5d81f89881b6fadaffa1e2c4938d1a91f7d941229e350",
+      "side": "e0cac905cac8cdf44a391c02ab371b89ade2a26a1c32ee7e636d73e6926f9eb2",
+      "rear": "3c0399b5aa510db96ae4c3f7d20eaa8f098c8ce980fb331912d776d9a3c5542b",
+      "combat": "12c3087b3fadc6c541a0189ac4695dd40aebb278396030fb0fb2ecafdc468853"
+    },
+    "sheetSha256": "0cf96515c419e0f3b75f9ec0029e64f4e526cf786ca65ec62af01d1dc289fd2b"
+  },
+  "bestiary/kilnwhistle_runner": {
+    "sha256": "3b468b66bce4afafe2e2468d56666a79b4b82893ecd99e7b438bfaf82b7b5d6c",
+    "portraitSha256": "4f56a4fb815d44351b5f060ff6bec3c2a66f6e76e7d252b174472c932cef17aa",
+    "silhouette": "A long muzzle and porcelain flues define the narrow torso. The pipes light in sequence before the forward drive at 38.",
+    "rear": "The hocks and tail taper under the haunches. Shoulder fur overlaps the leading pipe at oblique angles.",
+    "views": {
+      "study": "af9ad1ebdcb379fe4e1a5263a32031df40a0b7ebea1b4d7c84086af949ac05c3",
+      "side": "60f33a74d929a21d15fb0f60d379b44c8a4c9563b764631319d469882a6fbcc2",
+      "rear": "d99950d2bb58ddbe80db9e40f77136199911c13f6ab8ac399529e0a3a5ceea86",
+      "combat": "7b1183910255d2a2ec190f187369165e741a3567e2e38468a6dcfa519e08f155"
+    },
+    "sheetSha256": "22959c33d29166ecf19c3307d3f6572f410413e17eba077c53f2d660db8e2282"
+  },
+  "bestiary/glaze_needle": {
+    "sha256": "40d0e7189506c0bd93031caa96c8256459caa7c0689afea61042d7a360df4764",
+    "portraitSha256": "0f72c781fdb1ef8dbf29408eaf94783f8af3457e37487629513967c822c792f8",
+    "silhouette": "The turquoise abdominal plates taper into the long dark sting. The insect draws all six feet close before the centered burst at frame 34.",
+    "rear": "Four distinct wing membranes and their vein networks stand clear from behind. The two near wings overlap the opposite pair in profile.",
+    "views": {
+      "study": "db3c1fb6b5c1d836ed11fb9234740b82190b6bb6ba748799f523a61f49e1588e",
+      "side": "3de5357bb1a8ea5ff7555dc037afa9fcd18498f3fc2a2041977986d9356940bf",
+      "rear": "faeea3fe25730d0c845087a6d9c8c05f0f86d20355805f6bda00dfc4db994482",
+      "combat": "a242dfd607205e03e6686244a80f997aa6fdfdb2ecf05d4ca884f2ea409c6ea0"
+    },
+    "sheetSha256": "5d0c7c07a02581f62fbd6697a3cfbea3ae5e7f1ec5b537baafef329d4d167741"
+  },
+  "bestiary/frit_skimmer": {
+    "sha256": "c8cf7afc3ff762d4abf1ff36a787ab347e1e9a88b2aa2f54560081546e55cc30",
+    "portraitSha256": "d0be81cb522c25797870c9aed0261b822586c0d6e3d0f0bac9ff5c4ab2b53a65",
+    "silhouette": "Granular toes spread across the floor. The sea-glass fins flash in sequence as the body pivots to a side-on skid at frame 40.",
+    "rear": "Tail plates follow a long reverse curve. The jagged dorsal blades bunch visually in the near-axial view and separate in profile.",
+    "views": {
+      "study": "3c57bd14834018294fec6c3ef748a3e9df93003f34cee88f8a199a50a5fdf18e",
+      "side": "0905845b05c8bfc1737eb95b0db9686d60fdf4fc62699af30a1abffd89c70fe5",
+      "rear": "316430859f4e0256e5fc09949cabd7a70c0aa704ccde57cf3a609a98253dbfc2",
+      "combat": "a0d7d0403fbd4a9e344194f3e607acf9ead13e4912c5eb5ff12c5a72e4f89871"
+    },
+    "sheetSha256": "fd653605a93a48f791355e9f364772ff886432c4853fe66bbd5a760c5e4735f4"
+  },
+  "cast/zera_wicklow": {
+    "sha256": "e4e57f0013437236b02bf8f12cb1a4535e0c3f59b6826c932d675a7242f5d440",
+    "portraitSha256": "9527fa2c5291ddbc16341061ecde0caa57dd4cf9f682eaaff5a729119d9d92e9",
+    "silhouette": "Wisps of grey frame a creased brow and the jars nestle against the supporting forearm. A line of ink follows her writing hand to the seal at 35.",
+    "rear": "A tied apron lies under the folded collar. The loose strands at the temple join the swept hair above the bun.",
+    "views": {
+      "study": "135e11f42fd356a95e8935bc98a92060144a586a115ab22b25e4b3cb321fdf91",
+      "side": "3d68b586fd41b8c265445efd01c427158047aebc410a98dbb19529533c9392f5",
+      "rear": "1c0f579b06bde146e6f3c3f66bfe0a2bcf70943f675757dcca33ba7cf466ac9d",
+      "combat": "a52ffd34108d62e7c65a1c85c9ba61426b68535760afd2a889033de9f421eb1d"
+    },
+    "sheetSha256": "2665372b5b46584bdd56b33967ad42a2c61c9f2973bd8c05abfaca975575723c"
+  },
+  "cast/hett_sorn": {
+    "sha256": "a5fc7aaaa31f93275a3805e55eacebaca76e220a660f00d3e58e9d66c75a5b94",
+    "portraitSha256": "d45090db8900d35be75b96b5b694335b75dd88374c7691b0cb6d5d1b04d61917",
+    "silhouette": "The fringe breaks above the brow. Shadows gather in the folds around the eyes.",
+    "rear": "Loose locks carry the silhouette around the ears.",
+    "views": {
+      "study": "34a03d9e8d1c569f6bd4ed34afe0bb086d15ec5165e4f9feebf6efc3864cc7c8",
+      "side": "2f812cc315f334f7a64f428a64f52947a5bca07fe0ec828e41553d42589b272f",
+      "rear": "36d3dfec4f554c6b09555894f9cfbd1c94722fb86487463d92ac2665411f35ec",
+      "combat": "357044e3c44aa30958ea87b891ffd6b83e40b7c8583d0f2ac41b9f81cf41260a"
+    },
+    "sheetSha256": "c4c5941b4a2677c7b644fd19b6043cda37de31b95531b6427d19c90cb214cf4d"
+  },
+  "cast/nima_cinder": {
+    "sha256": "a3b6fe3241b692d91ab3a4d8fa5d6bfda81566f3965f3cf11353c2c26c05dfb9",
+    "portraitSha256": "fbdb9c64dfb5bf74d3dee9c83af3ca7358b73e9770d8e243b2bae138647062c5",
+    "silhouette": "A linen head cloth and shawl frame the face. Nima extends her palm and the first puff of frost reaches the target at 33.",
+    "rear": "The shawl drapes over the apron strings. The book stays tucked in her hand as the thermometer swings on a fixed length of cord.",
+    "views": {
+      "study": "d51b04d3346ba09286795e95e01cbb0cd4ed74eceeb6a1e62197c86cd87df08a",
+      "side": "55b65bae7aff4a1c07faf63b9f7897a23cf81b644829d476f17b045e49304f06",
+      "rear": "c257f4c59af053ac7aa3544b3d02a0d6efad7da8840bef17f22336c5b382efbc",
+      "combat": "feb5b343b3a308a0562f30ff0e97be23b7423e10ec5a3cd63dd826f2c11a1d01"
+    },
+    "sheetSha256": "4a7aded567c3cc3bfc280bd947b0d0542d54dea2ba85fade3cd58d69dd706361"
+  },
+  "cast/keir_cobb": {
+    "sha256": "c760c887d36401ef8c12e6783f4115a22cee81a1123893d2c93b008926a25b6b",
+    "portraitSha256": "b5e58133e542616b8dcccf8e2af344e3675aaffb44cee7176e7e7d94b94074f1",
+    "silhouette": "The mittens fold around the shoulder straps.",
+    "rear": "Stitched repairs sit flush on the worn hide.",
+    "views": {
+      "study": "f023e00cfca5ca0067dfca4400c35b0dfed307cd20f5bc3f434de67dabadc692",
+      "side": "dc06db177effe8b6b23a131852f885b57e2e3da9fc1bfa74d3cf3df951c4c631",
+      "rear": "30689960e7cee4f08bb3b1b806737146ed9827c134b7a09aa468ba40a6c5badd",
+      "combat": "35819b3662ff17aa2137682d0a2c179613c46a03523d9bee7ff16185b54b34ae"
+    },
+    "sheetSha256": "809e09eaa6ec0659e958f6b0fceefef14adf7147ea816cab038ad497f4a72d42"
+  },
+  "bestiary/ash_ladle_golem": {
+    "sha256": "c1d6af47994046d33cb56e8f0b88348d45d934a28d93817cd9039e9b57323f2e",
+    "portraitSha256": "6b8d32f5b9d21469983a23b7468476ed16d5a1abbd3fdff6c7ae14eea3fb613a",
+    "silhouette": "The iron bowl bites into the floor before a low sweep at 45. Splintered timbers give the shoulders an uneven outline.",
+    "rear": "Iron bands bind the beams together. The offset scoop hangs clear of the wrapped body.",
+    "views": {
+      "study": "54b8ea6450d0db843936355a16e9a24357ec2b79b3af06b1067c14954ca9a619",
+      "side": "eed32ee06fc1be2a59a6a2911e6b5c0ca9280d7e0b67e5a861c384880138e91a",
+      "rear": "2a8d5ba33bb05fe07ce6aba6db0778274b14ec3f1adf391f5ad71963350b61e8",
+      "combat": "bdd0b67caf3e899889f6bf305d041940f26e24b083247cf8c4f99927f9cbd826"
+    },
+    "sheetSha256": "ee037c242ef7187fefdb84421aeaf13f76fc610ed70f29efabe6cb1643c9bae4"
+  },
+  "bestiary/crucible_scuttler": {
+    "sha256": "be85c9f8d859f978ec43d8fc8b59a113ee63dea7de90afd50d956f7b23a62e6b",
+    "portraitSha256": "ab7613a33f05c87cc0d3115d08447e07cf335ed0c38b806cdd1a4c9efc96ac7f",
+    "silhouette": "Short palps sit between two pairs of claws under a cracked ceramic rim. Three taps lead to a synchronized landing at 42.",
+    "rear": "The glaze wraps around the raised bowl. The planted legs stand apart in rear view and overlap beneath the shell in profile.",
+    "views": {
+      "study": "ba75d2288539516198969b40d2811066144b148fc6bd70524e2a97a741221589",
+      "side": "1c4385fbd2f5694cb9c0eb3e78d5ac67ea6807e61fccddeb217232f2fa06fb39",
+      "rear": "ed5e5c63ec065c95d1c542d571e70d0de20babc635ed20142ef69eb28ceb663d",
+      "combat": "e1b3296c1e8ed1b297f7cbc0d1d3d8c9aab2e58866e843956e4f6b236352c4c6"
+    },
+    "sheetSha256": "05220e14e3a9e73c319c5da24de0c45f8feda200292ffd2b836c43f1f1740ede"
+  },
+  "bestiary/cinder_sieve_worm": {
+    "sha256": "988936fe7f1ffe3b27de12e1afc4505259cc842a364c3ec7c0ab949ee98aaa5f",
+    "portraitSha256": "3ce166bab7efc00ff1a63b0a82c26103c533074ecd83ae5564a248306914d092",
+    "silhouette": "The ring of teeth closes over the furnace. The neck straightens above a fixed coil at 21 and the mouth snaps down at 42.",
+    "rear": "The sintered shell curls around to a tapered tail. Embers show inside pits between uneven bands of clinker.",
+    "views": {
+      "study": "25adcf0e2ca35b241deb8f324c31aacf48059b3ddae4b50a6101122d2d2d4ce6",
+      "side": "5db5b20abe4535842926b71924a22b121fe5e65e07e3ff7a5c14c663c2bb0cc0",
+      "rear": "f35067c2579fc0692a534b97e85efc8f78b8d26b48c333cd75e2c1b19808784c",
+      "combat": "f2a30af5a79ffe58ba2b6b11b470871a97df865c5145cd661cff6630ff091889"
+    },
+    "sheetSha256": "2f32a8fd3557975b1c0f5d39193a5ebe6363831810651b176040b35ed289ca42"
+  },
+  "bestiary/ventwing_rook": {
+    "sha256": "57b82d10671ab4e6d8c8507c87d9239690ee1b7ff4402ec3a62d9163cb0497bc",
+    "portraitSha256": "58b3176d814502d9e747d14ec1b5806d3acbbf1e318cb3a63dbf2b7832e05f16",
+    "silhouette": "A pale crest fans out over the hook of the beak. The wing shades the eye, the feet leave the ground at 19 and the beak dips at 39.",
+    "rear": "Copper feather tips break up the dark layers of the mantle. The folded wing almost reaches the tail in profile.",
+    "views": {
+      "study": "b9df9ae5e532d49e3ede216c8062c4b8a1b62485a6e6698aab925d44d7468f0d",
+      "side": "f0049156ad3b99fcd986589f229814cfe6c196ca764759af6076b552e83c3035",
+      "rear": "21524a585f1a205d63b7f92d6a5a3fbe711544e94bfdea7a25b751c07ab675af",
+      "combat": "cf2b7cd0d211868dde08af95701133ceff2a8a9bf691f21f089edbce513f246b"
+    },
+    "sheetSha256": "64845b6cc33624caf04c9d51cb1fa72a117308a7898c17375aef5813e3ab9801"
+  },
+  "cast/dell_oriel": {
+    "sha256": "665ee09567a705fafe6091f17886d60da584bfda6d676506b21c38d849c67fc7",
+    "portraitSha256": "dbf88e364c9e2f4ed900c5c9c6ad160489703ed08750a3c9d220283c163b93fa",
+    "silhouette": "A fluted collar and two hands on the press frame the head and chest. Dell lifts the press to one shoulder and drives forward at 32.",
+    "rear": "The tied press projects beyond the sleeves in profile. Red cord follows the board as it moves.",
+    "views": {
+      "study": "5ded514fe12ecb9c5e0eae164c14475ac6c35e23f805d6825e12515e6fc4ef1c",
+      "side": "092c6c9fa44edcf24cf80c356fea3c69c9e3ae28dd7c75830d9c90df00419fcc",
+      "rear": "0b3a4d36190f83d3d21a5459cd4104c23e74334bdc79bd22a5f41a30a20bd827",
+      "combat": "39b253ea62ddb6ad560231264f6713d30de442bf2232af0f1fefc15aded0a696"
+    },
+    "sheetSha256": "30d3a56c520b03f9acd81bd837100381a881152f8bca1fc675923d169926e518"
+  },
+  "cast/runa_folden": {
+    "sha256": "ce1f6d87749008882afa5c16eaccfe0698ba30ec29e7e27d9a04d634cd483cf8",
+    "portraitSha256": "6eff324ee9ade9f52abdee99918946b4c33891985ad40af390b46720ba633d77",
+    "silhouette": "A wax-spotted hood shades the eyes. Runa crouches behind a wicker tray before the wax spray at 39.",
+    "rear": "The hood falls over the shoulders and the tray rim is visible in profile.",
+    "views": {
+      "study": "8634ed792a73edf6c12bfc3072fe8aaecf5cf2a42ee98433eedad827c6f01646",
+      "side": "69a2b3fb336662b8d1502a8c1b9efa3a7e84109d297ec16033ef9397b9e6d034",
+      "rear": "e28d03f539a3749ece3e6404682d14b0dd6ec268b7591fbf4ee54beb5a379491",
+      "combat": "ed08527d6c6ce0a4e72f9db68e755531927ffdc9eca211c3c7867bba727dd940"
+    },
+    "sheetSha256": "4ffe4fe1039cd5cae2e2f98cd86233c9ca37c65748190b019f4689203fd23f02"
+  },
+  "cast/ivo_nesset": {
+    "sha256": "461d5f5da56699e435ca6bc7309f0bb190ff94e4b569c4c87f92ff3ffe05f634",
+    "portraitSha256": "b640e31dd5dd2dc544d431cbafea534e7e272eaf1956eaa97549b2e819349028",
+    "silhouette": "The eyes recede under the lids above a clean jawline.",
+    "rear": "Swept curls clear the ear and descend into the raised cravat.",
+    "views": {
+      "study": "2d738c446a5f08411db19a101cd0fa18cbfb16eb24867f53dbf6461312c52ac5",
+      "side": "18c519bec7de98227a90bb867350bc1f781ed12b0fd3cc588a4b4252d7245fe8",
+      "rear": "61596721755e5a492c8779e8e81f268757232287a1c8384aa764b7bcab318492",
+      "combat": "6e965b615cbc8d779d748d4d1d0d7be5a9095ffb404688cba1e95deacb262cba"
+    },
+    "sheetSha256": "412d0cd9597c8c0d2f0c4e26d9333643decc8d1dc7d0e643324904f3e74bff35"
+  },
+  "bestiary/margin_nibbler": {
+    "sha256": "74b36b2f506756ae5133af68e4e22465e56b44860cf7fe4cb1b2fd369ee3667a",
+    "portraitSha256": "cdf8f0aae9d5116271d2db7ae34c0c7e88c6870eb41eb484950893767b7fc0cb",
+    "silhouette": "The ink-speckled muzzle rises between cupped ears. Leaves of the paper collar stand up in sequence before the leap at 26 and the bite at 34.",
+    "rear": "The ringed tail curls around a rounded haunch. The folded paper sits in two layers behind the ears.",
+    "views": {
+      "study": "cdfd7ce494cf104166f9e91d76548b2ab4757b68bf6c81a9a466ba18dc18c92a",
+      "side": "d6e06805643e450035354fe4b67f63186607c63ee600309c3d15d6a9942d10d1",
+      "rear": "eb6ffbc88f1685f458c6b4d7ce92d6af462f725fddb21a0c0c7facd0a36a3eb9",
+      "combat": "cb0f59f4b3cf7bffa15d6ff7df9f5c3698ab2acae670fda27d0c86c02f605bb3"
+    },
+    "sheetSha256": "aa06052678876bec37404e084ff4fe2af424c70826ef35934c7156c27c49b327"
+  },
+  "bestiary/chapel_echo": {
+    "sha256": "fd9cdabddd76f294e16d0795b256aea408ec628d932f2a6effd943aff802852d",
+    "portraitSha256": "088e5151cde33048368ee5d348b676975e15bd25dd59889676ef6b27a3959dce",
+    "silhouette": "A dark opening above a fine red seam reads through the softened ripple.",
+    "rear": "The warp fades toward the torn edges, with thicker cloth across the shoulder blades.",
+    "views": {
+      "study": "f5f2318fb54ae0e61659906fe608f03635785191e4a3455a8e36795741769a8b",
+      "side": "2b59c0ce65261d443951441337d266d2eb0d3c13558750d0aa58decff4090095",
+      "rear": "eea10f66364417ee9d053d823736065634639e07441d3a820d5ad2b33306588f",
+      "combat": "088a1d442b1d99085c94feb854c57f8db17bd7598bfb14a4020d93cc34be0ecc"
+    },
+    "sheetSha256": "c0ddcaa8031a30c4dcc977ffe12bc8af41c591ea09e91dd16783f98d3d5c7791"
+  },
+  "bestiary/organ_pipe_viper": {
+    "sha256": "8e0d63eebfe846220adc32d782781f807e82ee3f04fde4e015f6074f66384092",
+    "portraitSha256": "3f26f7d1787287419e32cdee4809dd4f299b56de62bb2a8c9b4483eb33f152a9",
+    "silhouette": "The long and short brass bells signal at 7 and 20. The raised head darts down the center at 34.",
+    "rear": "The pipes rise to different heights on the back and the curved spine tapers to a tail.",
+    "views": {
+      "study": "9f2d1a4309459ff63942fca6e558cf3af64f6b9b5d5d2cfa3a5e2a446563bbba",
+      "side": "94757f8dfffe5e945d0f376400fd076ffcb42cb5c943f7084faa911e453def14",
+      "rear": "8e3e42ba9f797620c15c2db5584c1ff50f62d25d2b97b1a10d41e86d2c0cc4db",
+      "combat": "d160c23c5dce7b6c5e756aefa272f367c260846a66dc4e12baf4cbda4b529df7"
+    },
+    "sheetSha256": "94815ba323b023e5bbae204e33ebfc677455e8bdee22a18c8247df516a10b390"
+  },
+  "cast/gwena_moss": {
+    "sha256": "7359f8c7a86eae1b0a1ff4ef2cfe2ebc5803ce15b8926262a813310e56b88c6f",
+    "portraitSha256": "01d14cbbb696642c191a32c0398456229835be119285d844d4e4f45a1a92a548",
+    "silhouette": "A swept silver fringe reveals the cheek and both brows. She lifts the basket and steps into the lavender sweep at 30.",
+    "rear": "The folded bun sits above an olive shawl. The basket hangs free beside the apron.",
+    "views": {
+      "study": "2c81d5947c13e695e6b19b1f22431bd76c39168a92eca97d0816ca40d1fdd92b",
+      "side": "126299229a212c330e5ee8f224d2e63a2a82fd86fc194fd4a87f2fc4ababb4d4",
+      "rear": "771304a20363ff34aecd95e7de213cfc5d1ea7a57a1b3e2c1c352a0d501a514c",
+      "combat": "a339eb13c72f67e99627e8a5d9d81b7608a87e16caf41537bb9a474d19e87c48"
+    },
+    "sheetSha256": "1a02bd194a7a48e839aadde204baf7a9b07507b348033d85e03f2bdcda349f58"
+  },
+  "cast/pal_aster": {
+    "sha256": "301f5cae061abb9977069d5f64b8f61f80d51a21cdc60c9185f459307d647821",
+    "portraitSha256": "44634ea626ed864bd9393600726079b483e13f4ee304a35528639391150c5fc8",
+    "silhouette": "Shortened the gap between palm and oak. Fingers turn over the edge while the other hand rests at the hip.",
+    "rear": "The capped wrist lies flush against the forearm. A dark seam runs down the back between the layered sleeves.",
+    "views": {
+      "study": "6ed16ed1935100c90adeef71512f2bbf0ccf8aec69074d7e8b5cfc06d0d54ae4",
+      "side": "5a603f3a4f2199174140c03aed4c3e43e2387b74ea464522442aa4f5124c826f",
+      "rear": "a43b6650750660507428b643b4ed43a4634df4c4222925ea650383667acda76e",
+      "combat": "124b6440db2f6d9f9ed221d197833b7901d879d299836d24d101b8168ba5370d"
+    },
+    "sheetSha256": "852a3dea2e32f9ef9d2244cbcbbf68a1f4341088085483682198c954507ace59"
+  },
+  "cast/sel_ard": {
+    "sha256": "318e87cb2c76d6698309e9dc543d7e33310cb3eb84227300009f351f544fa3ac",
+    "portraitSha256": "09eb8acc1906b5113e00f85ffe6385c8d2a4502054bed11b2d83ca3718c7bdcc",
+    "silhouette": "The cloak gathers at the clasp below the softened chin.",
+    "rear": "Pleats fan out from the nape to the hood hem.",
+    "views": {
+      "study": "68d27d79473d1aea79763c022bae543038021772b522c078599ad349f0789ba4",
+      "side": "5372e707499f33f69592b1ef08031535795d96381e596789ce7d529d98c58e4e",
+      "rear": "ac3e8a590ab016540d3fc5b8c06deb080538cf789c6d7059646446982011c4f5",
+      "combat": "f6dd7a9691742d3badd860c4ae53bfbe809a0b857093f332a25e274b33aebf80"
+    },
+    "sheetSha256": "e6fe54b7436cc160d657334a1e205ec4f7e690939dcc5cf940b3537a579b1151"
+  },
+  "bestiary/vault_waxwing": {
+    "sha256": "13e6045cb19232dc5a0559bee21a451c50e49165fde8fd91a3219c1ae25a9495",
+    "portraitSha256": "65f77dea11faaac7a33d2b5f42323e9767bffab4532cb6476986afc48a8dfbff",
+    "silhouette": "A swept crest and black eye mask sit above an ivory breast. Ten wax seals swing below the wings before the diving contact at 48.",
+    "rear": "Overlapping rows of feathers taper to a fork under the folded wings. Each wing carries five corded seals.",
+    "views": {
+      "study": "16e6f100a25d4ed734645be4fc6d8d428694f099404fd38bd6ab503d49bb0803",
+      "side": "058f5cb4d1867102da4772269aeb35023e85ee15e4d4e98d8be8d7196917d60d",
+      "rear": "168c23faa299e8fbf65d3fefe7a0a9fbdf3a92ded11c4d727d252702f781dafe",
+      "combat": "e371fb42bb56ac5ea2184cc3d78693bb0ccf5939a940688cbefdf2b9cbc1a5ec"
+    },
+    "sheetSha256": "fa115ce6a195550d917adb171c09330df9cabb04928c9af3f6c62aec1fdc61fe"
+  },
+  "bestiary/vellum_spinner": {
+    "sha256": "d95d5c8fc2da5ed7cc1ee0a3ff1b9d8dec3836be7ed51390605164a2ef43a345",
+    "portraitSha256": "6a407377e41bfa0645221fabff708cacd17ddbe0747477a887277d267e83bf29",
+    "silhouette": "Eight polished eyes sit between folded quill legs. The two fangs recoil as the inked thread shoots forward at 33.",
+    "rear": "Six courses of torn overlapping pages cover the abdomen. The paired spinnerets point under the trailing edges.",
+    "views": {
+      "study": "4e4d27dcac18793e5ee6bad6c0efba035f2ccef59223926cb363057ab824fc0e",
+      "side": "aa747be0a7ff43f8161a986e64eb544904373b1036709816e8f54d7683118da5",
+      "rear": "b4acbb77cd70f9b94d3c45347a381baf7b96b29ad3e81d5b433d21edca93893f",
+      "combat": "71784e06592e20cdeee4b7437e4f4daa2f189cabef0e7e13a32fc3130bccd3d6"
+    },
+    "sheetSha256": "a0a92f0726464ae1a31f89ab2cd8d32bee3dd2fe40a3e6217001d946c67d5695"
+  },
+  "bestiary/cloister_burrower": {
+    "sha256": "79e2b5fd81bb2bb03a26b567e20e2827cdc37474cb32a4de4e30ae873d6f8465",
+    "portraitSha256": "5ad2c522096923c69e270ba36d8c7a6e39e1233d5a9edf7abae74563c43e70b9",
+    "silhouette": "A pale stripe runs between the ears to the wet nose. The green tile rises above the back as the forepaws scuff the floor before landing on 38.",
+    "rear": "A brush tail falls between the haunches under three rows of curved and chipped green tiles.",
+    "views": {
+      "study": "26ae44cd4f00ad9c3d043d029ec817fd647da4363034ffeee578f3970efa826a",
+      "side": "ceb5f9cebb93ee8bfe2e7d7f15a84d26155159811222504b9cfa9b1c476f165a",
+      "rear": "041daec7c22886f08e9ba0c7e5dd89fca39fbdbd497b3201f70553c561fe5781",
+      "combat": "07c9a673e9676e6ac0c04776f285f59ca14c9141c4267f20c3e1e99b71151694"
+    },
+    "sheetSha256": "c76f6e8339972530c9305005a0f54148f0e08139a2bc6cb49fbdb725e87005df"
+  },
+  "cast/taney_bell": {
+    "sha256": "f244fb9e8a5b5875648051c7bc399127dc58fc41c7774fe26df93bcf61a5f904",
+    "portraitSha256": "59f580a7560a19d5efef982f94d262535e7f31c3cf3ec61c4774bb75dd4f3aa6",
+    "silhouette": "The left hand holds a curtain hoop with an open burned edge. A red thread winds across the opening before it snaps forward on 36.",
+    "rear": "The pinned hair lifts above the embroidered cloak. A row of bobbins sits at the waist.",
+    "views": {
+      "study": "1df7de4d099d6e1eb04fb48f55c40c3d2fcee63e9b8edd79a84da52375faf84c",
+      "side": "95c4ff32bb80eeb5c084b630ef4e69cdc120b8144526269614e917b47b3179cc",
+      "rear": "73d0d0b581a8cd503d5aaa3e118a303b0161bb10d00265028e3f9664b064d4bd",
+      "combat": "6b2292b403f23756bb15a332062132a3919ae3787f001d38a81ff9c8e78e20dd"
+    },
+    "sheetSha256": "18c2b868136c5c7edc98fa62bb55feb1467a68cb7acc1708b4f7098c129908c3"
+  },
+  "cast/rem_vell": {
+    "sha256": "f6d058e99c4e08d69289bb589e02dfd7802ea3f87a6c455e74bcb58ed89b581a",
+    "portraitSha256": "edfe766ffb72e78cea53daed868e637d9d4da44f2356a96c998cc12bd1bcd5ed",
+    "silhouette": "Round spectacles and a short beard sit above two bound books. The star cap of the brass case reaches forward on 33.",
+    "rear": "A stitched chart follows the back seam of the dark coat. The book and case move with their respective wrists.",
+    "views": {
+      "study": "1cebeffb0e9383bd8bf46e9fa8a65bc904fe7ea45f1c8e2410b049c6665da925",
+      "side": "39350ef89fe03f08f941428f71e60e946813c718d205c4e0b0ac625be94c1a78",
+      "rear": "a879b2a88556624285f3ed43c58dd139cc06ac84a02c1117e55cef5686d43587",
+      "combat": "507bf3198408bb5f62e2b1e7d3c5ee227df38bc0d95dfd200dd61d86565b58de"
+    },
+    "sheetSha256": "53014df93ffb2e2253e92b6d69a1f25bd2beac64cc29b30da19c2d0ab6fe103a"
+  },
+  "cast/ysol_knot": {
+    "sha256": "136fec0f6e6a5f80f30d5e2a76b3e879266b37c31c96814130c1c64668c4afda",
+    "portraitSha256": "6e535980fe11b7f6f1a7901315df596ac8abd5f82261b11419b3ffc59a97215d",
+    "silhouette": "Ysol brings a large loop of rope forward, letting the free length swing out to full reach on 36.",
+    "rear": "The striped panels part above the boots beneath a knotted belt. Hair coils behind the head.",
+    "views": {
+      "study": "595ee9e1b70581764dd2e16edc17434f7937c65b4f1ecea75fa963437af64e7d",
+      "side": "ffcd3698169928d03455219bd23f2761a8ec7c945f55f87f5ee916ba43d6a7b7",
+      "rear": "fa0d08417d882635567b21e24689197800e157e616b66bc0346c5f8985f705fa",
+      "combat": "e3a7533c67fc847ff9056740b14d8885438f83388d7e3264f239a368209c8c36"
+    },
+    "sheetSha256": "18ae28f9b2bbd9799837bd84dfb183c0ff23a2f154c7d2c7d847ce1141a42d08"
+  },
+  "cast/dara_quin": {
+    "sha256": "a76ed508cc3d089516c05036af931e9cb771adcf26480110f4a1f7978394a458",
+    "portraitSha256": "eae8cc7acf2e00aaa893df28d9ea2baf85d5a27de3400a97e29f0e89c4a28006",
+    "silhouette": "Both hands grip the worn edge of a rubbing. The first chalk mark crosses the lane at 37.",
+    "rear": "The long copper braid falls over the trim of the short cape and the outer skirt flares around the boots.",
+    "views": {
+      "study": "66b26d0b41ee691ab90c84b7107001271dcc734640356f98172fa34e51b713f8",
+      "side": "ef4d2926a9beba3e490d566f977a84733081c59766f920e14b49108be3b9ab83",
+      "rear": "f0a93265f32d41c909f255282574619f7723caf051a9d7a0e6bc6c0e469073a6",
+      "combat": "783ae2b7881f2eb53b696c94989d5eda389287a035bf61506bb49ce10bccda1e"
+    },
+    "sheetSha256": "c0731d9fd35dd37cf9fa52eefe0d3127efcad7a77904726bc8a77cdd5110f386"
+  },
+  "bestiary/bell_dust_bat": {
+    "sha256": "2b98a6ffddedb620c10b42b5db2815fd348bbe9097cd98fee2a110d2e5cfffc8",
+    "portraitSha256": "6e9dd6e45e3a7bfbd104b1bcddb9e77842ff4c5078faec2d429eb0608f8c8949",
+    "silhouette": "Pale hairs ring the muzzle below the new upper and lower eyelid rims.",
+    "rear": "The light outer tufts follow both joints of each ear.",
+    "views": {
+      "study": "f344f2918bbf6ccad2db549a16e13bdb203e469920080318bd4250eef6368e13",
+      "side": "5ffce7fa13503277c54ad26a9e19d0b97c4d30dfdb4592b2916d4bce70a56582",
+      "rear": "b24ed55d031afc48cb7e75bb3a137d68fc04e32e792b84ef0302dd6ba9fdbdcd",
+      "combat": "c448ea4891a8eec7e34a7578860e64fe44cdf2f33c5f42cf7e99b274939cbd0a"
+    },
+    "sheetSha256": "a80f40f00f6f42469eedae29d96205b898d6d9a4e3578d40a3e0800982b20aa9"
+  },
+  "bestiary/folio_stalker": {
+    "sha256": "02700dad6ba4f327c2c156e7522e3859d86f5c297fca2e5cf89b260e477a3cc7",
+    "portraitSha256": "f76033bf0a03ed52d1068b474171392b21f2a4dd354209d765c47716f3d3c709",
+    "silhouette": "Two long antennae frame the staring eyes. Both hooks fold together on 42 as four legs hold the body above the floor.",
+    "rear": "Twelve hinged leaves open to expose a narrow back. Their torn lower margins fall clear of the legs.",
+    "views": {
+      "study": "9ee78591c78727979c6bfa0f7a7e79e42a039aff999097543ae8fee9f0905225",
+      "side": "4b18a3a99a3ca9cbcc4275a02941c5709d60aa2bf5e33edf85f9523ef65a8826",
+      "rear": "2a73f4b3ecde17ed5888a331ab8f9ce05fabcd7e680212b028332996eaef21ac",
+      "combat": "c6797915e7966f229720f8952b6d39eb6ebc1b51c5b6077240a2c511cc3cf2f3"
+    },
+    "sheetSha256": "712fc0f9b3f6bc7c2b6ca92b4e6398a82675e1e5629f9b1b03edf96740478831"
+  },
+  "bestiary/pew_rail_ram": {
+    "sha256": "c7674cda76b048d8495a1a6372dbe4bbc33c38e9b650a79098ea6e4d315c63ea",
+    "portraitSha256": "6c64ad851c00449bb8091703985432b793f5fef6c0a4302e7ec8158e3819ff83",
+    "silhouette": "Polished wooden horns frame the narrow pupils. The lifted forehoof folds back at 14, then the head drives forward at 34.",
+    "rear": "Two red valances hang over the hindquarters with rows of embroidered quatrefoils above the fringe.",
+    "views": {
+      "study": "a6f993b1c0a6c111f001581ebbaaaee5d4e70aa4be8ee79efcc323cad98d4d85",
+      "side": "f877a62a3dc69aa3d74a6f477768760a2779378ad01445bcbbefcbb36e936fc1",
+      "rear": "e63a6c20fa7a93103b230fe00da1f9bd8358c6175edb188e7456bd6d6bce73e5",
+      "combat": "3d7db5d9bdf937c494ed3b0800f51a0ae0974064a0098c9acf03dc61ab2e4044"
+    },
+    "sheetSha256": "c21bd6d5440b493a69ee24312a1cb944483c59a0b607bb28c30f11d5145b9685"
+  },
+  "bestiary/chantry_threadworm": {
+    "sha256": "d3fdce313324ec9d838198c1458db0c8f812b9356fdcd03a884150d22eab33ed",
+    "portraitSha256": "196a4b64bb552686fa5d048e48bbcb64d535d136b2c6edb2959057a0b331df3d",
+    "silhouette": "The ribbed lip folds around a recessed throat. Red silk uncoils ahead of the mouth and the front rings contract as the thread rises on 41.",
+    "rear": "Knotted cords bind the two broad turns of the body into successively smaller rings near the tail.",
+    "views": {
+      "study": "fa3c701275aa6848984f10a82357f11a34cc870760128a6e46c1c5f6902ae3af",
+      "side": "0b72591821b05b9db5e54dcb26dfde0f4ac8f0f131d5f3a11b905bfa0dc029a8",
+      "rear": "5a636cb0c128188f111df0603b477148e11c898f9f593b155fe0249be95717b4",
+      "combat": "1186477487c87634a197b1b66a5ce3dbcf3893de92babe66589da6c8fa5773d6"
+    },
+    "sheetSha256": "86b1247b2faa8fd25da1a314cec96cf6e0539eda2469a9972c65769014d36977"
+  },
+  "cast/tarin_foss": {
+    "sha256": "555ad21dbbdf5ce863f0bec13b55e781bd63791193a509d7071a774da1bb42ed",
+    "portraitSha256": "2b1318dda22587a918093d7d1c36305314ac468cc8ec1f26ebc240a8c2c3009d",
+    "silhouette": "A hood frames the upturned face above the crossed belts. The lantern swings under its handle as the sample vial rises. Contact is on 30.",
+    "rear": "The point of the hood rests above layers of worn travel cloth. The lantern hangs free of the coat.",
+    "views": {
+      "study": "0a373835d3ac86b737613db6d69eb9b935cfc162c35ff6a28d1a36bd42c974f9",
+      "side": "4eb40a20deb3228848d9f76abcf808d328a0f685ad13357fa0f54dbee271fc42",
+      "rear": "f38ec617425368365afd6574d65e5440ba9d6f614cc2eeee4f7bcd3f70cab282",
+      "combat": "21c8d7899a46da1aca2f5056456c4bbde9f3548bfa0c26695d7142402335c3f7"
+    },
+    "sheetSha256": "d4de133f82a1a3ccb38f699f44f727c88df8d3abc291c5fd83317182c22b4b6f"
+  },
+  "cast/ola_kern": {
+    "sha256": "554f81ad04528155f4954913fbda6251f40e3f2ac9dafa9cb1474c8e83509542",
+    "portraitSha256": "50ddf058d769ad786fbfe97310e80702016f81f75aed2710f9765a32ba52cfca",
+    "silhouette": "The raised brim opens a wedge of light across both eyes.",
+    "rear": "A seam follows the hat around the preserved crown.",
+    "views": {
+      "study": "c87a45a0b07cccc730e21bca182238ce1eb2eea3ce57675d7857637bd060599b",
+      "side": "61ecad283071fa3b7d16f443d5eb62640d6023b35bdde93807cdb86f0bbc17e0",
+      "rear": "0d613120918a43f19fa80bd46e0226a82b1f049f6c06980db849161afd4a2a9a",
+      "combat": "6694f79fc6397ccf6fff95c7149c7b18d53fbc5bf13863ee45006a766c5cadf5"
+    },
+    "sheetSha256": "5e8aa43c7a312e572730cfb81460e813a7e8e279b605b9dbabc08f9fee024356"
+  },
+  "cast/brami_dove": {
+    "sha256": "c6218612f2882622a56d96d8a9f24f34bdcf5226f32956d01a94c8caf754f2ca",
+    "portraitSha256": "816241ddc4ce2543b18b2ead9e8f81a27259a7d45642efc880045bc8b4c2559e",
+    "silhouette": "A gathered cap shades the brow above a curled beard. The flask tips towards the open palm. The shade reaches the lane at 35.",
+    "rear": "The scarf wraps the collar. Tails of russet cloth hang below the belt.",
+    "views": {
+      "study": "e5be27827fa837b413da3debfd5e64e7f4010cf006a5cbadc326c5ba4510ca8d",
+      "side": "a73fd6ddea78f7033dafed8c0d34f2fa61f94d044598c572c05d220ceb8522c8",
+      "rear": "c2df7ee2ba04cbd964219b0c21076cc80eb9272fb8d54012837ece65e870e028",
+      "combat": "42c00114f8ce9270a2a0fa572d91571aa29c7798dd518dbf83bfcec29637cbd3"
+    },
+    "sheetSha256": "073847d7ce425aa29693a059f2f971fd8cf7627f87f6f67fa2ce3187829e24b9"
+  },
+  "bestiary/whitepan_viper": {
+    "sha256": "be3fd37fe3a9839556b22966d3d0a2c4c13c66c709f9599873cf60c5b8d4b40f",
+    "portraitSha256": "187a89d0b14d2b58e832def3de0062e8f432265156a62a342a0de7e28d374148",
+    "silhouette": "The mandible now sits evenly between both cheeks.",
+    "rear": "Stepped salt crystals run down the neck under an uneven crown.",
+    "views": {
+      "study": "d90fe4d0b305f0618f284d37ba16a125492bfdf64b813de9e9c9933c873b6421",
+      "side": "1f3504ba58776365e3200931d13335bb79d595bcc6218c3fb3713eaf7e31c217",
+      "rear": "575b9066532a44ebbd042629e8937614c3deb64fd752563a27b370066c12fed6",
+      "combat": "a63124533fbf37fb435631944547b928561f705297147d0a90403884348d8e44"
+    },
+    "sheetSha256": "9279c452a482bdc79d682c86a9262a83dcebdd3ca6a17c1755f5fbb9785cda92"
+  },
+  "bestiary/crust_stepper": {
+    "sha256": "d5097b2f185f838ee4a3f947bf1400dde44e463ea67ece7c2f330605d319ec5f",
+    "portraitSha256": "8a96f30399072b142031c50e1d0fe1c26ba887d5914a1964a481c7354fdab66e",
+    "silhouette": "Two branching salt antlers frame a narrow face. The raised forehoof comes down and a line of cracks reaches the lane on 47.",
+    "rear": "Tapered tufts of long hair break the outline of the back and fall over the hind legs.",
+    "views": {
+      "study": "7170b9b65632cbe56ef1e75ceae1ac986d7860b8f79dc815fcfe91655b8f4697",
+      "side": "a8ad1ee685567b61c4ddc410e9cb02753a4b6675e4fb97ca83f4e078a770a5f5",
+      "rear": "38438e33790f8041985fbcd36a3e3861847c837ec75ca5bc3397eccdddf4fc30",
+      "combat": "d6e6febe05dce53748ccee7458c7f6700bd027cdef419c9282a2bf674efd4a2d"
+    },
+    "sheetSha256": "f9388094d2ca690a6507ef9cf26767f5d3a9bbc9b1e2fb009df12bd95e60c5c1"
+  },
+  "bestiary/dune_flask_beetle": {
+    "sha256": "f3997bf28db1eac14f7e3aaae9d897a9856f31c992b1403521a86b258922579a",
+    "portraitSha256": "57d3195a5f7b0bebfdcd40f2b36753518ffbdb66cf1bc90ddb442153474fd390",
+    "silhouette": "Paired antennae and toothed jaws lead a salt-crusted glass shell. The pale waterline shifts as one side rises. Six legs fold along the rim before the roll lands at 42.",
+    "rear": "The dark cobalt halves meet beside two gilded seams above the overlapping rings of the abdomen.",
+    "views": {
+      "study": "3ed6fca9ed372c8750512dd47a90a147b227f74d001c777f5e5d28548d8ba874",
+      "side": "7f451d4ef9d131d4eaa414f5e1bf34a163d92c9b9b0ba142e2af09ba7ea1dfc2",
+      "rear": "1cd113b99ac869c1e980548f6c1f62c3665db3f7f0137a4cde416520ff7b0c30",
+      "combat": "750259be2032b95e34f0d3c6d0dee1e417d9768b2c1437558c84342729e6288a"
+    },
+    "sheetSha256": "5fdd30142716d140a270d5efabb88daf669397f87a272656ec8fef776b961cff"
+  },
+  "cast/esme_clast": {
+    "sha256": "32ab15581cec3bba7d952a450793dfa6cbe6cb7ac117077f963415ecb74d4e8d",
+    "portraitSha256": "c2371adb50b881cc1412e0823f0fb929af0ccc14e2d0751d672fb58761ff46ae",
+    "silhouette": "Pale braids and dark lenses frame the face. A pencil traces across the notebook before two suns appear on 39 and 40.",
+    "rear": "The weathered cape breaks into pointed panels over the boots. The blue book remains anchored in one hand.",
+    "views": {
+      "study": "54cbf78b23bebdcbf6691a697d776ca1541e61f4a71191a414d6b84fedd9a539",
+      "side": "3b7c9c64be130c68c60210993c39b4d4abcbabb8f134d698fb5059a63f802332",
+      "rear": "5d43ddf9962d2ad4a7e2d78de06cf41720d4c6e5ff05b5834f724a265b89559d",
+      "combat": "0705e63bf604184a064434a551daa945ae910c5b19bc799cc0dd8800effc53c5"
+    },
+    "sheetSha256": "96c92a48f5675b1e0e50f044af55c3bdec7a07070ea0db22bd5ddf021ec232e5"
+  },
+  "cast/rik_vial": {
+    "sha256": "95475b80985503151581054a655aab9845107046013938065737db92ed8bc387",
+    "portraitSha256": "c9bd7bf5c9e15d669ac53a9278fa3c74ef81f846a53cce0d631cf1421e6a8e29",
+    "silhouette": "A mesh veil hangs from the brim. The spiral on one forearm feeds a glass vial before the water sweeps forward at 38.",
+    "rear": "The veil continues behind the head above a layered travel coat. The copper coil follows the forearm.",
+    "views": {
+      "study": "3e5fcf24de4bdfcd90736e7f3c3a00161f45201fedabc1e317e7d4eb681dac69",
+      "side": "3ddb724513ca83aa06f9ceb85ced3e67b7cf2b7a786d02d51736b11f9f9bc8c9",
+      "rear": "996b0d6bf8ffb662f2924cdcf3c29340cce55cd46f999e7143dc971e2e208e4d",
+      "combat": "d1916559e21d56b665d70b3240e39048a2cc1efd0e0b3725d3ec39385ee872b5"
+    },
+    "sheetSha256": "b289c3f71a6310837cb3e4206ec29b800a97f3c4644ded35e045610759934aad"
+  },
+  "cast/nara_shale": {
+    "sha256": "3ed4bfaf01f54891e3c4fd867ef2d1f2c1a8236b31cbb3dd357d567931f49ef6",
+    "portraitSha256": "c3c75db8cd967921cd682f15907e35343cb38d9d72a092fa7b3d7899bb6eb1e7",
+    "silhouette": "A brown wrap leaves the eyes uncovered. Four bells swing out from a short rail on frame 32.",
+    "rear": "The frayed scarf falls across the back. A small piece of cracked stone rests in one hand.",
+    "views": {
+      "study": "65fd67ab171af815f5438939c7f70680beea730c37f6c4aaea9ad602ffe9d797",
+      "side": "8fa9fd9bdfb5f42791cc79cd4d8b1f4be437373adfa125605e7e05f1b1347cbd",
+      "rear": "a4fc447da8e6311b2168798d8674d7c2aa1297ceb81ea2836dc3ea7ef2911423",
+      "combat": "384e5a1baaaecbb09bb42ec24cc7469a7bd14d9284dc8da336ada50ddd4b8847"
+    },
+    "sheetSha256": "5c2981b88247fffc3df2180e9b143fc857c9c84d8933247f3e4697e42230fe11"
+  },
+  "bestiary/sunsplit_glider": {
+    "sha256": "301d9a704c42956235724184e17521075c81ac98b2986e6ed522b3d36478ec35",
+    "portraitSha256": "9d906a7a1a12e7901e0e91f41c471a18bd2af5f43d71b3d0869cc1b013b14a19",
+    "silhouette": "Two eyes rise above the broad mouth. Sixteen sparks race across the wings before the glider skims the lane on 39.",
+    "rear": "The swept fins taper to fine points behind the back. A jointed streamer bends after the turn.",
+    "views": {
+      "study": "7917449a0b1aaac44b82d74cc8bde61777f35564934b1f4b5056afe02af15f42",
+      "side": "ea13b236304f64aeb46b5a04b82ef7d7ca2d5b8bb020bc61e294a18c5d0fca72",
+      "rear": "804d4bd8a9a65fbdfe10759eedcafbafa7b90f162ea595b3789760a2a583e651",
+      "combat": "6bca8fb85e26b58e6608998b4e2f2b202446994864301e252270fe650a3cd6bf"
+    },
+    "sheetSha256": "94b5c85174352069f3d113aee46ed406debfca9ee94137d9934ebdc537581f13"
+  },
+  "bestiary/drywell_skink": {
+    "sha256": "0754aeaa9dd2fcafad4f4b387cdd0832e5da1467b5503e18ffe305f832bf8849",
+    "portraitSha256": "6fc479be72c0ddc533da655628bd9ef692164a037f1b3aa063d3c337191e7513",
+    "silhouette": "The two tallest ribs rise clear of the folded sails.",
+    "rear": "An uneven split opens near the lower edge of each frill.",
+    "views": {
+      "study": "f8fc3384d9f2165982afb7c45803c464f1a2b8056a53db5d0d4da457f59ae301",
+      "side": "a72e50510ec9900ddc37652f78a6404e67bf71a8ab8ffc0120f71797bf97166f",
+      "rear": "ae65e04ee0c7705d75232c70c9ca57037be0b9ebe8a8a59c00b549d846da93d5",
+      "combat": "a4551f489b27f65433fd04298c20c5e4dcc272c7bc3033ff736cec5b10ff8d4e"
+    },
+    "sheetSha256": "90dcb76e1fca1d975ffefe1632b59a7d33995a00c70301e337ee390347a13c7f"
+  },
+  "bestiary/rattle_husk": {
+    "sha256": "235452298d67beacf387360ad38d993f8c71d71e04a1bce45b057da80a2d1436",
+    "portraitSha256": "e3513fc625da821c18cab4b69406b81dcba07fd15a720a757d674f46d88d77f8",
+    "silhouette": "Hooked red limestone legs support a series of pale interlocking ridges. The pincers hold still as the seeds shake. The tail unfolds to reach the lane on 43.",
+    "rear": "Split ribs leave gaps in the last capsule through which the dry seeds are visible. Eight feet step in alternating sets.",
+    "views": {
+      "study": "c6fd7c63f8bf430acf1ec30feea72de05682ab54110988594b47aa0660348d02",
+      "side": "d0175b3ec9a3a34a0854caa7b1cd64eb5a594fd385de62c1f9cdf1d4ba32fa56",
+      "rear": "f42ed9741f193394c89204fbb419aee994d5b506522960c3f705909dc6f1cc13",
+      "combat": "c5412724a93b22a99d44ed2256a91158941c425d0815ce4649839e0185a938af"
+    },
+    "sheetSha256": "cf44307e9c9226dcf8820bc789998eea9d8200d940b01a1a546b99e231931297"
+  },
+  "cast/pavo_silt": {
+    "sha256": "b507060daec3f7f31120d9301cbc259b307042d286c0b3e33ad11ed50cf6a876",
+    "portraitSha256": "43223c1140fd4f4904da04895bdbe443cd3929e8880f63f67b5b44f52fc67b54",
+    "silhouette": "The fork stays in the hand as the suspended plumb swings into the lane on 35.",
+    "rear": "The weighted line hangs clear of the coat and follows the turn.",
+    "views": {
+      "study": "c69b25bc7c5675c4b966b271d5495fdba5f7b4f9f5acf9a0abad520967b66a59",
+      "side": "5bd31af9366d3767b6edf5e698472abb0665600e10613a0ccec9970c345e1111",
+      "rear": "eb1329fde7435e0c4a4f156501cc4ab3537fc409f3f952fdbbea53ccea961ca9",
+      "combat": "8d37d6f6f34a6c22d1433f01c1850026d650f2a73194da42e91b211e67749245"
+    },
+    "sheetSha256": "2d63cf2599163ca6846ee132de5050c65244e67040f14bf5996ccf1e6816c98b"
+  },
+  "cast/yara_speargrass": {
+    "sha256": "997f3ec20ad40cc7142f1be61828bf30b60a374eb6f539257ebbc422af451997",
+    "portraitSha256": "e47867409d4a0e080d36beaabdeb0e4a81c02079022ec2980343a5847d45f6d1",
+    "silhouette": "The smaller pad branches away from the orange flowers above the basket.",
+    "rear": "The new graft and its needles stand clear of the petals.",
+    "views": {
+      "study": "dd6a3674720ed8dc874f283dcf94422813e7858409b4205fc150e25de2eaace2",
+      "side": "b4cb3a39162cc47983c91945588a810f2da2be5bc5b4022c83f4af1d176c2826",
+      "rear": "7b2910b37761c9207991edc5ee0bc8c20fb172e31d23c2f28a9f9b0c440fab88",
+      "combat": "66c95ef4ed0ce7232ee445256c89ec2591b89ab1d8fab0d2ea4b3e3e859f5bab"
+    },
+    "sheetSha256": "f29163c09bba2b141ea5ee97721d72cf1cf00110e563d82b003b9284b11bccff"
+  },
+  "cast/dov_hearn": {
+    "sha256": "fcd9b689c77c97b0af08f6bbaa22d84b7af7704241fe0fb13e66a61b7bb6a90c",
+    "portraitSha256": "877767346339c4624ff68641448ed6495e1b956944e49083146d2cba47d37bc0",
+    "silhouette": "Light fans over the dial held between both hands and reaches the lane on frame 41.",
+    "rear": "The shoulders move together as the dial turns to catch the light.",
+    "views": {
+      "study": "d5965223f3ee5f0c4cf9fc4e6e6b668e900ae99f120eda5267655be87496ea45",
+      "side": "c772390fa13488c32763b0172839dacbf09a8de4cf406e0494418cd5e51b0376",
+      "rear": "98ba468bbb1069cf0a3a75aaac9a05d90fcdc07c7bad79e44a799d7df3fb8594",
+      "combat": "1ac2b2bad74bb3b869d605a4dd622550490a0ec957aaf5117edea7f42bfae5f1"
+    },
+    "sheetSha256": "5881b7de5cab5b96b96a5cb8f47eaaa23081d6ba0c1a15d7633bda61dedee4e8"
+  },
+  "cast/uma_serr": {
+    "sha256": "af1058d08d7ccea383afebd8e34b7d4246868d246e7c867bbb35721cab28d9fa",
+    "portraitSha256": "6ddf1886bca00a798a3cf6d589640f922669fa70d03eb24987511f43b7797f6f",
+    "silhouette": "The guide leans into a step and signals with the crook on frame 35.",
+    "rear": "A violet pennon trails the bundle of three staffs.",
+    "views": {
+      "study": "33b8871c8e09000f759ee28d414d42bfdc2bda24cf38fb7cffbc447e0b1e90a1",
+      "side": "4b07cc8f73157d45e0b7c51d39ae60184475f5ed3a9df50b1593797eee57c020",
+      "rear": "dc2bd82a492e97282585e73e822fb406a9a2bdb85d38aae4abac7c68f505e3ad",
+      "combat": "3ea70e148f5add51b1e7529ae3db17ecf7dd619323e77b30ae56181c287f9257"
+    },
+    "sheetSha256": "f934948b63c992dcedb7c7e74645c171b81045f13359f0dddbc7aec5c8a660bf"
+  },
+  "bestiary/thirst_wicker": {
+    "sha256": "05564e8a4295262f11efe382efc3b43f1e527f61a20ba3ff61882782898630de",
+    "portraitSha256": "b595df3bd18d27f7e250f48d1ee8ff743cb7f440c56e6efa3dbb89cbc9ed2b21",
+    "silhouette": "A loose spray of willow bends away from the non-striking wrist.",
+    "rear": "Split ends fall beyond the bound rushes on one side.",
+    "views": {
+      "study": "0870ee21c4832510fc16f4f06979d904f6be4c5d92db139112b5cba301ee9eb4",
+      "side": "ba567d7918da9a3fe03ef43a1841c6a29a4258078b85819b404eca305c461083",
+      "rear": "28d3eba0e1fb78b369d3fba2b8772b25c5cb0ddb996846bb387f91aa06aa8bad",
+      "combat": "cc41102c33143af5e3d2d0950ae205a695b8028c61d7328bba1397467fd3da2c"
+    },
+    "sheetSha256": "62bdfa6467181a62f754b65b42f372b30968d01d0cf0f2cb1a0d14abd12754d0"
+  },
+  "bestiary/gnomon_stalker": {
+    "sha256": "0abd75d0bb0087909af3a1e46dbd45e18f2d8ea2b57d6e87752c46b0b77232b1",
+    "portraitSha256": "43829d497a123c5b213d64ac167cd9aa5e7fc20f34920fda063eba3aaf77f5f6",
+    "silhouette": "The spine leans sideways and both hooked forelimbs sweep forward on frame 38.",
+    "rear": "The overlapping wing cases open to expose rust-colored vanes. The rear feet anchor the lunge.",
+    "views": {
+      "study": "8df416a3a0ee4e1dd73679d776cf8b6d19f0ddfb8ce58b5832d72b2618d971ce",
+      "side": "1c5ac599cad730bd280736b9a58a34a58f115e62e6f3fdc760343627daa3b461",
+      "rear": "5dcaa55ffa41715081af556dc8bd8598a17e3bc33cacd5b6cb5e39e9548b7e98",
+      "combat": "c09168b168af586aa045051c8b27aba626c2066c364bb2561ac2fb93ad3ca546"
+    },
+    "sheetSha256": "5b858aecbcce2b450c39e6dc9edbd89bb80d400e050d47095b4d3f571799e018"
+  },
+  "bestiary/salt_lather_jackal": {
+    "sha256": "af68b9526e9d0a697e7c5743116e24c903d41b0e8e32b5aac32f0cd5f1adffd1",
+    "portraitSha256": "ddd1268df802cbac32527ebc62ae596f4324a22f3812c81fb7f9a77863d62142",
+    "silhouette": "The ears fold as salt foam rises above the head. A feint precedes the snapping jaw on frame 44.",
+    "rear": "Clumps of lather stand clear of the fur. Four segments carry the turn through the brush.",
+    "views": {
+      "study": "5706881fafd69ce869652da1370f64569c77ce018397897dbc041c9ca64cc22e",
+      "side": "865e2cbd24517e43e250ff1176482563ec1dc965e6dd3193a575b77b45f999b9",
+      "rear": "0eae3cc845ee3285f1375c7824430ebff318fdc62eade7b25415b2f7de353004",
+      "combat": "bef92757c378bb679c57fdd1760ed1a0a299768fa0ddd6d6960d48da744b2118"
+    },
+    "sheetSha256": "63e5e6e830e4e2ffdde4e9994ea69a35e53249d499886f2b9e393764247a049f"
+  },
+  "bestiary/oasis_blister": {
+    "sha256": "ba4286e591000722063792bd54dd0cb85e767d7868822ea5c8df3ddcb070c72b",
+    "portraitSha256": "0d38ac1090cf146a1d4556f340ef4e5cf8d56ac932939a2c5505dfd34832f9fa",
+    "silhouette": "One blue cistern swells as the opposite one drains. The creature leaves the ground on 26 and lands to one side on 35.",
+    "rear": "The paired chambers rise out of a rough mantle. The hind limbs straighten during the leap and flex on impact.",
+    "views": {
+      "study": "ac90d055b29c2515c237d4fcdd397f97c659c354cf89f8cd3c8bc970488d89d6",
+      "side": "7ae8e74a0f22f5d3d6187b57007cb126c76aab8ab43f5ebaccda98a9e2b5cd37",
+      "rear": "f84c35c50d2d8b81fb55c3b45d2e8231cc4599afd02079f692647ef49cbe56d9",
+      "combat": "01fb5d7f562b6517d5049cbe7a139f089569b730e614968721dd348a159ed811"
+    },
+    "sheetSha256": "501af33f7c626c4a04e43a772982ebd02f835044bc94bcccb3a12e17105f2d13"
+  },
+  "cast/brina_shoal": {
+    "sha256": "9dd8107062f556509ae4c88c85bd6f658b2053e6d4c553f96465ec5aeacc23a7",
+    "portraitSha256": "38b7f1a8d5a942ed561d8b052f5b6ecc2951f6b2e6be491c8a6302de9bc6c27a",
+    "silhouette": "A cord wound around the spindle turns it as the hands draw apart. Brina steps forward with her shell tray on 31.",
+    "rear": "The repaired skirt hangs below the tied headcloth. The grip on the tray stays firm through the lunge.",
+    "views": {
+      "study": "dd4daac075a0abee0bbe2e96b37dc24cab752ccd75fa6af33d31af6f04352c22",
+      "side": "18f205304a1053eb3dd3f78011d5fdbe1d32e701b9d3063d3d5d7eea73a499a5",
+      "rear": "0c5abd1ef758f547fe8d17632860bd65e40ccb3bbf03ac55452d0a35c6c7d6fa",
+      "combat": "6255b0e0a8733e0ce82094a7a9c35e192d8faa5f120ab7d9b98df515382bf144"
+    },
+    "sheetSha256": "bef34c3ce75ad2ed0837103578f6762a7249ee860a8f4b93e26515905d8a69ce"
+  },
+  "cast/tomis_reef": {
+    "sha256": "fee672f13b3124374e6090ccd358890d5a8322895385fe354baddb0c848fbd6d",
+    "portraitSha256": "ce92b87fb4d2596b2075275776c327133b1185f8e3588786ababcab0a7170b55",
+    "silhouette": "Wet curls separate over the ears. Uneven whiskers frame the mouth.",
+    "rear": "Twisted wrack hangs from the belt with small amber bladders along the stems.",
+    "views": {
+      "study": "76b69bd7f74aa732b5e9103bd8ba86e41a752f53feb54cac52041ed9a189df97",
+      "side": "bfe1871cb6ed2f9273e6ace77cfa2d53816e29f4c2a1d0798eb4fd7c063026d1",
+      "rear": "01e4d4fb4c5733a76294d61afce628a8f67927bc2b5a4179c7ef8f8e0b2d7c34",
+      "combat": "0858d166d4f887e7081f036276dfe454696a8669039801d6ef29723ae9104a31"
+    },
+    "sheetSha256": "fa7b66309b2123e287a71e9f565d2ee5987fbea36c61e2bb6a5cbda61e8613b7"
+  },
+  "cast/sae_dune": {
+    "sha256": "f3af3216e7a0b5ffc5397d8e1557fb3644e47233981bde9955b803b6beda20b5",
+    "portraitSha256": "378a9c2080fc9912c51b222dec465c7d44d211a0f789991ed0df4f638c22e436",
+    "silhouette": "Sae tips the ear trumpet down toward the stones. A breaking wave of shingle reaches the lane at 40.",
+    "rear": "Orange cape folds trail the turn. The satchel and lantern swing separately.",
+    "views": {
+      "study": "4d53f3489368d9589a707ad96e8d49c0c9e96937fb33f2ff8532977b6d82eec1",
+      "side": "ee6804c7e68b3a8d76380932c49bf30a23da3421480dd4a5263180d479a9c528",
+      "rear": "826fbdf14137d80bd3517403e5767ecc8ed8089b43cb23e7674c316e814da040",
+      "combat": "9929cefc93c3c29b9c57a94e87de5a496617eac17ca03ab31039b03f3d39b4b0"
+    },
+    "sheetSha256": "07f06e87b262cb9f8ab99689316a5f4aa0d6029ad285025b77d2b66515a2e0c3"
+  },
+  "bestiary/spur_shell_hound": {
+    "sha256": "386865eb6a76e3b09a978aea7b5b64a2b1d36d9ec83dcddf54f0b7bd89e5ae71",
+    "portraitSha256": "e1f7c9b06905a80a753232e19a009c5a71ac421950c9454d680b906e4010f9c1",
+    "silhouette": "A long muzzle and folded ears lead into a wet coat. One shell spur drops and the bent paw cuts across the lane on 43.",
+    "rear": "The wind pulls through the brush tail and rows of barnacles over the back. The opposite foreleg braces for the sweep.",
+    "views": {
+      "study": "2062af6ece19a2956b624683eb9d2d6b1d99dc347f2777192f4706212628948f",
+      "side": "1bc047a78778752001f9f8c45c3dfbd1d333cd5eda80e49fe3c694b2a4dffa3f",
+      "rear": "9b299c943ef166175bebe94454970d183b70fa0ffad0d7a485770706ae7c4c26",
+      "combat": "8213b5fcf2a48976020c81bb1976347fe256507067087ac8b43b9b0339804ad6"
+    },
+    "sheetSha256": "c197399eb0b68a7bf2f94c9deac788d66ca3cca28d19cd3badcecca9830b64da"
+  },
+  "bestiary/tide_tassel": {
+    "sha256": "ea6e81c41847fb4cad76926bc48f9bd5c44731f428cb7a71f949e5e66666aa5f",
+    "portraitSha256": "14e66ddc2a6e53d2a1015e3bd87aa843401f2c3533b618e2599e840670d08ac3",
+    "silhouette": "Ivory frills gather beneath a dark translucent bell. The bundled strands spread across the lane at 40.",
+    "rear": "The bell layers overlap a violet hem. Eighteen chains curl and relax in sequence.",
+    "views": {
+      "study": "8d7c5520cbd1367202f2754a93d989a35f48cd649a568d2ffce4b96d8223b4b3",
+      "side": "a555005059f821650770ff51da11bc64dc24f90087cd260b377ebbd72bab591a",
+      "rear": "34dd0d9fe89e2469bfcd779857e32464d5ddc512b2a6024f7eb2a04b51117174",
+      "combat": "e4c3bc1d193cae234df65f7680606f83d56b7dacba1d97f9b92abc7b38d48965"
+    },
+    "sheetSha256": "ff9033cd443c53893aa17aadb2bc1991a8233813006daa439cfbf3866c870718"
+  },
+  "bestiary/keel_cat": {
+    "sha256": "d99002fc88ff2263d85efebc53b2d18b7e5ee3c5ecbb4706f4554c8d35e7bf69",
+    "portraitSha256": "be53da0af9beec40733bbcc530f4c394b02d3abffffed329dc261dec248be8b9",
+    "silhouette": "Four long blades curl away from the wet tail fan.",
+    "rear": "The kelp runs beyond the last amber bladders and doubles back toward the forepaws.",
+    "views": {
+      "study": "74d7aaaf447f1e11ff5bcc686e059bf991bcee6e21fa4a4d09cac1174b889460",
+      "side": "e12f0a9962326d0a4d78ed5f8c0c5cf7fdeae82e0d3926e24dbbb5c34f0f260e",
+      "rear": "d7b2d9f0801e1358b61457ebd2b118966eda09bdf9e56c138fcdd67ba0d9cee0",
+      "combat": "4c1a4294c92c091298bf385ea14e14f1a044f5de7cf871f374013917de7d979e"
+    },
+    "sheetSha256": "7b6b5176c5eee447156d26c4f4612d9218c60deee60092d443a6831547e2c1d5"
+  },
+  "cast/orrel_lash": {
+    "sha256": "be4f8639940439d8975b6ab1477006e099ef9d2b4bbdec7c6a59f2a36cce86f5",
+    "portraitSha256": "c816d982253418f2714f102d5b41ac4cfd1db5909e3e924c6c3055dd507f49d1",
+    "silhouette": "Both hands catch the seams of the net. Twenty-five moving points carry the cast on 38.",
+    "rear": "The weave opens along the sides of the creel. Loose ends hang below the frame.",
+    "views": {
+      "study": "f93e5cb28f15f1c0f984fd63244245d0ae17ecaa78eb0366a7bd33eb6d6cb8bb",
+      "side": "e4c8afb08b817a4ad789e578edf09fc72a97d14b898a8b5d7d63bf3a5a1932c9",
+      "rear": "7812f13a1bf52d5ea05dcd55bd12d9da9e2a9a9c764c528947e5f8c69b3017ec",
+      "combat": "530946fb85746e15c096e6628a01b7ceaf9e3dc2a739b7fd3e15ebef6a091045"
+    },
+    "sheetSha256": "21a75977b7bfa2a6c7fb2ddba23677bd1fb700bd2341dd821b98f6bec9c96e01"
+  },
+  "cast/hetty_greyfin": {
+    "sha256": "0b485487a894d74abbb61339e2127287631b8b46df4f113f001386f509fc5b51",
+    "portraitSha256": "db48d4631b9a93ef028e6d6b1610753b86e4a6f44768302bfba9c9664f916198",
+    "silhouette": "Hetty checks the pan with her free hand before swinging it across the lane.",
+    "rear": "The flour knot follows the turn. The loose loaf lifts from the pan in victory.",
+    "views": {
+      "study": "1d8b74e1ccd9ec491bf07b1898a9fb2972b6ae6e39064facd2708a32b9ac3f00",
+      "side": "115b6ce68f2a1c8fb4fd2b61cc409dbd3f0b319080f8e225d921f9807dc31329",
+      "rear": "0b6075b23067a9a50f266470e509c9a5a8d1400b99839910d1df99c37d177789",
+      "combat": "3c2e1fd42b8b779e0e7d41390672115a30b7ceb37d9cc9468bf75f56daa37af8"
+    },
+    "sheetSha256": "870d0101c435aea6ccd1756f4fcac2207b131b013df21863f460a40798f398e0"
+  },
+  "cast/faye_lorn": {
+    "sha256": "bc6370b51f40699794370410cbbaca5dd428ca930568fde9fdbaa8cb8bef19e1",
+    "portraitSha256": "ff180f1750fbbd63b53aec43d41ee0ca9731ee9322419100b4471ebcfac534b2",
+    "silhouette": "Three compass roses separate over the open hand. The middle one crosses the lane on 38.",
+    "rear": "Three rolls of charts stay together through the turn. The compass swings clear of the coat.",
+    "views": {
+      "study": "497a42507dfc7ca18797ff6855254e5e5d2f8a1eac9f6ad1ea484802d21c2d0f",
+      "side": "c5c578a6550dbe7afb992ccdc5446a858f8b209fc0a417e24b9d4447fed95bd3",
+      "rear": "ab57f723da3801683e0b08e45756b46a1d868dbe9d5290803825e8cfbdeff0fa",
+      "combat": "528616dbb1eb1cc63f5075ee43f4350b353f6f01096e1bccec051501fa2e19ff"
+    },
+    "sheetSha256": "c982367baa72db42f1f8b6e0562d606507cec30741278046d008090b1064a2a9"
+  },
+  "bestiary/shoreline_auger": {
+    "sha256": "11795a1a0ed4b565c2e1102922b83468d55ed0828a31920e1673d26883464c1c",
+    "portraitSha256": "9c9874aac88da636c4071a87da6d42ec481cd3c08b27e7cd8f00706b49e7a688",
+    "silhouette": "The first ring of pale teeth curves out beyond the lip.",
+    "rear": "Wavering bands of dark silt follow the ridges into the tapered tail.",
+    "views": {
+      "study": "5f48201404e5dc4ee890212aadc208302563aea626d580648c612e5121aec07c",
+      "side": "f7ba3eab2d5509a66d35f5ba59b50e51c59d9e6990da4e2a42f6ed7e67e88f15",
+      "rear": "76bb5b8a6874f4afb21623000bc0e3f657898f00f28d85036be6b3a61a6a9422",
+      "combat": "77fc4ff9ca7e9232c1f6e11a2733eee90335114e7be4a2fb0b8f542fbf72525a"
+    },
+    "sheetSha256": "9d79685ad17a115666c06d3d33881e92e3f8121cb75d6d7e408e3b78dc939df0"
+  },
+  "bestiary/paddlejaw_diver": {
+    "sha256": "ae029b1324aed8c75243dd923074e74ff77b06f2de557b62ba5e41301b8f5d49",
+    "portraitSha256": "acfd0118ef22f6762f2c211f73a2334da219a50ef3e5f2afe05a491c99737830",
+    "silhouette": "The paddle projects beyond the upper teeth and cups upward at the lip.",
+    "rear": "Water trails from the broader tip as the jaws swing.",
+    "views": {
+      "study": "760a3e340af1766d1ff1ac005dc0d5552bc8d0a6ddef26de94258dd5324f07b5",
+      "side": "41023617c246661870b0831ef80cb93b081344e406126a0cc074efaa76f982c0",
+      "rear": "cd4ba86755f904ac1acb0551d2cd690bd69e6601714300d19619a52ed33fa31c",
+      "combat": "e2799e98bc3f3081f8630d00c1c98684fb464b14a8256ea575e360c8a55988bf"
+    },
+    "sheetSha256": "a9a5ee72cf753463824deadfc4c4e723e54a62e49eda272bc6429c4c13f9b06b"
+  },
+  "bestiary/kelp_cloak_crane": {
+    "sha256": "2aeadd79b925bad61a8a0528b23c89a917cc0f592593543a7ad8e9a5b8a80ace",
+    "portraitSha256": "1f31aa06aae29dde119eedcc78d7af8f88c2e37fb1b59487f51a364b7a46cb1d",
+    "silhouette": "The amber eye stays high as the bill drops toward the lane on 36.",
+    "rear": "Twenty strands of kelp lift and trail the neck. Air bladders catch the light along the shoulder.",
+    "views": {
+      "study": "3f04011bc7aaf6d38c0924619c51357e58346589aeb1e0d58a09577761426c7a",
+      "side": "23c1e21dd52158bb9c2a5306eef083fd864b26681581f8a84f264b6cde2a3fc5",
+      "rear": "8d017d1e7cd02339d7a02ddb0b61f0ab294ccc7dedb7494615f93bf56c425edb",
+      "combat": "896bd597b32b72d9f105c17ea08dc0fa8abf67c990bd343be6d6dfc3a00a5314"
+    },
+    "sheetSha256": "cec6a021415be9bcb1b1f7dfa146c1b97e25381a1f4020a66d99521ebc00a7aa"
+  },
+  "cast/aden_gull": {
+    "sha256": "24d11f938c1327506f5c385cff9d7dd9a4bdc1de5ebe0fb3a6cc4b37aeb7f085",
+    "portraitSha256": "a30f162b2f25a3ad9cd7e43768e7f3721f487f4a42c83cf402036acf6e04e179",
+    "silhouette": "A stitched red cap sits over a lined brow. Separate fingers rest between the wax ridges and a thumb curls around the pulley axle.",
+    "rear": "The side view shows the continuous line from thumb to forearm. Cloth strips wind around both calves and a laced seam closes the old waistcoat at the back.",
+    "views": {
+      "study": "aa8f19aeeed3b35960b9a607adced59899e837b1222b9ce68361a20a3ba8fa05",
+      "side": "fc0a1cf0c77c9f119d1e9c5c81c91484d7cad6eee1b858072ad56c49e0235d05",
+      "rear": "ba304fc8a33df97d26fa696781e7753ef28ac297e2081db93b73b08fbcae184f",
+      "combat": "6fceb62457f3eb1c82c0e5d5a32436624404015018bfcf55fa27aa8109af26d8"
+    },
+    "sheetSha256": "29f35b24764907baa9d87d960776da3b72674f6707796e1022217e12c9b5d006"
+  },
+  "cast/marnie_bale": {
+    "sha256": "595038c641732422f07a18424ed8b6daaac22981b8f79a83f8ae5804906a87ef",
+    "portraitSha256": "145a9a6a2bd16c572955255873764d783c5617685a2e7994a36acf657ebb9e16",
+    "silhouette": "A glass float trails the lean and swings underhand into the lane on 39.",
+    "rear": "The line stays taut through the swing. The net and keys travel with the coat.",
+    "views": {
+      "study": "1637fe6a4dbc575ad08c8f62783ca15a9382a64da0b5452efc9c2af6fd026c17",
+      "side": "418891662050cc37c5ae4f660acb87eef5a9b5468e052d0adaae337cee0b9b17",
+      "rear": "cf291785afdf725edaef942b56f62ad17d193f89538be02fc0bf48ee8623f69c",
+      "combat": "5328b2c752b3c2afac9ee29d29f6656fcf1d9d6094bbdc91fc4d681580ef8d71"
+    },
+    "sheetSha256": "2c0b6143d1f404e6a66c889013c8e7c6b4f91a054e7be166a5a35b639b551d4e"
+  },
+  "cast/kito_varn": {
+    "sha256": "b36c5946662048e58cf3e9533126d823f1ba270576201d2e452a01b7d0b974c4",
+    "portraitSha256": "9aa17c5d7e292aa9ea03bd6ed49daae3bad22cdc1fb681f54ebcbbae7f80752a",
+    "silhouette": "A fogged mirror reflects the skyline. Oil moves inside the swinging flask as it crosses the lane on 26.",
+    "rear": "The chamois hangs from the other hand. Brass fittings secure the mirror straps behind the shoulders.",
+    "views": {
+      "study": "744cc90b86a581d9fa44cccc511e8b0d6b63b020ecf6ebd2159c0046b6cf0c50",
+      "side": "d29edbdda668cf68f766c620fa2c1422a4c84b06138f3c5687177cfb856f290a",
+      "rear": "635a98bcc5e386fedf43f463086a8232ce2a5941eafae8f369fc78bcf7f014f6",
+      "combat": "2981912a647d326a14bf0534629eb240a08b397365ace32b8a04c1c24ee1233c"
+    },
+    "sheetSha256": "8ae5b191dcb292cf38a4fc1a6d3a74d85cce61820e4bf41aa4c60e2e02af5f40"
+  },
+  "cast/vaila_dray": {
+    "sha256": "a887bbc89edd3d86a6f8fd2ea6befa369748513fc0d89ab946879ebba9cdd4e9",
+    "portraitSha256": "917434607c3544431258636770bfaf72adef92f5bf8da0ade56e09ced25a1a21",
+    "silhouette": "Vaila rolls the sieve in both hands. The centre of the rim crosses the lane on 31.",
+    "rear": "Loose hair sweeps over the collar and the hem follows the turn.",
+    "views": {
+      "study": "81241a4d4e7f7745edbd440118705e768e03358d1a8b6dae9abd27cc6ba7915a",
+      "side": "681836e44060448f0cc51fbb0417bccd152e41d2fa7100542e60b7f358d1f6de",
+      "rear": "d2f25278036ecd35e624e9298a142654e892489bb378148f0ff6489dc043dd72",
+      "combat": "37d1b45bd0e1241d94c3cfb3a4ef069ec8fd91b3a6ffdc660e90110658cb2824"
+    },
+    "sheetSha256": "b4c214150ddf6e4d60bf7d1cbffe510c653a348f3489374d6689cfe4c3f6f664"
+  },
+  "bestiary/shingle_snatcher": {
+    "sha256": "f0e62c41091530ea3503dc684f2ffdf74062f5240f30942a954e041a459c4da7",
+    "portraitSha256": "5eb53fc11203a8bc17112ec3e47bbfa005dc6e1e9e9ba133a183851d26cebbb5",
+    "silhouette": "A small stone slides up the shell. The near claw opens and snaps at 42.",
+    "rear": "Four planted feet support the weight of the shell through the turn.",
+    "views": {
+      "study": "ee9b94f687e0b8ee072c866041fe1ec706a71721f1f5ff762e33e51881261500",
+      "side": "38b6917ea062f8488f9e4a4d146eae403dbf75d17d4fde5764e094a84975d353",
+      "rear": "7b4caee2dd08fdfd4457502fc3b1a47a9487b85c63b345a0e6765bfb26ee162a",
+      "combat": "7b7b9956f3ac6650457bb78d15236700e40315e24ef6b8173986253272354c55"
+    },
+    "sheetSha256": "0478dbeb107740d35d4ec49d6e324b3a0ca9350627ca2cd04978e8cdb41545a8"
+  },
+  "bestiary/rip_current_eel": {
+    "sha256": "e466176572fbd50735b3aa7f161ada09394825c0b4ece736c61b1d1730e3f665",
+    "portraitSha256": "4671055cff8d2d9b9608c16add20d2caa384115f6a2e7d710aabb8b1a1e81766",
+    "silhouette": "Tapered blue streaks cross the darker rays of the dorsal veil.",
+    "rear": "Paired stripes climb the two folds behind the head.",
+    "views": {
+      "study": "19d5cde219be6d3a51402e443de82c92d7649f65ae82d30bdaad364776e2c61a",
+      "side": "a2db25629d3323d9c4fdc106dc47a77eb5f2ffa812a15b76b7f53daeb73b80d5",
+      "rear": "b061d6f342c495f556c093dedd17fc0ce552af373ac8325840bdd373f9b558c7",
+      "combat": "02f953b396a1352821864c12254e385fdbc379293d907f6a56c4cfe1b21ca43f"
+    },
+    "sheetSha256": "edac446af06555d16fb69cfabc0c30e59275d98366effc48db6fe2e78f61d2cd"
+  },
+  "bestiary/brineglass_limpet": {
+    "sha256": "bb88d949006673e8066a199cb2f8782bb7b9361debb996decde50bda21379670",
+    "portraitSha256": "258158c5f15a4d5b19aa07f1e6fe6c76d1447a36c270a43a8e3105014ca1d510",
+    "silhouette": "Orange feelers frame the rim. The foot unseals from the rear before the rush on 39.",
+    "rear": "The bottle-green shell rocks above eleven separately moving sections of the foot.",
+    "views": {
+      "study": "cff737384fde6a1ae1de31dccbb30bb644fb6078cc3c6f833bc954040698f5a2",
+      "side": "b7be47eff5f8d7635d70753e4f022c1c2aeabe0594d5134f10191ea616f12b64",
+      "rear": "c4f496ae994272e1b6aaca9ecb504af61c52c8b431b775fbba73c99b4585be82",
+      "combat": "41990f371f72ab5e187afffa9578c539030649293629b2820a5c39e23e527aa7"
+    },
+    "sheetSha256": "b80857db983d89676efcce5df1013a827a210fb87c42f0c5ef232309242e726b"
+  },
+  "bestiary/surf_scraper": {
+    "sha256": "c1523b0b0d7a7d95889914a0c32ee6aef271d6e45b3c340378aebcd2114647a7",
+    "portraitSha256": "1563705242360f9a94ff62cb7971c363a67ce25d97e9482192c1b2ecc2bac385",
+    "silhouette": "The leading edge of the wing lifts wet sand and sweeps across the lane on 37.",
+    "rear": "Overlapping plates follow the shoulders as the opposite wing spreads for balance.",
+    "views": {
+      "study": "df36db26a005eda0a44372e366be244db40a51b817a9fb675b81db2adb95c200",
+      "side": "69c73020a35ac16b4262a9767b82761893eb686f73531da61aeee3defe1c4ab4",
+      "rear": "fbf69afb36a2ea76c9c1fceb8a144c27934d52aec8530d02859bcf0e8dd1ca25",
+      "combat": "7b8586765e5fef9710509bf625b73a19fdd62a1c02347738a600438afd389825"
+    },
+    "sheetSha256": "e52a8a3ae486b7029b5708001d7248814ccd176a5b4e60dcc9a5eb721bbd8c32"
+  },
+  "cast/ludo_quay": {
+    "sha256": "91adb6ff78f5bd536acd4b00b7481e237db00d85e73690925e0c6c42d5e701b8",
+    "portraitSha256": "0b8e3052776c9b457526990f14dfa277baeffa9916996342f33d02712ab65b38",
+    "silhouette": "A crooked cap frames the brow above a broken moustache.",
+    "rear": "Stitched storm flaps cover the shoulders beneath the raised cap.",
+    "views": {
+      "study": "061fa8db3e6bf9ef2e06aa5f92c422235da0074d1bd5a754921cf2aea94e495e",
+      "side": "83300a3c8604ec3434877229554f63925069446dbef3a3fbea4825c8f4334ce2",
+      "rear": "332b484ba664c6d0bcbae54c771e761e97db35303a3124ef92a75fd26cdfdca6",
+      "combat": "4547eaa948f9c2cb9ea46f843dfd62d431c28f79abdc11503f672a6831bbb7df"
+    },
+    "sheetSha256": "67990da7b091c1708f274f950339d7b8377ed002a955dbd794de0593edf3d1ff"
+  },
+  "cast/tess_drail": {
+    "sha256": "5bdd4a6db2f7c19712e377b60486e759e5b0746875d6ab998ee4d7facd1293e4",
+    "portraitSha256": "1f18c2430a73fb6692eea1b81a4a7dc4da8dc74cdd96271fc9cc8cc001fd8517",
+    "silhouette": "A short sounding tap comes before the long underarm knock on 33.",
+    "rear": "The wrist loops lag behind the hammers. A knot holds the cloth together over the moving hem.",
+    "views": {
+      "study": "d22073470cbffc0de361fb01180cd8ebf577cc6af157e2f77e9c55a0b2aeac43",
+      "side": "530eaabcbce60b9f3d8a2a00442ce50987f9df82d43ed874b481ad68c631b2e8",
+      "rear": "5061d45adeb620ece6f162d8bddcbd4d9152f6247ffa5668db4c780e30fc178d",
+      "combat": "5e1d02703ca40db8a126f468f5ba953eda6e75056bf6205efd55365adcc326a9"
+    },
+    "sheetSha256": "eea2b362b051845ec29edf3a9800c159663250f38d0bce669bf79f5ed00da403"
+  },
+  "cast/sana_blot": {
+    "sha256": "a4fe7ec0ce905405adb675a5a17ad3acbc55f783c07bb2da8d32f2b7226aa979",
+    "portraitSha256": "ed940e2f5cdd2676a7638588dd6102e9a8ceb31c8acbfde70e56341eea1a7c6f",
+    "silhouette": "Both hands turn the pole. The flag opens across the lane on 35.",
+    "rear": "The far edge of the signal cloth trails behind the wrists on the return.",
+    "views": {
+      "study": "483ffa661b7b893eaab272e9e39db9882cd0a8e919d2fa4e69558826a1aa5c9d",
+      "side": "7b73211d48ec95ac191010d1b1145a18f92e9547bd4a5e86ab8c4c27448e6b7d",
+      "rear": "741d5a6d6d73806d3ffd095bebe88113ec034700ac75972e936d483853947a46",
+      "combat": "cbfe37cfda6e6d51cdc43f04bfbf9b8a627d904c9975a952b758278de7412507"
+    },
+    "sheetSha256": "5c12e9645e19da6821648c5083d802ac9d571dab0e1cc0c0a8dc8a1b42c179e6"
+  },
+  "bestiary/rope_rat_kinglet": {
+    "sha256": "f697f4f1804bf46fe0d55c2cc430ba57083cd53ed353a64cdd64994efcec6ca0",
+    "portraitSha256": "224a34f61cb9b96c342b010443cbc3d712201af8cb9756b77ab64a5625bad912",
+    "silhouette": "Loose fibres snag in the wet coat at the shoulders.",
+    "rear": "Three worn ends fan apart beyond the last rawhide binding.",
+    "views": {
+      "study": "f1dfac2d5d03312fb14c9e5bfa8a4a6834992c00f84c866c2f777e5d18268d4f",
+      "side": "5c34657c6eefd3aafe377b6d7aa28ea12bd81d05003386b1638b83420f691679",
+      "rear": "d14347e7ae5fffe3a3a8771a708d8f266221b3fc56193a65ab506e615fc42e9c",
+      "combat": "27dfe09e63f6ad70e731bc82880ca05ac98d99a70a3198da14cf7ab088581a69"
+    },
+    "sheetSha256": "9358ae97fb3b2c46a5b0d7c88dea22d8140cbd92098e6fb0a65f3b29d92ed316"
+  },
+  "bestiary/ballast_brawler": {
+    "sha256": "b78f46189ad5d9cc4f5c5b2110ec36a3a2585e5503834512fc22da1615645087",
+    "portraitSha256": "839d91ba30a5bfd267088b1c4daae75f2a714925c3c1a0c029d9ca0a3e4df0df",
+    "silhouette": "The fists lift a sagging length of chain. Its middle link crosses the lane on 47.",
+    "rear": "The shoulders turn together as the slack runs out. The feet stay planted through the swing.",
+    "views": {
+      "study": "39e02eac511123e0b1abe2ba32bdb159d1008de4f1b71095bca8c000f049f59e",
+      "side": "7138da579f957a5930485841fa381a4380c8a803c7a4e2baecb0d4bd1c4273fc",
+      "rear": "1ff4e4be6eca44359db82bf3e634ada8b05a0221666e6c445e85d91d8a3e57cc",
+      "combat": "4b62a1d41853de52c8b74f2dad4b2c095f9a4fdedc9fef25a93fd399c4de4c98"
+    },
+    "sheetSha256": "07eb6a0167c2e62f071424d1a8789355b4e69a934ae13b9a6c4806fad421bba1"
+  },
+  "bestiary/docklamp_mosquito": {
+    "sha256": "9eaf1a89390dad415c8bba3292a0c0e9aae9b236afb936e5d6f7ac117541301c",
+    "portraitSha256": "f223cf047cb10746c1232d27ca13471dcc1a7e83e7326acf7935151a51e76d3f",
+    "silhouette": "Six lantern chambers open in order. The wick reaches out on 33.",
+    "rear": "Copper ribs divide the lantern under fine veins in the wings. The feet lift clear on the approach.",
+    "views": {
+      "study": "d534d95d0b212eea4753f77276a5dfe329779381ca54215bdf9c0f697d4df1c1",
+      "side": "8c19f0cdc8e42c41a93f3eaa19b38cc8dc0382e36ac099a4cadc3629bdb528ff",
+      "rear": "758540fc3c35b1fa8d3f837c3e37760cbcdd8bc9266b597308c2d9c1987a899b",
+      "combat": "cddbe973de73893aa0c9adb7ef1d1143cb84cd11801af14ebcd61e785b8aad66"
+    },
+    "sheetSha256": "6a616f56d0021ebed45ba69dbecce2dcd23cc423b97a328c9d6df96038dd6f87"
+  },
+  "cast/faron_lusk": {
+    "sha256": "590242dc1a44c7a78d33f803f4bf7ee81cf3447bee34f086786b8b0e729055ad",
+    "portraitSha256": "d486b84862ded9f68598054b354c9ebd0e8b5072741ea4a589d5d1b507770174",
+    "silhouette": "The palm rises first. The jaw opens for the low note that crosses the quay on 41.",
+    "rear": "The brass chain rests across the shoulder blades. The book follows the turn of the wrist.",
+    "views": {
+      "study": "c9a0fcc87092fa83dec2287818f7f43896e7185b8f99bd5d9159c88c7b766f62",
+      "side": "145415e05f0b6e816e1475e999fe067ac9cc31651dadb6641d38056d4260f19a",
+      "rear": "6e3dbcab8ab4122c248a01c4ad7218aff6c790832fd39f6a0899cf30074511d7",
+      "combat": "ef4caec7c67f1f0414de2544c60feb7952724a1ddec480db252ac15c3c4a3df1"
+    },
+    "sheetSha256": "a21a51718571df927bf56e28cb14d58bf91b5aec9dea95b85423ff7cf81d6d7a"
+  },
+  "cast/wenna_slip": {
+    "sha256": "e5143ec32845a828d650a8dedc06cb4a22b73739e22e788e5df5c9ea58f1bbc7",
+    "portraitSha256": "f5a0c2f305d45a2b803a3bf13e37b36401f58c229eaf7a1312941dbd56d92373",
+    "silhouette": "A shoulder roll unfurls the checked curtain on 37. The closed shears stay in the other hand.",
+    "rear": "The hanging folds follow the turn with a delay. The check runs from the coif down the scarf.",
+    "views": {
+      "study": "1862ea3dba3ba0b7631c0c41833b3e39d6dfb77403edf4b90fe4b6cacef5d365",
+      "side": "83d3c1e2307e63b61c0b3a4763f21388de65d8c988286a2e5f2224e263dba088",
+      "rear": "4ce12dddd4cb77e60c2900c0784989617ba2164ef8ebe1ff4f71b5a37ced62a1",
+      "combat": "84bf67db4852367c65634de6b0bda68ef9f2b88688ecee5f0449947abfb1ce33"
+    },
+    "sheetSha256": "7517a1309103276d5fa58b6e729797e95a68ba8241a4f35fec0f55a9498d057e"
+  },
+  "cast/gerrit_pool": {
+    "sha256": "a2f3556ed1b3b7f04619822c44c510f66c0c4a2a6f93f4c593619837be49dd80",
+    "portraitSha256": "7af6a1231008ed749635bf506d7d6cbae90a2bf4ab7fa7f93d8dd0cc044a95e3",
+    "silhouette": "A strip of paper tests the scent. The first curl of mint arrives on 32.",
+    "rear": "The wrist carries the press through the turn as the scent fades.",
+    "views": {
+      "study": "3043c0df9224f6f04be012d40cc2bc8f546bb3d824280a2c2288a582831221b8",
+      "side": "bfc8e02dcd8f4f045495fa0b123a9ea40d511a3e7496fb0e14b3871352121113",
+      "rear": "c5ec8b0c945d22f9c21e720372a98c6d8b43e299cecb220853b34b636c55df81",
+      "combat": "537cfe7afc08ec36b9007715f15e2d8622408facef2a944b36454908d4c26641"
+    },
+    "sheetSha256": "0fc95f5b54fbc514cd10ceedf5c4d43901cb913e061e094a59ad8c8388fe41e2"
+  },
+  "bestiary/chainclaw_lobster": {
+    "sha256": "f935ddf3264a23f071c55c0fe79677551222fbe2d49a741cbc62b53107d6e009",
+    "portraitSha256": "272d38d72d05c2f42b0d80200d0f4a0bd78d18c03fa6a46fbf32148e45e289a7",
+    "silhouette": "The tips of the two hinged claws meet on 43. The antennae part above the eyes.",
+    "rear": "Dark shell plates overlap down the back. The chain follows the turn of the claws.",
+    "views": {
+      "study": "7ab39bf4e72bc1fb435420561a0e0bad00c1f853345906d8082dbe6e63d35264",
+      "side": "10375480fcab3a2a931d68cd8e83425f4653955c7edfe5554a7a15cb2f813b0d",
+      "rear": "3e6e6186a8e04cc2d9c59c8bd00580a45268242d904870761785aea889c6e56b",
+      "combat": "c4980dcf2b2c9b29925488c2e320db20e753822110f4312150bc9ac8243f5ba4"
+    },
+    "sheetSha256": "4b05f1e6acc4129d1d9d8196f783182fa1e1322410ecc6ed7d9e76bc9f350994"
+  },
+  "bestiary/coil_sail_adder": {
+    "sha256": "7b83af1263c5f5d29a357a7c677f6112e22d1c915f8d03363ff10549f07f558e",
+    "portraitSha256": "4a6f09a2820ed155228a8eedf1f4085d0d3f07cc1c51dd20cae5f725fc6d4edd",
+    "silhouette": "The four cloth panels catch the wind. The fangs dart forward on 37.",
+    "rear": "The sail folds back over the neck. The lower coil holds the ground.",
+    "views": {
+      "study": "8a0a59b8ab6a73f928677f9fb57415aa0f39a0d5a2f3b440e9e3e92f0f05560d",
+      "side": "6662d81fcfa80675ebc139be8b9e1e94b4ebaa27f39bed45268bed032379319c",
+      "rear": "b2f0673fa2eafbe5b6e30488f83585003d7914dd04267cd0a04c2b473c976882",
+      "combat": "04f0b44196738dd5b0163ee7abee874ed45ff6391d187337b5beaf9b4e48e599"
+    },
+    "sheetSha256": "2c3524f5dbed2c949ef9a8b093f16c6e6df589d15f71cd3515040b39b5afec31"
+  },
+  "bestiary/bilge_glutton": {
+    "sha256": "d5f92c1308516d855c003ad8993d3f6040405efd8caa904405e0635f76cce321",
+    "portraitSha256": "e71315d4e1a5139638c8fc5fbc8e3fdef3e78c993fda3d5adce5182c4e431e23",
+    "silhouette": "Fifteen bubbles swell across the throat. A ring spreads from the landing on 44.",
+    "rear": "The hind feet push off together below a ridge of copper warts.",
+    "views": {
+      "study": "e1e2d018ca9b96e49b73584cbbd56f1c4afc1b4211c16e26ba1286fd0349c5f4",
+      "side": "a4fd7482ac41849fdf149820170807b62102686cf86b0feb84f004a71a901b95",
+      "rear": "21d1c05f0c9cc6f578924a78c2b4933ddfcf0dc37fffa977a288706e278999d7",
+      "combat": "13a6163ebc922e1edcf91669d1d6ccae7cb19d3b2cdb02275ba24c9fc7a14996"
+    },
+    "sheetSha256": "143d16602edc5972f2188306cccf75d821265af1aaa99dffd429ce0af04a48d2"
+  },
+  "cast/iris_jut": {
+    "sha256": "955510bea7321024af49242cd16614e1fd44988f5edc5c42016f24a8f3319db6",
+    "portraitSha256": "171aadc1a7b8f94b1130600aa0b92b870bcd990d99460a69640baf257f8c8753",
+    "silhouette": "A charcoal anchor lifts off the folio on 34. Five sheets shift beneath the mark.",
+    "rear": "The pages lift at their free edges while the binding stays against the palm.",
+    "views": {
+      "study": "e5722bb4be5aa91c36f01bd0e58efcc9942fb79414a9d548891aa7368972a62d",
+      "side": "a467b031527de8a59b9e2974613b676b828816b470732fc33b3fc960d9b28a90",
+      "rear": "342774477ddeb0ee1252b24cf93e184fc5ee33ddb44aa7960d47e9fea525f93f",
+      "combat": "9778bd77ab0568472787b3d906e0a8dd6ff96a8820c9ae3e71d212e5d6110572"
+    },
+    "sheetSha256": "f5e0dca47adaa346b07a01defdc1a338f480229156334e20ce03211a20715dc8"
+  },
+  "cast/viko_plank": {
+    "sha256": "6c64a3ac1ef66222f7bef01ae10e926df84fe2bfb31e2f2bce208fb46f50238a",
+    "portraitSha256": "3e5333f833b08e42038f41f6586f979f213d042c829e2b996ed2afc453693dec",
+    "silhouette": "The boxwood measure swings off the shoulder. Its short return leaf opens on 41.",
+    "rear": "The purse and split hem sway as the carpenter takes the weight back.",
+    "views": {
+      "study": "c83ed066f1453d7dcab38cb3f0d618f3ed75e045bfaa52655cfc13d40bff5432",
+      "side": "375187269730ccb6ef5c5b91d6cbd6a8cedc8e2ab3c7d0f272c85662cd00cfd3",
+      "rear": "8a94c660b2d165eb0cbbd81d90750e4a57727416239b80e4f5e0f74e30c8bc0a",
+      "combat": "a795b18b55c88569c86ab76571f9f8c31d5a81e2e329c719c49179475e33f60d"
+    },
+    "sheetSha256": "5f9952fd66aae2c5b33160537f6378a0a1ef33012c6f2ab54f5d292db6d2dc68"
+  },
+  "cast/enna_hake": {
+    "sha256": "e8b0e99e9f8c6b93dec79d13f0f874dc5d1ea8da46f4c10ab68bff38a6240418",
+    "portraitSha256": "2c0efc4da1d8add2a347e5244172b3ee352bd58c3607c630e642aea4ae4f8884",
+    "silhouette": "She brings the satchel up and across the lane on 29.",
+    "rear": "The bag follows her wrist back to rest.",
+    "views": {
+      "study": "dcd40a51caad6d71ee43adc376939107b01f0f49236987688615c2a1dcd858ae",
+      "side": "eacf16651e7a396fcc74d4d645ea7a4ef97609a5bb56989cca80ecc775942672",
+      "rear": "7579a5e8abe609f99bed80adf666d8f37951880790604068095ef6a32b1e53b8",
+      "combat": "8993912c0e1c60f9abdac86b5ffa0e52ffb1480b064b3b88c8c29c230e99b23e"
+    },
+    "sheetSha256": "c011c96ebc2655dfa03d10de3caeb9fe14ff81ba6ac70cac98709eb2d2e9809c"
+  },
+  "cast/solvi_reel": {
+    "sha256": "e137b9a2aee74108a89a3a21d8170363f80489e0a324d484987f3b123da753de",
+    "portraitSha256": "7f27c90fd7ac090336148702ad79e68ba19fb2e6abd3a0cc811d0c9ad86c4cdd",
+    "silhouette": "The brass loop reaches the far end of the cable on 38.",
+    "rear": "The wooden drum turns as the cable returns. The keys and braid settle behind the shoulder.",
+    "views": {
+      "study": "7c1b94a281940a54def8adf88893d074aef32cb0c9aae8e9395949dd05e7c341",
+      "side": "22089c7ca5cd2871be7e44421701aaa420cc42bf8653ece32b14d8b437655592",
+      "rear": "a2be00650b0f904d287e58645114bf55c09161355bda5c86611d9ce833c36d99",
+      "combat": "a7e0a4aaa82006b3bdb3111659b0416cf6f7206b2cce742a46b03b7b861a3bee"
+    },
+    "sheetSha256": "762c39941f760d0f4d8ac710a46478b78bd20946b196a88c64542430603f1122"
+  },
+  "bestiary/slipway_gull": {
+    "sha256": "e72b2eb5597c2b587b14034c3aee3aa7dbe0c8da5482e07189bb671c4f46043f",
+    "portraitSha256": "6c9ffc2f971f79e74c1e57ad9ca51ee7cbde66534ed86c282e08154768a01e7d",
+    "silhouette": "A narrow foot plants on 31. The crossed bill follows four frames later.",
+    "rear": "The wide foot drags behind as the weight shifts to the other side.",
+    "views": {
+      "study": "2e3dfa40bcb580a241aeefa7cc131fad7cf52e79a128e6e38a04949cbb486b32",
+      "side": "cb6b3ea1fbe4d0708350f28a448e313de695103ba37a533b07ac23f8eefcbaa8",
+      "rear": "6e998edd081d4ca4341d0fc5c9eaf3882575ce7e5315e7976f577d225cdb8444",
+      "combat": "80e1ed73dec8df703d5db778c0fd423ad5669a22a069d28a9f6b4bd6c7cb8aa8"
+    },
+    "sheetSha256": "cd9cfec444555bd1ae9890727339938f154be564201dbc61f2b4b399ae9ebd66"
+  },
+  "bestiary/pulley_widow": {
+    "sha256": "6fae179e038e57dafbb8105724990bc3f2ddd9bdbe532378c2207561216f928a",
+    "portraitSha256": "abc9121ec85faf9672d841f0891af597a1bffee45cfec539ccc11272435cb9d8",
+    "silhouette": "The iron rims turn together. A weighted knot drops between the legs on 46.",
+    "rear": "Four strands wind around each supporting leg. The line returns to the reel in twelve sections.",
+    "views": {
+      "study": "8a6137c10ab37613b6a80e53d36bc087bcef06829102a093f16f6204829d2c09",
+      "side": "ede0e53a92e97643454a53b11e9341dcddb8d5f961e59e50f1e45f83f2a0337b",
+      "rear": "d8dbe8336948180dfde6fd8fcae26871f47d4958f0bea24c843d2e8bc1908f58",
+      "combat": "397f06e9054e18435b402e49e3184791dbd1a99591af3a49b7d9d4a228426b9e"
+    },
+    "sheetSha256": "92f802e2ccda516f4df1658f11bed2deb3ede56f0c78d9211a241f4bfdfff9c6"
+  },
+  "bestiary/foghorn_wailer": {
+    "sha256": "a0bcfee1402d6533622ab1045475eaca07562db1aac14f55d998bc0ff413e5ed",
+    "portraitSha256": "d0f8057e180822d7c586fa06803adb65c14e384e332f6a4268237ffdb0b1aaf3",
+    "silhouette": "Thin grey streamers fall past the hem beneath the three voices.",
+    "rear": "Broad folds break up the fine strands of trailing mist.",
+    "views": {
+      "study": "a32b52e672272742136bf3cf616d49b85215c4423317e219781545cae7aafe6f",
+      "side": "75bb43f7516ee089af892165dd11f8b4672c7c367ffab717ad458314fc292bf1",
+      "rear": "a7b84d391c2830c116218f53b4bd599e8be035f6f08d1eff8372716f71edafd3",
+      "combat": "109d3bae95363bddf2de86fb0a95ea2bac413e56e353297258b1e14621fd1120"
+    },
+    "sheetSha256": "7cf0cb4737ea631f9870918f4bc252253aaa0c480c0e2bd5cbc0a8923097334a"
+  },
+  "bestiary/hull_rasp": {
+    "sha256": "9668766475cf578dbaee8074f3da9ee4bb460c10f56764e8391a3a1840440d8f",
+    "portraitSha256": "62317e53359ea002afaa414e48329734f09adc985fac7f4ef474bf26b01b533e",
+    "silhouette": "The early scrape leaves a pale line. The slide follows that line on 38.",
+    "rear": "The two rasps move with the shell as the weight comes to rest.",
+    "views": {
+      "study": "0d57efe061418dea91957dc198fe76dd549d09a326c02d4f0b4f9fe53a51c7c3",
+      "side": "c2fdb7f54755ea4ff99b8dcbab1b9d582977578bc56b6eb6f8464f5b5be243e8",
+      "rear": "90539226fca5d36a868391967c66356cb36ff43230d96457b18769145a34696e",
+      "combat": "85ec3eeb68329eeed5fffa5e44682280ea5117998ca3e44b78de6a2261268d67"
+    },
+    "sheetSha256": "22bbd39ad62f80a3a430ab573f49b1b36f5e24d1e1bddd17b8e03a74ba49be40"
+  },
+  "cast/damar_root": {
+    "sha256": "db9a4808f4880a34ede649e59ed36c7f952bbb246af28cae08370a4affb2b2f4",
+    "portraitSha256": "82fac41fbc92a25db4155940d78e5f076841abe53071dbc3308efd15dd6e4927",
+    "silhouette": "The ceramic fork lifts with both hands. The first glazed tile reaches the far side on 37.",
+    "rear": "The ochre cape opens over the spare tubes. The train settles after the turn.",
+    "views": {
+      "study": "e6465b76fc59d3d08a3227f85ed4f4483d4c162132f17cad383ad3de42f4d964",
+      "side": "9b19d5771cd6bac2be12a084f57c37964f1b7060607bec12c7554afd9e28bcce",
+      "rear": "f0978a6ffd24a1e105cac663e000bd7a5e8bb64670e34c706cc5a5c64774daf9",
+      "combat": "50fb1c663fac39153f1ba717992dc1b4b5d1f842dcab18ec360a85aca720f0a0"
+    },
+    "sheetSha256": "78e44c79453f7a45cc1fcba1aebc0e2a25db74ba1c6b0ca253c90d2e5faecdbe"
+  },
+  "cast/pia_loam": {
+    "sha256": "b98dfda6781b8e5f19bebad4352819cafa1a1a50552496ff4352c4249615483f",
+    "portraitSha256": "cd6e406bfb336490197f0aa3219afbe6c930f1c9d2bee870ab938b6a94b91482",
+    "silhouette": "The vented lid flies up. Steam and nine small caps spiral from the skillet on 39.",
+    "rear": "The ladle and folded towel hang behind the apron as she brings the skillet back.",
+    "views": {
+      "study": "fe81ff48a9dd60d0481f637b7ea9071f99b3334f72c02686601a7a2d6164115a",
+      "side": "7234189b8248e78bf1dff88eb8b0d532b31daee517a4b4c3f2d3558a969d7328",
+      "rear": "7073238a418a0ff54e849ca0d7ee5e87acfda0caa5fc8de0c0076e5b386bb6d3",
+      "combat": "4d13df790fa6aaf0947ae6d290e9a036279d4be7477ba8eef64ea7b54714cde4"
+    },
+    "sheetSha256": "9ed6b55413651dbd00d6c5e48dfe3c2ade2d7f0dbc540fd933f2b8c6e514bc19"
+  },
+  "cast/elior_thimble": {
+    "sha256": "50cfb59866f87f10200e8f8b241fa1106d2797ccf6e5faab0b28d2787e410a8d",
+    "portraitSha256": "ba5d83246bc68a786fe64f1e723e5bf1971b41c1702db34207e73b1e316b869c",
+    "silhouette": "The moustache frames a softer jaw below the glasses.",
+    "rear": "Fitted leather straps close the old shoulder holes.",
+    "views": {
+      "study": "0108592646d1c6f432a5bdf87aff6f823fd5469debcfc281a78e96cdb0941073",
+      "side": "ad03276d4107b028bfe85ab2aa58557d6480a11ddbbd56327fd412a05dbfe1e2",
+      "rear": "617bc57a7c8d44910fbd2e4137a9dbe98ee149a3b9cf6696a524d23311b7ccfa",
+      "combat": "65f48516162a649fa4f90e232089c6af61dac85a4da9bc32cf73fa6f7bb58ecd"
+    },
+    "sheetSha256": "88de7f754ca2fc56029d1ef87eede59b911bb29ba72c135fcb0b7277a44c8886"
+  },
+  "bestiary/grate_shadow": {
+    "sha256": "9e1fd8cb7124931ed4fa19d62a1b69e14c623f374c56b6d4e8e59e37036eb6e6",
+    "portraitSha256": "a7f50c1cefc55e33974c36e31806f6152a5c88b66193db50aa1316edb17889bb",
+    "silhouette": "A ridge of damp guard hairs rises between the shoulders.",
+    "rear": "The dark stripes carry through to the tips of the lifted coat.",
+    "views": {
+      "study": "892a2041370a374985b0ea3100cff7cf78a7ec545cab78d4e2cf24e39a3ae3fb",
+      "side": "10b054cde052f1f53881fc3ca4e97cb8918c66f448b1d3c0f3aad67008331cfc",
+      "rear": "9610e9ad5953fb73d395e31dc6b4a7ec9e119a5e34dd04dfbd72e1773300e2c4",
+      "combat": "625db09e9d1da21e0a49d34b4f38a3ade973e2f81e712297ae8f6ba922c306c8"
+    },
+    "sheetSha256": "217d332d17d9bdc99e2fdca9bd7afd3eac748c5a1b4d85ae598c6b57e55163fd"
+  },
+  "bestiary/copper_pipe_crawler": {
+    "sha256": "e1c9d737fc0b6ca34c1933488a96ed81f7cdf9520603fa289715d35644b5c33c",
+    "portraitSha256": "88f4c3ce918e6f2c6bf8f577ac7d2e1f1fa56153e6c9bb0323d28a9f59b2b433",
+    "silhouette": "The plates lift from the tail toward the head. The fangs drop into the lane on 42.",
+    "rear": "The rear pair brace against the floor as thirteen copper plates click into line.",
+    "views": {
+      "study": "b91e4be9e1f06628ffbfe61c4fc47abf6939707b950f90a844c8f35422d90f8f",
+      "side": "22fb28849221ea567314d37f7cd66f279141a39d3426794d882e76fab7c8e709",
+      "rear": "75b6074330f215f4288b9c7bac643ee87d82e92f52a8a84ad1fa8b9c0b4b0441",
+      "combat": "213fae5846f329b6f57865abc640badd91a8949ce39678e0d15ed5cc5ca0105f"
+    },
+    "sheetSha256": "e8dee51008291eb033e197f84626a579c23cb6b6facf652b2404b736a224e565"
+  },
+  "bestiary/mortar_slug": {
+    "sha256": "f40f3412c3a9420fc7020d9c1d04da02e1830b98381ab5c18dbe45b5846465ca",
+    "portraitSha256": "e693894ff4b633010fb1d63e2420b8d3d500ec060348b340c74d1b426f1ed124",
+    "silhouette": "A wet seam retreats along the belly. The mantle pitches forward on 40.",
+    "rear": "The bricks and patches of old lime follow the movement of the foot.",
+    "views": {
+      "study": "ebdb6b1467bd1d2f752d8e7339c02ab0a4fa8c1d898f29123352ed5fdd72a654",
+      "side": "38b05bdb0392bef6c9646173ac8baf97a1ea1cd1759fc469705d308de142aa2b",
+      "rear": "14321684ae123c1bf796757abc06061ea2ea2f16c87e6d6d61604a4158d75ba7",
+      "combat": "662fdd38073d1a8dbb709cdb2be9af251efb524b3d6461f1fbea01fc6ab1a104"
+    },
+    "sheetSha256": "b46d2f69613c480f5f287ec2668afd4e749b16c742cb9f5e428144f1eff59b6d"
+  },
+  "cast/juna_hem": {
+    "sha256": "ad1684b84bd656cd1eeaa9c50b40c20f85b20eb344d2a15854b727411dc46df2",
+    "portraitSha256": "3ed9b94efbe9b31899bf836027b5fc028f28f1a2418a2b9088defcc7c519aaed",
+    "silhouette": "Three flood marks line up along the chalk. The first wave breaks on 39.",
+    "rear": "The pail swings under the level as the chalk hand comes down.",
+    "views": {
+      "study": "385e4d952ee821cecb9c87a569ecb7d9bc6b28e611113aa6c12526a8a3a11993",
+      "side": "a31ca1a9b8c898a967cf0051c1a30229db48dfdcd0e751fce6aa5263ff71b7e0",
+      "rear": "68bf32b07631775828b7a9f7ab4e95a1d7f6585836f0469844167d8cf7ea11b3",
+      "combat": "bf104d43c7e47d5113724d4ef900583420dfd878182da548b4aa5c713d68ba6a"
+    },
+    "sheetSha256": "058533ffbaa589ea04544a1a0c3db82c8c61fe1eb4b0bfa9909c471b2817ff54"
+  },
+  "cast/fira_clove": {
+    "sha256": "9af28f785c4b4f71f7f470cd28d3a82683e969ea1599cf6b09b8627930d56356",
+    "portraitSha256": "6594c9c55b803e295bab00a18e02c10d7c0021a34c5993c3d3a9fbaede62b5cd",
+    "silhouette": "The calico springs from beside the wicker basket. Its paw reaches the center on 41.",
+    "rear": "The scarf settles as the cat returns to her side.",
+    "views": {
+      "study": "3d8bef1befe053fc51c2b01d482344e7f60519eb0ce4a07bcb649aadad7438bb",
+      "side": "4f2e0f18620d16266d441db4940c8052955c92b10da9a38ae3102318b7a409ca",
+      "rear": "e3446f4599ff297c747995e1b420fe648214d5bbcc61ac343bb9f6954bcb105b",
+      "combat": "5eb81cd92ae6862d260ccd3c9a6c9e83cc2a8612850e9edb94daed0da6a876f1"
+    },
+    "sheetSha256": "1de933e6cbf43f70e33da112be5e7d40406245755f4bfb1fadfc53e0ee45aa69"
+  },
+  "cast/otto_lint": {
+    "sha256": "93df0cb4e521bd4ddf1a8f859dcf7a682487607164fb9173904400522a1576cc",
+    "portraitSha256": "100435b2adab2a4dca602333c10e43060f307d5c0948ec747977eb88b1ff9a25",
+    "silhouette": "He raises the cup to listen before pressing it forward on 34.",
+    "rear": "The corks travel with his other hand as he draws back.",
+    "views": {
+      "study": "5ad2e35e82fc66324dfcf578262524cf77fb4fd045327850e6fac3fc190838dc",
+      "side": "ae878e5bb7bae422b1c28a39fc0727259244bf5efffe129607d2cc6ac793334b",
+      "rear": "7a54ebe9722d9bbe33ed9f9649e563e38a6a6c1fabd5da00ac0b7a6b872afce9",
+      "combat": "7d25ac8d136fa48f1f994201dff7ac4f79cecd9075a84d1305e323625141bb64"
+    },
+    "sheetSha256": "706d342f4006dbbd6930239b47271cec3619b13abfcad25f5417023f95848471"
+  },
+  "bestiary/sump_jaw": {
+    "sha256": "c1e53eace0aa9705afa3a75172586cff849fc4e99d6328c87dac78ce252f8999",
+    "portraitSha256": "e7e92f4f5af5e141ea506030b5e7bf3a5df26928e7f7d0bd513e909011599576",
+    "silhouette": "The jaw rests flat for seven frames and whips upward on 44.",
+    "rear": "The weight returns to the rear legs as the mouth closes.",
+    "views": {
+      "study": "8ae3ba351a6017d14f142f3291ba70d2cb3fb34e927636b8bf187a2021a52099",
+      "side": "329f7ebed1157267f37778c92849cb1feb875394a371859ef6218d0e443ec5c8",
+      "rear": "589477c3e9f216710ccce240bfef1bef5d18c5d44070041afaea4fa70b3f5995",
+      "combat": "fb33db9a0bd9c2bbcd0d2bef4f09089165671ae5a8e640f1e9e73e321b2fa0af"
+    },
+    "sheetSha256": "1b0a21e75274a72045846f6e08b3cc7d9bd05263798629a73af11f07e0e240e4"
+  },
+  "bestiary/mildew_lantern": {
+    "sha256": "38900456fd480245c049bc35655db8b43a31d1a04ad2bab604e82c8bf9253b63",
+    "portraitSha256": "4ca64dac2e148a66d09daf21303dbc047d439dea351b514a870a6b997c38a4ec",
+    "silhouette": "Two green pulses precede the feeler strike on 44.",
+    "rear": "The lantern rocks as the feeler curls home.",
+    "views": {
+      "study": "50ac6c72fd293a97482161d5b8650b7a60c49202c65b814042767aa656af3888",
+      "side": "4dde771192b4171b0e953a360029eed72d6185c6c5a97869c12209690c38a077",
+      "rear": "1f08a2a0fce461de15b20e1b775c75de1048f37fa1497324b42a21d8b99b7fb0",
+      "combat": "5d6f68c2aa9f9aec7c28329f9dcfe0d377b6d95f9445105f5712478a02475cf6"
+    },
+    "sheetSha256": "db8775f332a74c2d8d05886e4b337cc9ee8c32009b830456a77f5d195a34e0d3"
+  },
+  "bestiary/threadbare_mouser": {
+    "sha256": "21da2d564c20c6d103cec1cbb360e771388ff20b68ae603278dff0eb9bd3f322",
+    "portraitSha256": "cef06ef3ba770ca07efa75b76757f617fd499defc59c658453c6626442490372",
+    "silhouette": "Coarse tow projects past the last red fastening.",
+    "rear": "Loose clumps hang at different lengths over the hind legs.",
+    "views": {
+      "study": "74a15fe98df0c32f325885a7ef578fa18b506f7889ee5628f001b91a324035cf",
+      "side": "1e78e2c596b4235b19e8cbcebf306416086250afbb08e6c30d3caa4a17139856",
+      "rear": "8f6036973882850a286b3d292604dfda474cb5c4d48e21210a04b2bbd184bffc",
+      "combat": "ea50884cbeacb616c38d5d630c564a5904a228e7c5efdf7897731db90bd16e37"
+    },
+    "sheetSha256": "968283c74535b15c86043c4f896721927d98af64a0db9a58deb32b11170d6bdf"
+  },
+  "cast/lissi_dell": {
+    "sha256": "b8d4a10c598a87adaeb0d2a5c1c953ad007d0668a79bc6849b2a642974f5f6fc",
+    "portraitSha256": "11d2aa114c55b9b6001960438124d23ae3695519387f0018a40eac6b47ad3539",
+    "silhouette": "She turns the painted pane to the light. Six steps spill out, starting on 34.",
+    "rear": "The lantern hangs below her wrist as the brush returns.",
+    "views": {
+      "study": "a2226d2fe6e0ab9a9c1146592ab6aeb8834115c62b005cc2fc821b9d320b4ba6",
+      "side": "947cbece72f5d009dabc1b77b5c77a1fe1e0d3aebcd01aa8076ae0f8fff0e066",
+      "rear": "f2be07b012f061d878476f7edcaee61367047028e9abf33d9b3ef2a48ce07918",
+      "combat": "57b8c0f6e5a7bcd9a8a301ebd0b4ac97e8fdccf3630b985bcb7a51a4cc6bbbbd"
+    },
+    "sheetSha256": "fa91ce3af9ee899f6db36d777104462b4567ef8490a526fd92d6b068b2141de6"
+  },
+  "cast/rolm_thaw": {
+    "sha256": "4223c1ce63bc1b2be21b4e967bc9c0c91fc2a44fd80bb837fe56761dfaa29812",
+    "portraitSha256": "7037097c9173a640af51fde90eca7da1df551c3049b811e59677fe16975ae6eb",
+    "silhouette": "The ice tilts between the timber grips. The block sweeps through on 44.",
+    "rear": "Both hands steady the block on the way back.",
+    "views": {
+      "study": "a0c21abfc95d0fa3fe33ebaeb1dc5db240e46406e3405cd4b35824dd32180b67",
+      "side": "364c135a3f05ed6a6d2f2ea317607af05c42e52e7d157ba28207ae12020d8ad3",
+      "rear": "aa7ee2e782e02ce0266519e57116cc530cd07d26064aee1c9697aeaf5321fb5c",
+      "combat": "e42e135d2765cf2c26e7f2ea151eae74953a5fc67b34117d072f062c22140154"
+    },
+    "sheetSha256": "bc33350082e0759405feae765082c1401b3911d8faf9e6d7cd4967b3e13e38be"
+  },
+  "cast/evan_truss": {
+    "sha256": "b69f2a078d6656e7deb479e6e4b35968494d029a9d9becd38ee04abfdc0567a9",
+    "portraitSha256": "e8c1bad54840d5faedeb64d5a1fb3d3095e25549f32d1380a71ce0ac8c97b396",
+    "silhouette": "An overhead tap leads into a diagonal sweep on 29.",
+    "rear": "The lamp swings back as his elbow bends.",
+    "views": {
+      "study": "79c009762b33d0c60dd2a3190ecc93628fae8db20ab69d3cae57ebb839df3550",
+      "side": "009c190c3a2c88bd81589c29063d92f196a0ad67717748d62182bfbaa3e78081",
+      "rear": "62b2d1ce29cac1051d043e8555a0724a5d06c300548a329a5315973d21bcaac8",
+      "combat": "3e9db91e60fd6b8696f392cb2c1808fd11125d3421f1d0abf678659073417eb6"
+    },
+    "sheetSha256": "8e18c71c967d15f3d45fbde803159d242e8b9bcd6f1cb4e2ced7b9dc5b5179e3"
+  },
+  "cast/neve_wren": {
+    "sha256": "47ab6572ec8f71e4f10732c20931cfda94a6faca067b6d8bebe154ae93295e8a",
+    "portraitSha256": "3bb385c9cd9f16c61b1e58ea88621887137bb9c938606396ace7182fcf9cd4dd",
+    "silhouette": "The five ribbons spread before the tip snaps forward on 34.",
+    "rear": "Loose ends trail behind the return.",
+    "views": {
+      "study": "b63fb6154384f43a73d5e2cb36329bb83cf97fdda33c6e97b6834b9ed32f030d",
+      "side": "36bb8d317eef80e86f70ca09dd4eccff08f08692d0afa047675c51541d911bf3",
+      "rear": "e41a7a589e2d0ac684ab80f652516e156000eaeb942b51f727b01fcc78aa8891",
+      "combat": "672364e24a51179fd7790e5c1c4077655e0c6a794d271113b526cc412705b66b"
+    },
+    "sheetSha256": "bf1bd5216a1424b04b05e14df9dd966ad51c6124d446f65623b070a3b7646a8b"
+  },
+  "bestiary/slate_vein_skitter": {
+    "sha256": "63834d37e8b10dd75f735cf9471048fdad863b71a21241a34115a9d1a201c4c7",
+    "portraitSha256": "fff8288b8c8241333a6c4e9ef6a6939bd266fa6c2cd6b8649135081dbd329cb7",
+    "silhouette": "Broken outer edges project over the front legs.",
+    "rear": "The wider ledges narrow toward the first bend in the tail.",
+    "views": {
+      "study": "e0a429d64b4ce54f663d6b07a79f316b401212a6a90b6350fc90168feb4b0dee",
+      "side": "c609ef85e3ff5d71e41965d36424b45d20b64b189b0cb42e5d8c3b949487cef4",
+      "rear": "a588433127ab65a7d77d0fecd7e52c41e17e72879d15204e76ec5086ebf666e9",
+      "combat": "484fab54c521d0152691c47922076c5ba1c26d8f0742bf992e205be828d00f9d"
+    },
+    "sheetSha256": "2b5d3eda3e50fa11411609f585fc092ddb0cb49149bc83a5ddfeed9a65e97e76"
+  },
+  "bestiary/understep_flitter": {
+    "sha256": "c33f5c85c97806e1e1dad6e8187a3de22359384baa0bb2231a7c1824f0b9300d",
+    "portraitSha256": "27cd73cf9da312c0b4b500c50fa4522b05900037612ba25f2a9e401c04cff044",
+    "silhouette": "The wing reaches overhead on 12. The nose drops to the center on 36.",
+    "rear": "The left claw stays planted under the turning shoulder.",
+    "views": {
+      "study": "1097d4b435cb167124852add45325aa1ff4171b57bd4ce58bfb4f0c140428b93",
+      "side": "320511ae0065d5f0452bcf7cc712cb64d4352f5e01502900214c7bf2d777fb43",
+      "rear": "4ac21432df1cd077c8a5a5a5d87167276f13385f34e55749b45b1572b567e0c9",
+      "combat": "199cc2ce4f3449ee28091ab1694f4d4d311164bc039d14cd4a177172a39638d4"
+    },
+    "sheetSha256": "0841703a05a0026d8cc6dd4c8fdaaf929595cf01191dcfa0eb6b8d20974fa090"
+  },
+  "bestiary/brick_dust_borer": {
+    "sha256": "e8cc3687d18db06f773b2190ae9e00dc44ec61f553cc1ff95027f9e65522168e",
+    "portraitSha256": "ce95cbcc3a12e82fccbc97cfa8f15f2c140308eb6ed7f828720f41f48587df29",
+    "silhouette": "Sixteen grains of fired clay fall inside the ring. The spiral rises through the center on 45.",
+    "rear": "The trailing bricks follow the bend as the spiral returns to the floor.",
+    "views": {
+      "study": "673bd072ea2e6af6c40b39abbff3d8c5f3df3ca9cb51a334a46587288061d9c4",
+      "side": "c46bf102f59067c326d4bec531b3a2afd3f020b8e9dbf4ecd4e6ad2a6e7aad72",
+      "rear": "23ed84ce2f74144c79cfbe2c987180690e72013b022db7ccbc5335086fe67b09",
+      "combat": "e4e15879fc3cc6accd885e795c4c1ccd1f1ca3336e1c34cbc87fd1fb4e68d55c"
+    },
+    "sheetSha256": "e96aeb09ccc93e33a8d1a1dcd666ff9c70d3c7336420d2453d25b5cea7f4e824"
+  },
+  "bestiary/floodchain_haunt": {
+    "sha256": "6801cc4776b7e7e6eb0f51691599d471dc15b701142794875e86f27fc57d8bd4",
+    "portraitSha256": "c0df9a515e26fa5f302a5cf44afa11b20dc5231f146de23041f57322a6fb93cc",
+    "silhouette": "The slack comes out of twenty-one links. The chain crosses the lane on 47.",
+    "rear": "The eighth link follows the wrist as the loop descends.",
+    "views": {
+      "study": "191584be05919718a27a156d8084599168a47f68faf7faade62ed115e9dbea8a",
+      "side": "8d2759e4811dfbadbb56f3d302f38bea014c67f7b0ea5f0604b30a5af1536fbf",
+      "rear": "496e3f675e8ba23b516c90438703c4293321d78583b9767a594c4f18359ead77",
+      "combat": "d1d8af5f199921ab0ecb8b9c6f7e84931a50ad6ce0a5a7bd60fd99a6ca117270"
+    },
+    "sheetSha256": "a4dcd2415b2976f26b28bdd3e30dbffe33e574884f4dddb44862afbf39b5e76d"
+  },
+  "cast/asha_burr": {
+    "sha256": "b002d12f502b190fe5726b0c58299a6223b3bd074c058c67b8ccff1eb8c86d78",
+    "portraitSha256": "2e9390ff99dff14ff556e4bc7d6208a0afa515aa93b8cafbd3c97af6ac36488d",
+    "silhouette": "She sweeps the cobbler’s stick out and touches the lane with its ferrule on 31.",
+    "rear": "The two plaits clear the cobbler’s kit and the little wooden last stays in her grip.",
+    "views": {
+      "study": "f2a9ae9b456d2b9b48361ea0fa4a1d3643669196760824bedb4a45b3bd831bb4",
+      "side": "ef856809cac0fceae81fa018003b631082d2db2630be27c8b959896b152e58d9",
+      "rear": "0ad8578502635312d9ff19ed0406828254be56411a48453b7c57dc0b114862d2",
+      "combat": "1fc6ea174ecc7879ed5cb4034505162dff89dda31b7c8450e194460963c9154e"
+    },
+    "sheetSha256": "1fef9062849496fa6f8d071648fc1c0df0b878a635fde842d3a5630faa64a80c"
+  },
+  "cast/borin_dace": {
+    "sha256": "775037ad558ad37780c53bfd04930a0bfe9f6910c9ad843c81a59f9326a1d594",
+    "portraitSha256": "4570ea723836867d6b814755a3c8f328c9ed373949523a1a6512c9b2f317b1f9",
+    "silhouette": "The spare wheel drops out of its harness and rolls toward the mark on 38.",
+    "rear": "The spare harness and the pack are distinct from the moving wheel.",
+    "views": {
+      "study": "30049ce854fe0a9df0f1049bac1266674db1564fc7b3b0c588a9983c1596e474",
+      "side": "d0af86f79638c1ab4519d0178dce6ca507ad1f4487b36c9cdb0469481b5e829e",
+      "rear": "d0688a6f1c82bbf87e641c13e94640695410f53164554b9bb5eff26d930d546b",
+      "combat": "674c48ad60174b3b8aaf09c68dfcdc7af47e512b0e877d5e5a1a2cfe5972276c"
+    },
+    "sheetSha256": "e18b64291e442491c6205f98e3e9dbe227e80d2bcabbc2f90ac4390a0dcdc6e1"
+  },
+  "cast/clara_tuff": {
+    "sha256": "b775c3fc45f1e2012b2c000a6d2cdc06bcaaf7f380fb6d56d559c5025632135c",
+    "portraitSha256": "7fa11cfc54ad47a1767d030433d34652c023eebe98273226eabe07b05f2cd307",
+    "silhouette": "She brings the scrubbing stone to one shoulder before the push on 28.",
+    "rear": "The draped shawl clears the skirt as she leans into the stone.",
+    "views": {
+      "study": "03d049cf46833e0a8fcf797d155e543c1ba4110bbbaef1c40a494c5b64a711e0",
+      "side": "f96b66f022d28c63ef3cd167a51fd4a1115e905c059d57f0429b52c16d7fffa0",
+      "rear": "dfba47717af31c3cb4407e8c70b2127975a7dc2fd5029e54e647cc27fa1fceca",
+      "combat": "51ad057513251e8cda44da4aac4da23e7619f67c3228f767afcf88e5eef78174"
+    },
+    "sheetSha256": "5f95b43a62e171b56a020041a39ffe058341c0d19e8c5f5cc6509985c0d34a4a"
+  },
+  "bestiary/rut_antler": {
+    "sha256": "29e111e9640a11eba1037b27d3a03dcd67f07c41c464da5eecc9188313e52baa",
+    "portraitSha256": "7f13a9c79bf75938b25c00936e193a27626c4ff9d6dc41a1a66faff5e3ea95e3",
+    "silhouette": "The stag banks its head and steps into the sweep. The long tine crosses the center on 39.",
+    "rear": "The hind pair step in staggered time. The lifted flag exposes the flank and the single antler turns across the neck.",
+    "views": {
+      "study": "476ba17aef72b08f145fa0e6e4567f44aa6b6b5d42ccf90355f6e35fab4ca683",
+      "side": "1c3fc021dabed954f99ffa512862b866f66c6afa38cec876ca2d354bf6d74e1a",
+      "rear": "1bd6a404c33da5879ae8d869d6101eb904dc3a320f6ec51a075112c532fb774d",
+      "combat": "e716a7a41716074d51140d1ea3865ca8127ee2e1b429a9740bfde2ec1df7bfa7"
+    },
+    "sheetSha256": "a908a5889483aaaa249959a3f783dfccce1442008395f17294f9f66e5721d71c"
+  },
+  "bestiary/wheelcap_weevil": {
+    "sha256": "e93f599db1c836c5ef4ede86c10958fe7cdad446b6cb28bd4c3c9c6f1be5e899",
+    "portraitSha256": "78ca47e964992133d609ba086a7b7b8ef4b6458a899246e1e235f2db13bb588c",
+    "silhouette": "The hub winds up before the roll on 44.",
+    "rear": "The ridges on the smaller armored dome close the notch behind the wheel.",
+    "views": {
+      "study": "6ff055f37aedfd137cbd0d3e6db37cf53317df89971941c9edccff0721f061a2",
+      "side": "bca3cc4c9c72e8d096921f904e54886fd7d6c747d38fff352c239a61cfae4a5e",
+      "rear": "77b686ad907b0f159559a7e0217ec6fb9225228f369d20d81b973eff12518114",
+      "combat": "f782bf340428423f217aa83ecbf1d4bd77a9322bcd9bc08c50c9178ce6a1d903"
+    },
+    "sheetSha256": "5770713d24091287363435c254b79d7cde50b119b757150564872e0b5ca507f8"
+  },
+  "bestiary/axle_crook": {
+    "sha256": "90fcccc6dd0dee8343e3d52f2d24196298db7268b6949478b0171028252a28df",
+    "portraitSha256": "62486e4da2414ca8de72bf9d0a1535491fa0e8b6e0f0c29a0a7e956dbb803cf5",
+    "silhouette": "The low hip drops before the long stride on 36.",
+    "rear": "A ragged ochre ruff breaks the shoulder line above the uneven hips.",
+    "views": {
+      "study": "88cc2b725b6ed8a1121a4a77965e852f18b6af366137b07ad5a24c8db310727b",
+      "side": "13cf078162e96ae7fab9ec922055990e26ca4b7c132b3039888c47e6f02e0fe7",
+      "rear": "13708552c2f24f424b821e9eb86f4102479a191503901257738cd09d790dbd02",
+      "combat": "f098a366c8c46baaad59fe2506dddde950d2357085086661ab460fa3dc11ba21"
+    },
+    "sheetSha256": "726cde25dac10177d6b85ec2cba09bc78894df3c9f98938d1ee5f06739efe931"
+  },
+  "cast/dilan_mire": {
+    "sha256": "1acd4a3ea1df1cabf7e8b51e70f27d38690ff9da0a81b9da33a3c48cc8b59665",
+    "portraitSha256": "8949fee8a0e4db4e0c36727779b9e8b10aab046b85622e025ca85b439c21b286",
+    "silhouette": "The second bell joins the first. The downbeat on 33 sends a note across the lane on 41.",
+    "rear": "The equipment on the pack remains separate from the two moving bells.",
+    "views": {
+      "study": "9fbfbc78268a304114677c330cd568da0f25506b4664e90591f754b52c802c6c",
+      "side": "6381dd47f446cf538b6be808ae8f86dff23a0a289b9c18969bc3beb3b87f1e8c",
+      "rear": "0015527ea7a977dc639d70e994f6f27cfe6f08344a5f01edc462db9e74f1484e",
+      "combat": "b32acf66596642e4b1a8da9eee3a3b10ad03c9127173cb259037aa20722cde93"
+    },
+    "sheetSha256": "11c7bcc7b7fe307537e7bcb972c37327d19988c5d43efd4d83c67da81f520b91"
+  },
+  "cast/mera_glade": {
+    "sha256": "653d86523c99d2f189ddfaa34513084873325f5a4207a771a867599882180678",
+    "portraitSha256": "adfddfd80736800a7f9b6f222bcae3f2b8f93cfc5eb66b0c4b210ecfc2626808",
+    "silhouette": "The layered scarf fits the slope of both shoulders below the yoke.",
+    "rear": "Two small darns catch the light in the brushed folds.",
+    "views": {
+      "study": "72539e2b9bd8b07ad0a6a49ba6b7b891d9dedbdabbb99e4d86bfec9dd98d3c52",
+      "side": "98ad692c8d5c5fe9f1c2f9f43e677b341339e0b8759b07063ea365341a0f80dd",
+      "rear": "c79a8b2767d3de26c48ace890a7303548b2b30e82449bbbe655ae3e49cee0181",
+      "combat": "4e9719848b848e9b5ae9a8a21f6ccec5b4f0c67091761359e69897a4a936e81c"
+    },
+    "sheetSha256": "88671f8a4f2dfadce2c6443b9cedd3c739330ce46dd75ccff4dcf7245789ef20"
+  },
+  "cast/tollin_fern": {
+    "sha256": "0ef40fae1372ce713768af830b2fe6dfba8967f2a1fcb34e64c36440635b53aa",
+    "portraitSha256": "21759935f720eaef4feee6136bda79d01e48678a064776b9e22ec1102fb471ff",
+    "silhouette": "A loose tuft of wool sails into the lane on 31.",
+    "rear": "The wool and harness hang separately behind the arm pulling the tuft.",
+    "views": {
+      "study": "36dbd663871be66e475a9b605a21298e7b88faf307b9aee9edaed154a8177b37",
+      "side": "ed8e2e843dba99cf772fddf58c09876a50ba9ab8181f12c6a81a625cb11e2a88",
+      "rear": "1077029516d619833db79585c8c88e4e5473e2cbcd5755815418e685f26b7887",
+      "combat": "7b6d2f3d90fd520f5b3b1a8d16da5056d730cfff7c34f7b79a3b668e9fe09af3"
+    },
+    "sheetSha256": "433b12bd848b53fb56bbf2504d31f3801d1da339828677ae2ad3fb52d660bbe7"
+  },
+  "bestiary/milepost_mimic": {
+    "sha256": "bfd6b61da3a6b1f943c478a142e620661bf72647f374bb7fce7f259334acc9c6",
+    "portraitSha256": "3a051d6bc3d79f1d4c12c21a126a836a7a90070c864b9a8c3cbedc17bbb31acb",
+    "silhouette": "Ochre lichen creeps over both shoulder stones.",
+    "rear": "The feet end in unequal lengths of broken stone.",
+    "views": {
+      "study": "87d133d97c60d3766c7e7e10fa99a1de52c2f3cca24362cba4adb43a37da32c8",
+      "side": "7b4c972947c241911f93bed8390c0d1207993dcef8cb54f69d85d95887ef2dc0",
+      "rear": "9d7c6e8102c1f17fc376fe0c1b940388d623a8cc733b23f1453e1deea3b37e01",
+      "combat": "5b87b9a57e6d910f8266ef73e0f3240861b1d0af0e255fec9f997017cb2ad86e"
+    },
+    "sheetSha256": "95318583579066a95deea9701cb4afc56c914977d4a7065fbe6736857ea2cbe2"
+  },
+  "bestiary/thistle_charger": {
+    "sha256": "11f8620b9581718ac7e7f3f82f712c2ec8208f6eb5f721d1507bb955d5752292",
+    "portraitSha256": "e7bf8fe8cd47320a1309ee1399735fa0713ebe7d85c46617632cb45c5cc024c2",
+    "silhouette": "The burrs shiver as the horns lower for the charge on 34.",
+    "rear": "The long cords hang clear of the purple flower heads as the horns dip.",
+    "views": {
+      "study": "a7f75dceeb0c024e8551d1793004a54e219cee4b32fb91f3c95ed25ada5a7e76",
+      "side": "d8cb76950cec97e522b59984ce0bd0c617a21966cab5b56186b9ed0ad4f5d726",
+      "rear": "49948b844763365e639576062bf11c1cd04bf0cf84468cd4e3598eb1eae730a5",
+      "combat": "9b627b2cb31e9f4411356cf674602c1456b3519e8d6febf8719692237a29e356"
+    },
+    "sheetSha256": "aa1affaff68dd0304e997bde251f71072692a9fadbf27f3804c2c726e70fa5ad"
+  },
+  "bestiary/road_ribbon_serpent": {
+    "sha256": "57dfe80fb56b610f58a10b52b8c139a020884e2e02ded68b52ce7952ae49c37d",
+    "portraitSha256": "c222e41c485c6d6bd60bbac95a20a1f33f6eb976d8d31f7437b9b6525374dc2c",
+    "silhouette": "The cloth pulls taut. Its head reaches the center on 39 without stretching the raised coil.",
+    "rear": "The yellow bands wrap the outer coil and align across the fold, with loose threads on each edge.",
+    "views": {
+      "study": "e98d2f42f1488eb94d896241eba5136bb124fa948ef42fc5131ee6fb2968ec15",
+      "side": "17f3b73b299dcf7959bf0fec2408b383e92b745b46a3f412b78a5107ae268fa2",
+      "rear": "b228fa419c6bf7cdf193740645075d5085d7d7274c15d5a72cb5bc85b9c77a4b",
+      "combat": "5af4c80f4022654139bd328d7b1580cd2e0153b2b4f35f28c3404077b2d9556f"
+    },
+    "sheetSha256": "14524a60cd2bf93583d48141aeccfdccd0945601dd9648659724b7ef112831c1"
+  },
+  "cast/romi_hay": {
+    "sha256": "a24f527c0886bb45ca53e03e15d41f10c0d6336051537ca31a142dcff71b2b2d",
+    "portraitSha256": "c7600ed7759145838090f8686514179ebf4a1f7ba747a0f81813104021850259",
+    "silhouette": "The rack folds on 16. Nine drops lift on 28 and the first indigo stain reaches the mark on 37.",
+    "rear": "The hanging cloths move separately while the rack folds toward the bucket.",
+    "views": {
+      "study": "29f54eb1508902538f257aa3bcbfe2f9b736ade1834034e99606c4173ef195f1",
+      "side": "d987baecaa7ee5d54580f52549f38acf10993e70964e7e4b71aad87d84d3f047",
+      "rear": "3b5490dad477da266e0c66bf2857b9c7c75d04853b72e796c54f5d254f9def32",
+      "combat": "43aaccf4aaa8c90a65ecafc7d6fdb66725728e777c0db6d309c370372ea65e3e"
+    },
+    "sheetSha256": "782f4b3a82d79a4b088afe6beafeaffd06ff1715460dbad11dfb7511098db35f"
+  },
+  "cast/galen_sedge": {
+    "sha256": "8271dfdaa5a65589a6046afe236e6199af4603ad1564ee4617f89fc4e9b1284f",
+    "portraitSha256": "c2a7e72cb5fed609e14aefd21aa3bd1a52b6f477deb228135b2a56238f01d0ce",
+    "silhouette": "The first note reaches the mark on 35.",
+    "rear": "The long case hangs clear of the raised hands.",
+    "views": {
+      "study": "5abbec0cb480830f1532591ea8794bcd96f46dfca7b0d3e1a8df70f3e6a847d4",
+      "side": "26a53ce965c5b31fb44f02d63980936a0342befab1bcac9f34d94d9876d81074",
+      "rear": "44dae0cb8e3a83d3a1484bb61d48d7b60b3c4f884715eb18f40d6db8c6ffed79",
+      "combat": "73f9f8c930e6dada4416d1e03bf94c2a1da60657db4ad21bb121f7bca1f9cbb4"
+    },
+    "sheetSha256": "4398bd706ad26e628c95b4da4a6c3a522290a15806bbe7d65bb2fdf7a497052f"
+  },
+  "cast/yetta_crowl": {
+    "sha256": "4f9a9c883ba69e39cfa26388911085d76d0684b1286956072091af8a6d4fde86",
+    "portraitSha256": "f4044ea39e2a19a0c801e29c9f8f2f025d66719b4e34df82292839bd766299a4",
+    "silhouette": "The pincushion tips, releasing a burst of color on 33.",
+    "rear": "The sewing kit stays on her back through the sweep of the pincushion.",
+    "views": {
+      "study": "f5a33ad439104b6d3a79632ddf784d6652353ec7f2f01d2a54c10c46638e0cc6",
+      "side": "90ef9f22719f241f7c6f83b9a60272f531023a0286eedb2c09b5f36c7fe08ade",
+      "rear": "3df67dfc4594fa1236f511a489c38fcc2f583b3c7d02082e40a341c26f8e462c",
+      "combat": "eb70014727c17b6cd246c067cb319810ab681b3b7d8aa0ad7883081468111441"
+    },
+    "sheetSha256": "66469a272c74243bb87ea3005b8f33f7138cb1e930cb97481c315f50ddeaf6e8"
+  },
+  "cast/soren_rooke": {
+    "sha256": "a23d1d9ca0d498f48f1b7ec22ca70f3a2fbcd5205379dc220580d177f4e7ee49",
+    "portraitSha256": "27ac979106c3c499665810fc5699ba0345cec1480a84288e9ee1e86362c2920f",
+    "silhouette": "The stencil rolls out a trail of stars on 40.",
+    "rear": "The cloth falls behind the handle as the roller passes across the lane.",
+    "views": {
+      "study": "1f333e26d3c42f246a8ba7081e742bfb328ba0b8be11b7c46058329c0d3c60aa",
+      "side": "2ee22d7493eeade701388d4ffd0361efa6c561fb44a7be4c4e766ba040de7838",
+      "rear": "e8ce4d3573b35c33311fea4fd9df7e49bf1069282aed17d266ff11fca5652bbd",
+      "combat": "2e118ffd7712f3715a389df8b55ab88f647bb1fde65e24c7b8401226d0d33c16"
+    },
+    "sheetSha256": "51e5501a3f449f6dd7dba7667a5c1ea324581e5bb0a5ced59fbd3c7851583bf9"
+  },
+  "bestiary/cartshade_harrier": {
+    "sha256": "afd85eaadc2b93d816c02e88226206e36009dc4ee89a7e308e368f320f67fa9e",
+    "portraitSha256": "f4e513b78982e161eab2a8d21cc6a2039b031ce3060cb87d49a3e6c73c243aa4",
+    "silhouette": "Raised spars open the torn bands of painted canvas.",
+    "rear": "The separate trails of ragged cloth now hang from higher tips.",
+    "views": {
+      "study": "67ecf5de5353c097c51d2beb64e3af56d396bd8b2832e66c0129dbf3e7a3bbdd",
+      "side": "2d22de60fc386fc59609e6d79e12497a6ac7d3ca9f0a574e20f972c44dd43042",
+      "rear": "68e107244f97db4facf74168cf660531466a3b16368a9d36642041133835fd3a",
+      "combat": "48bcd28a2119fda01d60749bb878b46691454a87f5e44b721659f9418a1aab88"
+    },
+    "sheetSha256": "edb7d0dac6a72a5007236dd4b8810b421c8406488f249137d7bf5a73e0e518ee"
+  },
+  "bestiary/saddleburr_clinger": {
+    "sha256": "95599b54445b06d91952e625470370e973cf41145d84e127319bec2d09230826",
+    "portraitSha256": "04ce8eed8ddad6a6c81063a02efebbaefe5d1abf348e491ac0c4b2263b4a8555",
+    "silhouette": "The forefeet plant together before the bite on 34.",
+    "rear": "The dry leaves rock with the seedpod while the front legs take the strain.",
+    "views": {
+      "study": "459d992cccdd1025292bb8e7c65be4b3ff254b67045ecb91d01e40ccce0bdeab",
+      "side": "e44c6a1cd51b951666c55f90acd044bfcb1c50436a96ae084fc388564b4559bc",
+      "rear": "55e771175f468389d312f2322097bd206d7b2e9e58f44f5d4dade9840423748a",
+      "combat": "b556294e4552a1bc577a6da7e9f8541c3d3e65ce15366dc11d379cd1bd4e2f9b"
+    },
+    "sheetSha256": "e71f82bc6ed720cc95af6f47b42a66fc0d92ada13437431b98247ed70af0169a"
+  },
+  "bestiary/gravel_fan_moth": {
+    "sha256": "1035a402fc96e9e5cfd2fb7188b7d546e77f69dacb3330ee779263bf7b37f9dd",
+    "portraitSha256": "4f8290c548e423181d1d5763de09aed9316dde99b0f8ef36891a21e4d32e27ed",
+    "silhouette": "The pale combs curve apart above the head.",
+    "rear": "Uneven teeth narrow into fine tips on both feelers.",
+    "views": {
+      "study": "d3d2b2b953676e28860ec1b04d3372204ede379fbbc3e2945df0e976a2ff41f8",
+      "side": "25774535a9237491e219983c475ad57963e5bb9c34e34923291bf9e67ae33f61",
+      "rear": "f8d4a4e8127f946f8a44090c42747b0033bb5d9d84dd68c5729fea582b308ff7",
+      "combat": "e551a376d3fc1e5b29c1f5eda8a44552f691754145c5b3a6cea78e4db422c84b"
+    },
+    "sheetSha256": "60ede063896093c3de62541bd5ec11955ccc1c3501447996f197f1ef2b53947f"
+  },
+  "bestiary/wayside_shoveller": {
+    "sha256": "179fdc4e56ca7d16213a63874a7425dcb73f6cb2c5805492b5c777d60641d878",
+    "portraitSha256": "6aaabf8230dee9db02dcdca3dbec8ba43d56741edfe282debd40c1701d34b9df",
+    "silhouette": "One paw rakes the gravel from 16 through 28. The stones reach the lane on 41.",
+    "rear": "The tail and planted paw frame the opposite foreleg as it throws gravel.",
+    "views": {
+      "study": "9944aeb1a0b93ef1a4b579ff4eb41821009fe4b8df4fb503a094827e48a56219",
+      "side": "9a29bb0489bc14c5d434a71f9a302f04cd9bf607b300fc3b405850afa11c8a18",
+      "rear": "383f7f582dd198d1bc38ea0d734f1a24f96f5f53781251ceb64389ab99cef010",
+      "combat": "82890a4de475a04d65ad27128b2a12185b3fbc9cc00226a54098ec27ac6091e2"
+    },
+    "sheetSha256": "0ea7a4453923812317384fec00405d087fa416b5f08de0c3583f6b2886198053"
+  }
+}
