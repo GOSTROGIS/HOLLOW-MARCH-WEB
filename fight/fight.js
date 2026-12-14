@@ -103,7 +103,7 @@ let world=fresh(),ready=false,shown='',selectFighter;
 const sound=find('sound');
 const whistle=createWhistle(sound,()=>world);
 function describe(){
-  const journal=new URL('journal/',location.href);
+  const journal=new URL('../overworld/',location.href);
   journal.searchParams.set('player',world.playerId);
   journal.searchParams.set('place',world.region);
   if(route)journal.searchParams.set('dungeon',route);
@@ -133,9 +133,7 @@ function describe(){
   if(e.stats.key){
     profile.textContent=e.stats.name+' profile';
     const register=legacyProfiles[world.opponent]?.register;
-    profile.href=register?'../factions/'+register+'/register/#'+world.opponent:
-      e.stats.group==='origins'?'../characters/origins/'+world.opponent+'/':
-      (e.stats.key.startsWith('bestiary/')?'../bestiary/forms/':'../characters/cast/')+world.opponent+'/';
+    profile.href='../models/';
   }else profile.removeAttribute('href');
   find('warden').max=p.stats.hp;
   find('crab').max=e.stats.hp;
