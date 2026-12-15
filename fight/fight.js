@@ -129,11 +129,11 @@ function describe(){
     tier.options[id-1].textContent=boss?'Tier '+id+' · Level '+(baseLevel+ranksPerTier*(preset?id-1:id)):label;
   }
   const profile=find('profile');
-  profile.hidden=!e.stats.key;
-  if(e.stats.key){
+  const key=e.stats.key??({'bell-warden':'origins/bell_warden','vesper-cant':'cast/vesper_cant',knucklelatch:'bestiary/knucklelatch'})[world.opponent];
+  profile.hidden=!key;
+  if(key){
     profile.textContent=e.stats.name+' profile';
-    const register=legacyProfiles[world.opponent]?.register;
-    profile.href='../models/';
+    profile.href='../models/?entry='+encodeURIComponent(key);
   }else profile.removeAttribute('href');
   find('warden').max=p.stats.hp;
   find('crab').max=e.stats.hp;
