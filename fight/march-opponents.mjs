@@ -1,7 +1,7 @@
 import { legacyProfiles } from './legacy-opponents.mjs';
-import actionReviews from '../model-catalog/action-reviews.json' with {type:'json'};
+import actionReviews from '../models/action-reviews.json' with {type:'json'};
 import clips from './march-clips.json' with {type:'json'};
-import catalog from '../model-catalog/catalog.json' with {type:'json'};
+import catalog from '../models/catalog.json' with {type:'json'};
 import reviews from '../march-roster/model-reviews.json' with {type:'json'};
 import roster from './march-roster.json' with {type:'json'};
 
