@@ -9182,5 +9182,173 @@
       "combat": "a4f1c710c56613cc2fc3986d2571161a0fa1d543ef63f1b706b06ab5a51b40f0"
     },
     "sheetSha256": "7a5f68d76bac0500309c4d2f8ab69ea0291b0a5614d4b357902528551ee2ccb2"
+  },
+  "register/aster_coldbed": {
+    "sha256": "a487b97674af951fec7e72c6e19fd2d12e4a6cac9cc499f44f3dcb223307096e",
+    "portrait": "site/factions/mile_widows/aster_coldbed.png",
+    "portraitSha256": "52e37949f077ac3de0ab08ad012591894af4f093263a740dbe0d6294988749bb",
+    "silhouette": "The corners of her headdress frame a sleepless face. Broad hands dusted with lavender hold matching key rings full of tiny houses.",
+    "rear": "The plum veil separates into two long trains. A narrower woven border follows each fold of the hem.",
+    "views": {
+      "study": "1fed202a42b5ab9e128f7c22c1e6704721f7f782d0f231914519cc4f55753082",
+      "side": "957b2e18bcb210f8a2524871486e291f82fd7be2062814a9260877ec114f1c32",
+      "rear": "5dcd507dfb9479b47e5afa9e26acd07446b25bf7aa4a136fe08aa6a660009e8d",
+      "combat": "b5d84e3ddf3071d5dd2b510115fce9b1fd43bc2dd97ef9021ee4fca504fe9647"
+    },
+    "sheetSha256": "5bba0447d679cb32a62e537eaa97c4f44b3962e568d9b3aec603ca9b582518e7"
+  },
+  "register/brammel_bow": {
+    "sha256": "c4e89f51d8016cf777b15ce37b1f16f558f825351cf34a67bff98788ad0e2f8e",
+    "portrait": "site/factions/cinder_vigil/brammel_bow.png",
+    "portraitSha256": "e6da76ddadb3ab0859f221dbc04f514ce21a3524a305b1bd651d6f0d00bc4bf4",
+    "silhouette": "Bent nose and meeting brows under a soot ring. Brass tags swing from a leather handle opposite the folded blue blanket bearing three sleeping faces.",
+    "rear": "Dark curls emerge from the raised oxblood collar of a russet quilted gambeson. A broad belt wraps the barrel torso over carved wooden soles.",
+    "views": {
+      "study": "3568385361c383cc683f8ee1d20dfeea86b03391972772f26732196dcab32b64",
+      "side": "e263688ede5d40f0d0443952a95a723b878ae4aa6b0db94a1066eb400334e1c4",
+      "rear": "ac6942210c9734245dc5c100ec0c95782d6a29cecb99c7062b6d3be1cb7b1e3d",
+      "combat": "4af6ac8cbd91c429ee0d3001d44e4c431ec1730daba68f0fd9556e22068f76c6"
+    },
+    "sheetSha256": "71071941fb96fe2c51ea3dbae062e0f3a0d1046e260b86965b0c80b7c9a94ac2"
+  },
+  "register/corin_wyre": {
+    "sha256": "d740572fd9fdf7b9d5c7b316912f12b7e38ce2c7c35e23478ddaaa8059002898",
+    "portrait": "site/factions/noon_exiles/corin_wyre.png",
+    "portraitSha256": "552583e687b2ef385b4d3599d102f8fac7d86a341156199c1ae7f942cfe42b82",
+    "silhouette": "A streak of white curls leads to a slashed brow. One finger marks the hour, a black wedge inside the white shearling coat matches his obsidian gnomon.",
+    "rear": "Ragged lengths of soft wool trail the hour marks on his forearms.",
+    "views": {
+      "study": "f79d324ce0286ac99947b524c2cf0704e510224a413db7a5b27902a3a7f6144b",
+      "side": "ac4441b814bafe8b6ac409bbf4265ba5ea5ae5b7b8aea4503de43e761e76d02b",
+      "rear": "92038fcbb8ef030b3fedcffa755cc1f58087da6aab13bcdcc5bae496749e0cee",
+      "combat": "29b3ffe0ac7c12cc0728df293e00989b61cc59af15f63175465ecf93e486d6dc"
+    },
+    "sheetSha256": "c7bdf72fa454396dc090f90e71f40f1e2669fdd97f3996e9b9fc3b0b83c56112"
+  },
+  "register/porla_jenk": {
+    "sha256": "f4fb7321b295a128b86ed9ae106e6cb7b1d64324a8e1f1ff1ff52a8150a25552",
+    "portrait": "site/factions/root_choir/porla_jenk.png",
+    "portraitSha256": "387e876bd740b0e36a40849b4c8fe7504dff8e2646a700df47660277cd2bb6e2",
+    "silhouette": "A white slip of clay across the nose. Each earthenware bowl wears a listening ear. Blue voices rise from their lips.",
+    "rear": "A saffron tail hangs beneath the kerchief. A double rope holds red pots over the bronze hems.",
+    "views": {
+      "study": "e7f5c9c95b755bb5415140a3aaed76dec86e6f1abaa97923adde2acba723398c",
+      "side": "356639b14c286b920d0215d4bddf98b9792533817c9634e9356c814d6b9485a9",
+      "rear": "d57810dc6cb1a2956a6055921470f5a1963b438ff6bc06b933a0246f8079f07e",
+      "combat": "b7098cf82c8c1bf236c5f74d13cec23bb9314e0e2c16a80ec6e2e7b486751c25"
+    },
+    "sheetSha256": "8d70974dce8683ebe16cdfcee1c02d5daa7b741a18e2710ee7583d88c4788c6f"
+  },
+  "register/yvette_knot": {
+    "sha256": "d8d6a771c22b1f3391dde58cf310eed5286cf5225ca58d4422310878eaf9c4a1",
+    "portrait": "site/factions/mile_widows/yvette_knot.png",
+    "portraitSha256": "5b7c9bbf5c83921f658e8d3996dd0cfc46cab70d970b56fb7d89feedafa483ae",
+    "silhouette": "The bent widow holds her blanket by its gold ties. A pair of scissors hangs among the loops of thread between her hands.",
+    "rear": "The eyes of five silver needles crown a high bun. The shawl trails saffron fringe above her dark green dress.",
+    "views": {
+      "study": "347feae1e96725f4762d378150bba98d2755c18f13033c9995b2632cf3e86198",
+      "side": "f2be095f7dbb775668386a490f8c2556590f6739781d29498e5e10adcf99a088",
+      "rear": "4012d76125ac8052dcaba0922cfb370e01c21eb3072abfa83c8810419f72c584",
+      "combat": "b05aa21ab4eb93300b6af24eee405b31f32e01b8958c8385cc7b264e38924c52"
+    },
+    "sheetSha256": "bbaf323ac322f52832b7e97ca1a62e594e56e203c964dabc1d823186775ff9e4"
+  },
+  "register/paul_dornay": {
+    "sha256": "49e247d293c44b335c797444f6302a37bb8c0eac157b6549ed3d8814ad5e80bd",
+    "portrait": "site/factions/drowned_pilots/paul_dornay.png",
+    "portraitSha256": "7136851a19d997abc5860f916804cf0b979f38cb83e424429382371614a6c7ac",
+    "silhouette": "Silver breaks through the pilot’s rough bronze beard. White barnacles pit the bottom of a waterlogged oak clapper. A two-masted ship crosses the green bell at his left.",
+    "rear": "A high red collar rises from the broad shoulders. Wet dark scales part at a seam over two tails of tarred leather. Three net floats hang below his belt.",
+    "views": {
+      "study": "003bed5810ca52d266885947ab9f3b0b308ca351966ca5fb47a425c952530290",
+      "side": "dcd13e83d675e9dceebdce870e8e6acf1f1fde650447f8ef08a3504db7184413",
+      "rear": "c766926892c6e02fae59ab6a6220fcf9673be0fcb4a02433dd7cfe79bb2a699f",
+      "combat": "6bffc4e61ab224e5ba3c4b83f5da4ffbfb1c98407c4559785fef17a768bebac6"
+    },
+    "sheetSha256": "db54842b9a507efc1313055858fbb4769666338311241a11e6ebca2a1a91e52c"
+  },
+  "register/unna_rend": {
+    "sha256": "591c57ed2da33aa871cd329d06e3ff2143d9a1a6e3c05e9fef72b8daf87c8d0d",
+    "portrait": "site/factions/rime_watch/unna_rend.png",
+    "portraitSha256": "a5e30f5d8e55c4e9b7f9f85c6c2394b17e4fdb9d9c9595a76ccbabb654584d8b",
+    "silhouette": "Frost gathers on her fringe and white eyebrows. Her fur cuffs hide little curled hands and the ice lamp throws a red light.",
+    "rear": "Six broken rungs hang at her hip, apart from the folded cliff ladder bound in a coil behind her.",
+    "views": {
+      "study": "8f468f341a385b797d7e88973a0530548ef148fa4bbd0cb5a9993ab951edc6cd",
+      "side": "f95a3830c40dae98c1bd208bd0dff33c034d7187be54f554e2214312c1498078",
+      "rear": "417bb4447d6abd5057e88943e2e650ce9f099b0f7e841049be1fad5b54ae45aa",
+      "combat": "872e3c7688f5ad0ac29d9b9ba48ab0e83b1040d62ba82e719c267e97e7afd190"
+    },
+    "sheetSha256": "6f49664cb69b705bc2ea34065564183cb1b486bdb90a1039ef15d8d91b84e67a"
+  },
+  "register/merek_tin": {
+    "sha256": "b0a071502dffcc03859ee1c40072d904d0672c13b48c802d47adfb8fc3bebc85",
+    "portrait": "site/factions/white_wells/merek_tin.png",
+    "portraitSha256": "c5513585abbe0542ca73814658bf6079ad28f2423cf8a57daa99a0df72717c79",
+    "silhouette": "Flat nose, close-set cheek pits and a circlet of white pebbles. A long copper burnisher and a double-bottomed tankard with a hollow grip frame sleeves of narrow shell pleats.",
+    "rear": "Mother-of-pearl flowers on green lacquer. A heavy stone pouch and four graduated cups hang over a split, crusted coat.",
+    "views": {
+      "study": "ecc04e72b0cfbb01087d5015d227950b70635d7e58f6ba9a697d16e0b4629162",
+      "side": "91f3baaa240ccd6ed1153b0a28e63ab0d5da4bd0914e46d6e5d50f0531393c39",
+      "rear": "c1458c06bfcb0cee8e6e013480529e91ada57486463a7b98d43fca366ecb2f9e",
+      "combat": "c53ad6bdd52d111fcf7def9033b741855e08a223f95f35058f3f564c7f28946c"
+    },
+    "sheetSha256": "7f8ff96faf769d0b249454c6a6ad617833b036f9a0658c34416dc4b0e79b8bcd"
+  },
+  "register/elspie_mull": {
+    "sha256": "c6797c7de8e95d889291fce82f0e5eef5282d6aff043f31f0beced60d476ccc2",
+    "portrait": "site/factions/tide_mothers/elspie_mull.png",
+    "portraitSha256": "217d1a45fbeef96b37e7e594680e7943b6f3e92f3d637073fad14dd89d5cc983",
+    "silhouette": "A nurse with indigo dots about her pursed mouth steadies a conch. A single bubble hovers above her open palm.",
+    "rear": "The green hood opens onto a cape of wave embroidery, its scalloped hem hung with shells.",
+    "views": {
+      "study": "7ee485905d3843f1182a97d734724b4728ba5bf08a422c6387808024be4127d0",
+      "side": "75a8b0c5b6f4caefe3593b1a6f360f80e150a9120c87ad15c8ab02b1240f1283",
+      "rear": "9a8c1f74d8009e3e4cf94e9c796e463f62b85b39595f0f9db1ed6e9ab86bea5c",
+      "combat": "b4e7b5e0205b5a8482928595dd35b8ec2e9e290f325abcc81440a116f63d0a16"
+    },
+    "sheetSha256": "572086165d99e3b6707826a88b907de9178992315197095302a8105b76b576d9"
+  },
+  "register/dovet_clove": {
+    "sha256": "7b0a710c2c4ea1178877b5c58b56bc455f9a4fe88c4d260d2a138a98ef52902d",
+    "portrait": "site/factions/brine_caravan/dovet_clove.png",
+    "portraitSha256": "db8be837d124cee407254b74e0dfc84249bb626f539d3d02e4647abdaa3bfb99",
+    "silhouette": "Crescent burns below both eyes. Seven smoked glasses pivot on a fan opposite one clear lens on a tall brass stem.",
+    "rear": "Granular salt clusters on the seams of an ivory mantle blowing to one side. Gold stripes reappear below the coat.",
+    "views": {
+      "study": "b47c5a87ba0075235502f0f53c63de35c273d0361178cec963639785e7426b36",
+      "side": "72ba69f41300cedca34345f036b766d2c1b48e773a232426089bd36e81ac479d",
+      "rear": "648c6fa9501921379c5ae5475ee75805abd2e6095d46cdcaa3ef8f0d2548c71c",
+      "combat": "18c2489bd9d0d66f90904755cfdd9bf896d0ff82472cd192a4977abcd1ceaee7"
+    },
+    "sheetSha256": "094ff9d0ec9d3726e3baea7a47789abbe233e2dc6e4957431cc479c930e88a46"
+  },
+  "register/suvi_brant": {
+    "sha256": "c21a1182774c81f1e342774647eaa90be45b3c57c7a4cb6e4d2d4a21ee90776e",
+    "portrait": "site/factions/glass_witnesses/suvi_brant.png",
+    "portraitSha256": "b2d9e544d295bb5b21d29de14f503447b195564a7f7634cbc1fd88b5c79ea8a5",
+    "silhouette": "A veil of linked silver hangs beneath cracked panes of mirrored salt. Four eyes follow the four wedding rings on a velvet cushion.",
+    "rear": "An ivory train falls between plum sleeves. A scalloped fan of silver panels frames her head.",
+    "views": {
+      "study": "95a2a9e3e18cce5f1d2532882ecf77bd8543eee8b8906778a0a37d97adb37129",
+      "side": "5abe57412465e1d180f2348b661ac9dee34a7b121c439b091fab93e278d31425",
+      "rear": "27722eb96b4f8a24e796e2aeb1f856736dc8fd87e4c78f2141be681af8c0bdd5",
+      "combat": "1e4a18d97861f7de779ccfa2bffaa6f66d08aff8cb994625db93093e05ef69db"
+    },
+    "sheetSha256": "066dcc274ded966dec5671b293f80ed978f62221eeeefc4128a8c94057025232"
+  },
+  "register/bran_lowrush": {
+    "sha256": "f4e9da622725840987ae05c37df38fa8d780dbc0a9cd2b152b3d6185c27644ab",
+    "portrait": "site/factions/fen_post/bran_lowrush.png",
+    "portraitSha256": "bf36619cfee7ebd4984c2b37b197317af5fa4331172a5a0c777e41ddb08e597a",
+    "silhouette": "A live rushlight glows above the courier’s brow. Four sealed tubes cross his chest. A scrap bearing a red seal flickers opposite a reed-crowned running staff.",
+    "rear": "Two torn teal hood ribbons stream away from a folded olive cowl. The courier’s bag hangs at one hip beside a ragged ochre coat, cut short above his high boots.",
+    "views": {
+      "study": "b66521e1f93b468be5e5015a71b9389a783c2738238e96d63b9a3652f487ef20",
+      "side": "ab47ebed0c5494e3719c67cc581ffcdead56510053754f11fa92fe2891d9d524",
+      "rear": "300c62e18b63c44bf93f0a0fecf0c577a008c6ebae3dffe94e22287fb5c1ff2a",
+      "combat": "65122750bc5ae901593b231f6867ab085fd18080f36245b430e185f81662252d"
+    },
+    "sheetSha256": "bcda2321aac929b069bf8b6b23e29ff6464faaaa76559468d06d26d257dada9e"
   }
 }
