@@ -6,6 +6,7 @@
 .index a:hover{color:#ffe3a8;border-color:var(--gold)}
 .navtier{width:100%;color:var(--gold);letter-spacing:.18em;text-transform:uppercase;font-size:.72rem;margin-top:.8rem}
 .tier{margin:2.6rem 0 .4rem}
+details.faction,.tier{scroll-margin-top:96px}
 details.faction{border-top:1px solid var(--line);padding:.4rem 0 1rem}
 details.faction summary{cursor:pointer;list-style:none;display:flex;flex-wrap:wrap;gap:.4rem 1.2rem;align-items:baseline;padding:.7rem 0}
 details.faction summary::-webkit-details-marker{display:none}
@@ -3710,14 +3711,27 @@ details.faction summary:hover .fname{color:#ffe3a8}
 <script>
 const entries=[...document.querySelectorAll('.grid article')].map(card=>({card,text:card.textContent.toLocaleLowerCase()}));
 const find=document.querySelector('#find');
-function filter(){const q=find.value.trim().toLocaleLowerCase();let any=false;
+const sections=[...document.querySelectorAll('details.faction')];
+const userOpen=new Set();let applying=false;
+sections.forEach(d=>d.addEventListener('toggle',()=>{if(applying||find.value.trim())return;if(d.open)userOpen.add(d);else userOpen.delete(d);}));
+function filter(){const q=find.value.trim().toLocaleLowerCase();let any=false;applying=true;
  for(const {card,text} of entries){card.hidden=!!q&&!text.includes(q);if(!card.hidden)any=true;}
- document.querySelectorAll('details.faction').forEach(d=>{const vis=[...d.querySelectorAll('article')].some(a=>!a.hidden);d.hidden=!!q&&!vis;if(q&&vis)d.open=true;});
- document.querySelector('#empty').hidden=any;}
+ sections.forEach(d=>{const vis=[...d.querySelectorAll('article')].some(a=>!a.hidden);d.hidden=!!q&&!vis;d.open=q?vis:userOpen.has(d);});
+ document.querySelectorAll('.tier').forEach(t=>{let vis=!q;for(let n=t.nextElementSibling;n&&!n.classList.contains('tier');n=n.nextElementSibling){if(n.tagName==='DETAILS'&&!n.hidden){vis=true;break;}}t.hidden=!vis;});
+ document.querySelector('#empty').hidden=any;applying=false;}
 find.addEventListener('input',filter);
 const entry=new URLSearchParams(location.search).get('entry');
 if(entry){const hit=entries.find(e=>e.card.dataset.key===entry);if(hit){find.value=hit.card.querySelector('h2').textContent;filter();}}
-if(location.hash){const d=document.querySelector(location.hash);if(d&&d.tagName==='DETAILS')d.open=true;}
+function goHash(){if(!location.hash)return;let d;try{d=document.querySelector(location.hash);}catch{return;}if(!d)return;
+ if(d.tagName==='DETAILS'){d.open=true;userOpen.add(d);}
+ let cancelled=false;const cancel=()=>cancelled=true;
+ addEventListener('wheel',cancel,{passive:true,once:true});addEventListener('touchmove',cancel,{passive:true,once:true});addEventListener('keydown',cancel,{once:true});
+ const jump=()=>{if(!cancelled)d.scrollIntoView({block:'start'});};
+ requestAnimationFrame(()=>requestAnimationFrame(jump));
+ if(document.readyState!=='complete')addEventListener('load',()=>setTimeout(jump,60),{once:true});
+ setTimeout(jump,450);}
+if(location.hash&&'scrollRestoration' in history)history.scrollRestoration='manual';
+goHash();addEventListener('hashchange',goHash);
 document.querySelector('.index').addEventListener('click',e=>{const a=e.target.closest('a');if(!a)return;const d=document.querySelector(a.getAttribute('href'));if(d&&d.tagName==='DETAILS')d.open=true;});
 const dialog=document.querySelector('#model-dialog'),status=dialog.querySelector('[role=status]'),stage=dialog.querySelector('.model-stage'),controls=dialog.querySelectorAll('[data-camera]');
 let job,rotate;
