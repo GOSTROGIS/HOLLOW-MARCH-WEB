@@ -1,3 +1,6 @@
+import { storage as gameSaves, shell } from './platform/boot.mjs';
+import { gameStorage } from './platform/storage.mjs';
+import { createPlayPad, trackDevice } from './platform/input.mjs';
 import { procession, dressShadows } from './procession.mjs';
 import { createExpeditions, dungeons } from './expeditions.mjs';
 import { createScenery } from './scenery.mjs';
@@ -35,7 +38,7 @@ for(const [id,label] of [['origins','Origins'],['people','Factionless'],['cast',
 }
 for(const node of chooser.children)player.append(node.cloneNode(true));
 let selected=params.get('player');
-try{selected??=localStorage.getItem(saveKey);}catch{}
+try{selected??=gameStorage().getItem(saveKey);}catch{}
 if(Object.hasOwn(fighters,selected))player.value=selected;
 if(Object.hasOwn(opponents,params.get('opponent')))chooser.value=params.get('opponent');
 // Older links can include an ignored beast tier on a person. Only
@@ -54,7 +57,7 @@ progression.select(player.value);
 // so a floor cleared in another tab shows up here. Without storage nothing
 // can be owned or saved, so the wardrobe stays free.
 let dungeonSave=null;
-try{dungeonSave=createStore(localStorage);}catch{}
+dungeonSave=createStore(gameSaves);
 const ownedGear=()=>{try{return dungeonSave?ownedSet(dungeonSave.load()):null;}catch{return null;}};
 const gear=createWardrobe({onChange:refit,getGrowth:()=>progression.growth,getCustom:()=>progression.custom,getTier:()=>Number(tier.value),getOwned:ownedGear});
 const journeys=createExpeditions();
@@ -189,7 +192,7 @@ function refit(configuring=false){
 function configure(event){
   if(world.playerId!==player.value){
     progression.select(player.value);
-    try{localStorage.setItem(saveKey,player.value);}catch{}
+    try{gameStorage().setItem(saveKey,player.value);}catch{}
   }
   // Training ranks and beast markings have independent meanings.
   if(event?.target===chooser&&(!!challengerTraining(world.opponent)!==!!challengerTraining(chooser.value)||(world.enemy.stats.group==='bosses')!==(opponents[chooser.value].group==='bosses')))tier.selectedIndex=0;
@@ -238,8 +241,22 @@ for(const b of document.querySelectorAll('[data-dir],[data-act]')){
   for(const event of ['pointerup','pointercancel','lostpointercapture'])b.addEventListener(event,e=>held.delete(e.pointerId));
   b.addEventListener('click',e=>{if(!e.detail&&world.phase==='playing'&&b.dataset.act)queued[b.dataset.act]=true;});
 }
+// A gamepad joins the keyboard and the touch pad. It is read once per frame.
+const playPad=createPlayPad(),device=trackDevice(playPad);
+let pad={x:0,z:0,held:new Set(),pressed:new Set(),connected:false};
+function readPad(){
+  pad=playPad.read();device.update(pad);
+  if(document.querySelector('dialog[open]'))return;
+  if(pad.pressed.has('menu')&&['playing','paused'].includes(world.phase)){world.phase==='paused'?play():stop();return;}
+  // With the banner up, A presses its button: start, resume or the next floor.
+  if(world.phase!=='playing'){if(pad.pressed.has('attack')&&!banner.hidden&&!start.disabled)start.click();return;}
+  for(const a of ['attack','dodge','melee','ranged','magic'])if(pad.pressed.has(a))queued[a]=true;
+}
 function input(){const dirs=new Set([...keys].map(k=>inputs[k]).concat([...held.values()]));
-  return {guard:dirs.has('guard'),x:Number(dirs.has('right'))-Number(dirs.has('left')),z:Number(dirs.has('down'))-Number(dirs.has('up')),...queued};}
+  let x=Number(dirs.has('right'))-Number(dirs.has('left')),z=Number(dirs.has('down'))-Number(dirs.has('up'));
+  if(!x&&!z){x=pad.x;z=pad.z;}
+  if(!x&&!z){x=Number(pad.held.has('right'))-Number(pad.held.has('left'));z=Number(pad.held.has('down'))-Number(pad.held.has('up'));}
+  return {guard:dirs.has('guard')||pad.held.has('guard'),x,z,...queued};}
 async function boot(){
   const renderer=new T.WebGLRenderer({antialias:true,powerPreference:'high-performance'});
   renderer.setPixelRatio(Math.min(devicePixelRatio,1.65));renderer.shadowMap.enabled=true;renderer.shadowMap.type=T.PCFSoftShadowMap;
@@ -540,6 +557,7 @@ async function boot(){
     // Leave the arena still under either modal. Slider input and the
     // wardrobe preview should not compete with two animated fighters.
     if(ready&&(gear.open||progression.open)){requestAnimationFrame(frame);return;}
+    readPad();
     if(world.phase==='playing'){acc+=dt;while(acc>=1/60){journeys.tick(world,1/60);step(world,input(),1/60);for(const key in queued)queued[key]=false;acc-=1/60;}}
     else acc=0;
     whistle.update();

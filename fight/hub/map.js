@@ -1,3 +1,4 @@
+import { storage, shell } from '../platform/boot.mjs';
 import { createStore, progressFor } from '../save.mjs';
 import { openNodes, openRoutes } from '../sim/map.mjs';
 import { createInput, prompt } from '../platform/input.mjs';
@@ -11,11 +12,8 @@ const shot=params.has('shot');
 const fighter=params.get('fighter')??'bell-warden';
 const $=id=>document.getElementById(id);
 
-function memoryStorage(){
-  const m=new Map();
-  return {get length(){return m.size;},key:i=>[...m.keys()][i]??null,getItem:k=>m.has(k)?m.get(k):null,setItem:(k,v)=>{m.set(k,String(v));},removeItem:k=>{m.delete(k);}};
-}
-const storage=(()=>{try{localStorage.getItem('hollow-march');return localStorage;}catch{return memoryStorage();}})();
+// The save store from platform/boot.mjs: localStorage on the web, files on
+// desktop, memory when the browser refuses storage.
 const store=createStore(storage);
 const save=store.load();
 const progress=progressFor(save,fighter);
@@ -33,12 +31,28 @@ let walker={from:selected,to:selected,k:1};
 
 const canvas=$('relief-map'),ctx=canvas.getContext('2d');
 let L,dpr=1;
+// The free area for the map: below the title block, above the prompt bar,
+// inside the title-safe inset, measured from the page in canvas pixels.
 function resize(){
   dpr=Math.min(2,devicePixelRatio||1);
   canvas.width=Math.round(innerWidth*dpr);canvas.height=Math.round(innerHeight*dpr);
-  L=layoutFor(map,canvas.width,canvas.height);
+  // Measured with the longest region name in the title, so walking between
+  // regions never moves the map.
+  const title=$('title'),shown=title.textContent;
+  title.textContent=map.nodes.reduce((a,n)=>n.id.length>a.length?n.id:a,'');
+  const head=title.closest('header').getBoundingClientRect(),foot=$('prompts').getBoundingClientRect();
+  title.textContent=shown;
+  const safe=parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--hud-gutter'))||24;
+  const readScale=shell.uiScale*shell.textScale;
+  L=layoutFor(map,canvas.width,canvas.height,{
+    top:(head.bottom+safe*.5)*dpr,bottom:(innerHeight-foot.top+safe*.5)*dpr,
+    left:Math.max(safe,innerWidth*.025)*dpr,right:Math.max(safe,innerWidth*.025)*dpr,
+    label:230*readScale*dpr,
+  });
 }
-addEventListener('resize',resize);resize();
+addEventListener('resize',resize);
+shell.onScale(resize);
+shell.onPixelRatio(resize);
 
 const input=createInput();
 const panel=$('node');
@@ -47,7 +61,7 @@ const panelOpen=()=>!panel.hidden;
 function describe(id){
   const n=byId.get(id);
   $('title').textContent=n.id;
-  $('subtitle').textContent='Tier '+numerals[n.tier-1]+(cleared.has(id)?' · cleared':'')+(n.mouth?' · dungeon mouth':'');
+  $('subtitle').textContent='Tier '+numerals[n.tier-1]+(cleared.has(id)?' · cleared':'')+(n.mouths?' · '+(n.mouths.length>1?n.mouths.length+' dungeon mouths':'dungeon mouth'):'');
 }
 
 const runSeed=()=>Math.floor(Date.now()%1e6);
@@ -57,7 +71,7 @@ function openPanel(){
   $('node-tier').textContent='Tier '+numerals[n.tier-1]+(cleared.has(n.id)?' · cleared':'');
   $('node-name').textContent=n.id;
   $('node-places').textContent=n.settlements.join(' · ');
-  $('node-mouth').textContent=n.mouth?'The '+n.mouth+' mouth runs at '+n.band+'.':'';
+  $('node-mouth').textContent=(n.mouths??[]).map(m=>(m.name===m.mouth?'The '+m.name:'The '+m.name+' dungeon at '+m.mouth)+' runs at tier '+m.band+'.').join(' ');
   const actions=$('node-actions');actions.replaceChildren();
   const add=(label,fn,primary)=>{
     const b=document.createElement('button');b.type='button';b.textContent=label;
@@ -121,10 +135,10 @@ function step(dt){
 }
 
 function render(t){
-  drawMap(ctx,{map,L,relief,open,cleared,selected,walker,t,palette,dpr});
+  drawMap(ctx,{map,L,relief,open,cleared,selected,walker,t,palette,dpr,readScale:shell.uiScale*shell.textScale});
 }
 
-describe(selected);showPrompts();
+describe(selected);showPrompts();resize();
 let last=performance.now();
 function loop(now){
   const dt=Math.min(.1,(now-last)/1000);last=now;

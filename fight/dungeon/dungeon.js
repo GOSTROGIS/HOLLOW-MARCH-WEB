@@ -1,3 +1,5 @@
+import { storage, shell } from '../platform/boot.mjs';
+import { createPlayPad, trackDevice } from '../platform/input.mjs';
 import * as T from 'three';
 import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
 import { clone as cloneRig } from 'three/addons/utils/SkeletonUtils.js';
@@ -39,11 +41,8 @@ const floor=params.has('route')
 // The save holds the stash, the pack carried in, the tool belt, the key
 // slot and the gear the player owns. Without storage the run still plays,
 // and nothing outlives the page.
-function memoryStorage(){
-  const m=new Map();
-  return {get length(){return m.size;},key:i=>[...m.keys()][i]??null,getItem:k=>m.has(k)?m.get(k):null,setItem:(k,v)=>{m.set(k,String(v));},removeItem:k=>{m.delete(k);}};
-}
-const storage=(()=>{try{localStorage.getItem('hollow-march');return localStorage;}catch{return memoryStorage();}})();
+// The save store from platform/boot.mjs: localStorage on the web, files on
+// desktop, memory when the browser refuses storage.
 const store=createStore(storage);
 const save=store.load();
 const kitGiven=grantKit(save,'bell-warden');
@@ -367,11 +366,34 @@ function drink(id){
   return true;
 }
 addEventListener('keyup',e=>keys.delete(e.code));
+// A gamepad joins the keyboard: read once per frame in simulate().
+const playPad=createPlayPad(),device=trackDevice(playPad);
+let pad={x:0,z:0,held:new Set(),pressed:new Set(),connected:false};
 function steer(){
   if(paused)return {x:0,z:0,attack:false,dodge:false,guard:false};
-  const x=(keys.has('KeyD')||keys.has('ArrowRight')?1:0)-(keys.has('KeyA')||keys.has('ArrowLeft')?1:0);
-  const z=(keys.has('KeyS')||keys.has('ArrowDown')?1:0)-(keys.has('KeyW')||keys.has('ArrowUp')?1:0);
-  return {x,z,attack:keys.has('KeyJ')||keys.has('Space'),dodge:keys.has('KeyK')||keys.has('ShiftLeft'),guard:keys.has('KeyL')};
+  let x=(keys.has('KeyD')||keys.has('ArrowRight')?1:0)-(keys.has('KeyA')||keys.has('ArrowLeft')?1:0);
+  let z=(keys.has('KeyS')||keys.has('ArrowDown')?1:0)-(keys.has('KeyW')||keys.has('ArrowUp')?1:0);
+  // The stick moves. The d-pad moves too while exploring, and drinks in a fight.
+  if(!x&&!z){x=pad.x;z=pad.z;}
+  if(!x&&!z&&!fight){x=(pad.held.has('right')?1:0)-(pad.held.has('left')?1:0);z=(pad.held.has('down')?1:0)-(pad.held.has('up')?1:0);}
+  return {x,z,attack:keys.has('KeyJ')||keys.has('Space')||pad.held.has('attack'),
+    dodge:keys.has('KeyK')||keys.has('ShiftLeft')||pad.held.has('dodge'),guard:keys.has('KeyL')||pad.held.has('guard')};
+}
+// One-shot pad actions: A interacts outside a fight, the d-pad drinks inside
+// one, and in an open panel A presses the focused button and B leaves it.
+function padActions(){
+  const open=document.querySelector('dialog[open]');
+  if(open){
+    if(pad.pressed.has('attack'))document.activeElement?.closest('dialog')===open&&document.activeElement.click();
+    if(pad.pressed.has('dodge'))open.dispatchEvent(new Event('cancel',{cancelable:true}));
+    return;
+  }
+  if(paused)return;
+  if(!fight&&pad.pressed.has('attack'))interact();
+  if(fight){
+    const quick={left:'tincture',up:'salts',right:'clarity'};
+    for(const [dir,id] of Object.entries(quick))if(pad.pressed.has(dir))drink(id);
+  }
 }
 function interact(){
   const here=floor.rooms[run.room],half=roomSizes[here.size];
@@ -483,6 +505,7 @@ function removeStain(){
 const simStep=1/60,maxSteps=6;
 let simDebt=0;
 function simulate(dt){
+  pad=playPad.read();device.update(pad);padActions();
   const input=steer();
   if(loading){simDebt=0;return;}
   simDebt=Math.min(simDebt+dt,simStep*maxSteps);
@@ -533,7 +556,7 @@ if(!shot&&params.get('provision')!=='0')provisions(floor.story?floor.story.name:
     packHud();
   });
 
-window.dungeon={recordMarch,
+window.dungeon={recordMarch,saves:storage,
   ready:false,run,floor,seen,
   get fight(){return fight;},
   explorer,ground,save,store,drop,drink,persist,provisions,
