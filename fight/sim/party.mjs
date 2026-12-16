@@ -3,7 +3,7 @@
 import {
   actor, change, distance, face, walk, listen, reaches, connect, release, tick,
   pressure, checkWord, controlPlayer, controlEnemy, separate, fighters, opponents
-} from './encounter.mjs';
+} from '../encounter.mjs';
 import { battleStats, hasBeastVariants, maxRank } from '../stats.mjs';
 import { disciplines } from '../disciplines.mjs';
 
