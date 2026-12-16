@@ -1,0 +1,23 @@
+{
+ "rigs": {
+  "2ce174af4af12b3ef1f948461f4eba95bc428cef1a7ea1c8fc859b0c7c258fce": {
+   "file": "2ce174af4af12b3ef1f948461f4eba95bc428cef1a7ea1c8fc859b0c7c258fce.glb",
+   "bytes": 5091976,
+   "sha256": "695c44417c998002477d15e82577c9ba2129c120483d1d31ed53958dba08f033",
+   "sourceBytes": 9530440,
+   "source": "bell-warden.glb"
+  },
+  "d814a12afb28a09a5ae876f4abc3b5dd9c048a65c905be8609f0a9d5005cb0e5": {
+   "file": "d814a12afb28a09a5ae876f4abc3b5dd9c048a65c905be8609f0a9d5005cb0e5.glb",
+   "bytes": 3723008,
+   "sha256": "de54d446e7642bdae96d23a088485ff67109ef6b1ada115fe371f9a5c3742544",
+   "sourceBytes": 5647952,
+   "source": "knucklelatch.glb"
+  }
+ },
+ "local": {
+  "bell-warden": "2ce174af4af12b3ef1f948461f4eba95bc428cef1a7ea1c8fc859b0c7c258fce",
+  "knucklelatch": "d814a12afb28a09a5ae876f4abc3b5dd9c048a65c905be8609f0a9d5005cb0e5"
+ },
+ "note": "Lossless meshopt copies of rigs, keyed by the SHA-256 of the source rig. \"local\" maps a page rig name to its source hash. Built by tools/gallery/web-rigs.mjs."
+}
