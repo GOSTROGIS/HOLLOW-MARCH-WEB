@@ -5,7 +5,7 @@ import { createAtmosphere } from '../world/atmosphere.mjs';
 import { createFollowCamera } from '../world/camera.mjs';
 import { createGovernor } from '../world/quality.mjs';
 import { presetFor } from '../world/presets.mjs';
-import { fighters } from '../encounter.mjs';
+import { fighters } from '../sim/encounter.mjs';
 import { createParty, stepParty, room as roomSizes } from '../sim/party.mjs';
 import { generateFloor } from '../sim/floor.mjs';
 import { populate, storyFloor } from '../sim/spawns.mjs';

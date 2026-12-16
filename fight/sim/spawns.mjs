@@ -1,4 +1,4 @@
-import {fighters} from '../encounter.mjs';
+import {fighters} from './encounter.mjs';
 import {battleStats} from '../stats.mjs';
 import {dungeons} from '../expeditions.mjs';
 import {createRng} from './rng.mjs';
